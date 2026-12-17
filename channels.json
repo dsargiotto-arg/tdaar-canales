@@ -1,0 +1,565 @@
+{
+ "remoteUrl": "https://raw.githubusercontent.com/dsargiotto-arg/tdaar-canales/main/channels.json",
+ "tv": [
+  {
+   "name": "TN - Todo Noticias",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "todonoticias"
+    }
+   ],
+   "logo": "https://i.imgur.com/vFwPhPS.png"
+  },
+  {
+   "name": "C5N",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "c5n"
+    }
+   ],
+   "logo": "https://i.imgur.com/5ZNZYjO.png"
+  },
+  {
+   "name": "A24",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "a24com"
+    }
+   ],
+   "logo": "https://i.ibb.co/TxJWSBds/A24-2025-svg.png"
+  },
+  {
+   "name": "LN+",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "lanacion"
+    }
+   ],
+   "logo": "https://i.imgur.com/Gj1kqH5.png"
+  },
+  {
+   "name": "Canal 26",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+    },
+    {
+     "k": "yt",
+     "v": "canal26"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png"
+  },
+  {
+   "name": "Crónica TV",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "cronicatv"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cr%C3%B3nica_TV_logotipo_%282008-2015%29.png"
+  },
+  {
+   "name": "Telefe",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "telefe"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png"
+  },
+  {
+   "name": "Telefe Noticias",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "telefenoticias"
+    }
+   ],
+   "logo": "https://i.imgur.com/GwdSxzV.png"
+  },
+  {
+   "name": "El Trece",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "eltrece"
+    },
+    {
+     "k": "web",
+     "v": "https://www.eltrecetv.com.ar/vivo"
+    }
+   ],
+   "logo": "https://i.imgur.com/TrgBAdA.png"
+  },
+  {
+   "name": "El Nueve",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "elnueve"
+    },
+    {
+     "k": "web",
+     "v": "https://www.elnueve.com.ar/envivo"
+    }
+   ],
+   "logo": "https://i.imgur.com/cJHP7bU.png"
+  },
+  {
+   "name": "América TV",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "americatvok"
+    },
+    {
+     "k": "web",
+     "v": "https://www.americatv.com.ar/envivo"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png"
+  },
+  {
+   "name": "TV Pública (Canal 7)",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.postimg.cc/QCZcYJSX/TVP-Television-Publica-(2021)-svg.png"
+  },
+  {
+   "name": "Infobae TV",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "infobae"
+    }
+   ]
+  },
+  {
+   "name": "Luzu TV",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "luzutv"
+    }
+   ]
+  },
+  {
+   "name": "Olga",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "olgaenvivook"
+    },
+    {
+     "k": "yt",
+     "v": "olgaok"
+    }
+   ]
+  },
+  {
+   "name": "El Garage TV",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "ElGarageTV"
+    }
+   ]
+  },
+  {
+   "name": "Canal Rural",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "canalrural"
+    }
+   ],
+   "logo": "https://i.imgur.com/NgIBbPX.png"
+  },
+  {
+   "name": "Chacra TV",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "chacratv"
+    }
+   ]
+  },
+  {
+   "name": "CNN en Español",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "cnnee"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png"
+  },
+  {
+   "name": "DW en Español",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8"
+    },
+    {
+     "k": "yt",
+     "v": "DWEspanol"
+    }
+   ]
+  },
+  {
+   "name": "France 24 Español",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "France24_es"
+    }
+   ]
+  },
+  {
+   "name": "RTVE 24H (España)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "RTVEnoticias"
+    }
+   ],
+   "logo": "https://i.ibb.co/21sXZ3GT/24h.png"
+  },
+  {
+   "name": "NTN24 (Colombia)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "NTN24"
+    }
+   ],
+   "logo": "https://i.imgur.com/UoKmSAP.png"
+  },
+  {
+   "name": "Noticias Caracol (Colombia)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "NoticiasCaracol"
+    }
+   ]
+  },
+  {
+   "name": "Canal RCN (Colombia)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "CanalRCN"
+    }
+   ],
+   "logo": "https://i.imgur.com/5PhTaHp.png"
+  },
+  {
+   "name": "Latina Noticias (Perú)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "latinanoticias"
+    }
+   ],
+   "logo": "https://i.imgur.com/MOsWriY.png"
+  },
+  {
+   "name": "Más Milenio (México)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "Milenio"
+    }
+   ]
+  },
+  {
+   "name": "N+ Foro (México)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "nmas"
+    }
+   ]
+  },
+  {
+   "name": "Azteca Noticias (México)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "AztecaNoticias"
+    }
+   ]
+  },
+  {
+   "name": "Euronews Español",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "euronewses"
+    }
+   ],
+   "logo": "https://provider-static.plex.tv/epg/cms/production/f7dacd88-7f26-40a6-960e-a597d8b560c5/ESLogo_Euronews_stacked_white_on_spanish_1500x1000wht.png"
+  },
+  {
+   "name": "Telemadrid (España)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "Telemadrid"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png"
+  },
+  {
+   "name": "Canal Sur (España)",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "CanalSur"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Sur_Televisi%C3%B3n_2011-2017_logo.svg/960px-Canal_Sur_Televisi%C3%B3n_2011-2017_logo.svg.png"
+  }
+ ],
+ "radio": [
+  {
+   "name": "La 100 99.9",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Aspen 102.3",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Rivadavia AM 630",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIA.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Con Vos 89.9",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "Metro 95.1",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Disney 94.3",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "AM 750",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM750AAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "Vorterix",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice2.edge-apps.net/radio1_high-20057.audio"
+    }
+   ]
+  },
+  {
+   "name": "Rock & Pop 95.9",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Los 40 Argentina",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://frontend.radiohdvivo.com/los40/live?dist=los40-web-live_streaming_play"
+    }
+   ]
+  },
+  {
+   "name": "El Destape Radio",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "Vale 97.1",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "Radio Nacional AM 870",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad1"
+    }
+   ]
+  },
+  {
+   "name": "Nacional Rock 93.7",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad39"
+    }
+   ]
+  },
+  {
+   "name": "Nacional Folklórica 98.7",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad38"
+    }
+   ]
+  },
+  {
+   "name": "Nacional Clásica 96.7",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad37"
+    }
+   ]
+  },
+  {
+   "name": "La Nación Más Música 104.9",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.radio.co/s2ed3bec0a/listen"
+    }
+   ]
+  },
+  {
+   "name": "Radio Splendid AM 990",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM990AAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "Radio X",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOX_56AAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "DSports Radio",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/DSPORTSRADIOAAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "FM Milenium 106.7",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sonicpanel.hostradios.com/8002/stream"
+    }
+   ]
+  },
+  {
+   "name": "FM Concepto 95.5",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radios.solumedia.com:6002/stream"
+    }
+   ]
+  },
+  {
+   "name": "Pop Radio 101.5",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://popradio.stweb.tv/popradio/live/chunks.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "107.9 El Observador",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://redirector.dps.live/observador/aac/icecast.audio"
+    }
+   ]
+  },
+  {
+   "name": "FM La Patriada",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://server.laradio.online/proxy/fm_la_patriada?mp=/stream"
+    }
+   ]
+  }
+ ]
+}
