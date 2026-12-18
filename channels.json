@@ -89,12 +89,12 @@
    "name": "El Trece",
    "sources": [
     {
-     "k": "yt",
-     "v": "eltrece"
+     "k": "hls",
+     "v": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8"
     },
     {
-     "k": "web",
-     "v": "https://www.eltrecetv.com.ar/vivo"
+     "k": "yt",
+     "v": "eltrece"
     }
    ],
    "logo": "https://i.imgur.com/TrgBAdA.png"
@@ -105,10 +105,6 @@
     {
      "k": "yt",
      "v": "elnueve"
-    },
-    {
-     "k": "web",
-     "v": "https://www.elnueve.com.ar/en-vivo"
     }
    ],
    "logo": "https://i.imgur.com/cJHP7bU.png"
@@ -117,12 +113,12 @@
    "name": "América TV",
    "sources": [
     {
-     "k": "yt",
-     "v": "americatvok"
+     "k": "hls",
+     "v": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8"
     },
     {
-     "k": "web",
-     "v": "https://www.americatv.com.ar/vivo"
+     "k": "yt",
+     "v": "americatvok"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png"
@@ -152,28 +148,6 @@
     {
      "k": "yt",
      "v": "luzutv"
-    }
-   ]
-  },
-  {
-   "name": "Olga",
-   "sources": [
-    {
-     "k": "yt",
-     "v": "olgaenvivook"
-    },
-    {
-     "k": "yt",
-     "v": "olgaok"
-    }
-   ]
-  },
-  {
-   "name": "El Garage TV",
-   "sources": [
-    {
-     "k": "yt",
-     "v": "ElGarageTV"
     }
    ]
   },
@@ -358,6 +332,10 @@
    "name": "Radio Rivadavia AM 630",
    "sources": [
     {
+     "k": "yt",
+     "v": "RadioRivadaviaAM630"
+    },
+    {
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIA.mp3"
     }
@@ -366,6 +344,10 @@
   {
    "name": "Radio Con Vos 89.9",
    "sources": [
+    {
+     "k": "yt",
+     "v": "RadioConVos89.9"
+    },
     {
      "k": "hls",
      "v": "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
@@ -394,6 +376,10 @@
    "name": "AM 750",
    "sources": [
     {
+     "k": "yt",
+     "v": "Radio.750"
+    },
+    {
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM750AAC.aac"
     }
@@ -411,6 +397,10 @@
   {
    "name": "Rock & Pop 95.9",
    "sources": [
+    {
+     "k": "yt",
+     "v": "fmrockandpop959"
+    },
     {
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3"
@@ -430,6 +420,10 @@
    "name": "El Destape Radio",
    "sources": [
     {
+     "k": "yt",
+     "v": "ElDestapeTV"
+    },
+    {
      "k": "hls",
      "v": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8"
     }
@@ -438,6 +432,10 @@
   {
    "name": "Vale 97.1",
    "sources": [
+    {
+     "k": "yt",
+     "v": "FMVale975"
+    },
     {
      "k": "hls",
      "v": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8"
@@ -483,6 +481,10 @@
   {
    "name": "La Nación Más Música 104.9",
    "sources": [
+    {
+     "k": "yt",
+     "v": "lanacionmusica"
+    },
     {
      "k": "audio",
      "v": "https://stream.radio.co/s2ed3bec0a/listen"
@@ -538,6 +540,10 @@
    "name": "Pop Radio 101.5",
    "sources": [
     {
+     "k": "yt",
+     "v": "popradio1015"
+    },
+    {
      "k": "hls",
      "v": "https://popradio.stweb.tv/popradio/live/chunks.m3u8"
     }
@@ -560,6 +566,672 @@
      "v": "https://server.laradio.online/proxy/fm_la_patriada?mp=/stream"
     }
    ]
+  },
+  {
+   "name": "Urbana Play 104.3 FM",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "UrbanaPlayFM"
+    }
+   ]
+  },
+  {
+   "name": "Radio Mitre AM 790",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "Radiomitre"
+    }
+   ]
+  },
+  {
+   "name": "Radio La Red AM 910",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "radiolared"
+    }
+   ]
+  },
+  {
+   "name": "Radio 10 AM 710",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "Radio10am"
+    }
+   ]
+  },
+  {
+   "name": "Radio Continental AM 590",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "radiocontinental590"
+    }
+   ]
+  },
+  {
+   "name": "Mega 98.3 FM",
+   "sources": [
+    {
+     "k": "yt",
+     "v": "Mega983FM"
+    }
+   ]
+  }
+ ],
+ "interior": [
+  {
+   "name": "ABTV Bariloche",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/l4TSfDr.png"
+  },
+  {
+   "name": "Aire de Santa Fe",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8"
+    }
+   ],
+   "logo": "https://files.catbox.moe/9tm8wx.png"
+  },
+  {
+   "name": "Bayres TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8"
+    }
+   ],
+   "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png"
+  },
+  {
+   "name": "BVC",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/I06TSx0.png"
+  },
+  {
+   "name": "Cable Imagen Armstrong",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.com.ar/casse/casse/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/U9NuJQC.png"
+  },
+  {
+   "name": "Canal 10 Goya",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8"
+    }
+   ],
+   "logo": "https://i.ibb.co/cySdXxP/unnamed-5.png"
+  },
+  {
+   "name": "Canal 11 de la Costa",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/yYExcq1.jpg"
+  },
+  {
+   "name": "Canal 11 Machagai",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/1pXrcdO.jpg"
+  },
+  {
+   "name": "Canal 12 Venado Tuerto",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/b93YC0V.jpeg"
+  },
+  {
+   "name": "Canal 13 La Rioja",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://arcast.net:1935/mp/mp/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/OI97Sgq.png"
+  },
+  {
+   "name": "Canal 2 de Ushuaia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8"
+    }
+   ],
+   "logo": "https://i.ibb.co/q5NPdK2/canal2-logo.png"
+  },
+  {
+   "name": "Canal 2 Gualeguay",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/TOlncyp.png"
+  },
+  {
+   "name": "Canal 2 Mar del Plata",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/wlKFPBW.jpeg"
+  },
+  {
+   "name": "Canal 2 NexTV Rafaela",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://edge.enhdtv.com/nexthd/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/hgj3CaR.jpeg"
+  },
+  {
+   "name": "Canal 21 TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/Am7yMXg.png"
+  },
+  {
+   "name": "Canal 22",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://media.cdnvid.com/public/7c3g8h159tip.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/R4wXVxf.png"
+  },
+  {
+   "name": "Canal 3 Formosa",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/rVDrNIy.png"
+  },
+  {
+   "name": "Canal 3 La Pampa",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/SsNFudZ.png"
+  },
+  {
+   "name": "Canal 3 Pinamar",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://intelincloud01.com.ar/hls/cn3/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/IABFaH1.png"
+  },
+  {
+   "name": "Canal 3 Tacural",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/RKvSa52.jpeg"
+  },
+  {
+   "name": "Canal 4 Esquel",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/6kbOr16.png"
+  },
+  {
+   "name": "Canal 4 Jujuy",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/qB6I274.png"
+  },
+  {
+   "name": "Canal 4 Posadas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/tElJr3e.png"
+  },
+  {
+   "name": "Canal 4 San Juan",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/MsCnwRA.png"
+  },
+  {
+   "name": "Canal 4 Teleaire",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/XyiNvbY.png"
+  },
+  {
+   "name": "Canal 4 Villa Dolores",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZKSnGfw.png"
+  },
+  {
+   "name": "Canal 5 Del Pueblo",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg"
+  },
+  {
+   "name": "Canal 50 Morteros",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://online.coopmorteros.coop/canal50/vivo.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/IDhgBav.png"
+  },
+  {
+   "name": "Canal 6 Posadas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/OamBiS5.png"
+  },
+  {
+   "name": "Canal 7 Jujuy",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/K0jk8p4.png"
+  },
+  {
+   "name": "Canal 7 Neuquen",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png"
+  },
+  {
+   "name": "Canal 7 Salta",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/CudG6sl.png"
+  },
+  {
+   "name": "Canal 79 La Costa",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamconex.com:19360/lacosta/lacosta.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/HYuSqJy.png"
+  },
+  {
+   "name": "Canal 79 Mar del Plata",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamconex.com:19360/mardelplata/mardelplata.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/I93ypGY.png"
+  },
+  {
+   "name": "Canal 79 Puan",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamconex.com:19360/puan/puan.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/HYuSqJy.png"
+  },
+  {
+   "name": "Canal 79 Santa Clara del Mar",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/I93ypGY.png"
+  },
+  {
+   "name": "Canal 79 Villa Maza",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamconex.com:19360/villamaza/villamaza.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/HYuSqJy.png"
+  },
+  {
+   "name": "Canal 8 Mar del Plata",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://canal8mdq.unpocodeawita.workers.dev"
+    }
+   ],
+   "logo": "https://i.imgur.com/G7TaQ1L.png"
+  },
+  {
+   "name": "Canal 9 Link",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8"
+    }
+   ],
+   "logo": "https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg"
+  },
+  {
+   "name": "Canal 9 Resistencia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/xqgRFpC.png"
+  },
+  {
+   "name": "Canal 99 Miramar",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/PblsZxz.jpeg"
+  },
+  {
+   "name": "Canal Provincial",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/bXHHtcb.png"
+  },
+  {
+   "name": "Canal Universidad",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/trmPKYw.png"
+  },
+  {
+   "name": "Catamarca TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR="
+    }
+   ],
+   "logo": "https://i.imgur.com/CEuPoqG.png"
+  },
+  {
+   "name": "Celta TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/celta/celta.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/rwoIF4w.png"
+  },
+  {
+   "name": "Ciudad TV Resistencia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/oL8SMTL.png"
+  },
+  {
+   "name": "Corrientes TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/7PBkvRp.png"
+  },
+  {
+   "name": "Folcloreando TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8"
+    }
+   ],
+   "logo": "https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png"
+  },
+  {
+   "name": "Itel TV Canal 2",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/OxmpRDx.png"
+  },
+  {
+   "name": "Litus TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://edge.enhdtv.com/litustv/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/QIGSf4L.png"
+  },
+  {
+   "name": "NG Federal",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/lJCIqYn.png"
+  },
+  {
+   "name": "RTN (Argentina)",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://media.neuquen.gov.ar/rtn/television/media.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/8xqYg4C.png"
+  },
+  {
+   "name": "Sicardi TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/W2EUIL2.png"
+  },
+  {
+   "name": "TELE 6",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/p7tt72X.png"
+  },
+  {
+   "name": "Telefe Salta",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://canal11saltatv.unpocodeawita.workers.dev"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png"
+  },
+  {
+   "name": "Telesol",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn1.tvlin.net/open/telesol/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/79sTxtP.png"
+  },
+  {
+   "name": "Telpin TV Canal 2 HD",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/qcVSZvo.png"
+  },
+  {
+   "name": "TV Publica Fueguina",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://nd106.republicaservers.com/hls/c8094/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/4dUvFqa.png"
+  },
+  {
+   "name": "TV Publica Marcos Paz",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/CRmY4Oi.png"
+  },
+  {
+   "name": "Uniteve",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8"
+    }
+   ],
+   "logo": "https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg"
+  },
+  {
+   "name": "VIVE TV",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8"
+    }
+   ],
+   "logo": "https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png"
   }
  ]
 }
