@@ -55,7 +55,11 @@ object Resolver {
     fun liveVideoId(handle: String): String? {
         val h = if (handle.startsWith("@")) handle else "@$handle"
         val html = get("https://www.youtube.com/$h/live")
-        if (!html.contains("\"isLiveNow\":true")) return null
+        if (!html.contains("\"isLiveNow\":true")) {
+            val title = Regex("<title>(.*?)</title>").find(html)?.groupValues?.get(1)?.take(60)
+            android.util.Log.i("TDA", "YT_NOLIVE @$handle len=${html.length} title=$title consent=${html.contains("consent.youtube")} bot=${html.contains("unusual traffic") || html.contains("not a bot")}")
+            return null
+        }
         return Regex("rel=\"canonical\" href=\"https://www.youtube.com/watch\\?v=([\\w-]{11})\"")
             .find(html)?.groupValues?.get(1)
     }
@@ -101,7 +105,7 @@ object Resolver {
                     val ids = channelVideoIds(handle, tab).shuffled()
                     if (ids.isEmpty()) { err[0] = "YouTube @$handle: sin videos"; return null }
                     var p: Playable? = null
-                    for (id in ids.take(4)) { p = runCatching { vodPlayable(id) }.getOrNull(); if (p != null) break }
+                    for (id in ids.take(4)) { p = runCatching { vodPlayable(id) }.onFailure { android.util.Log.i("TDA", "YT_VOD_FAIL $id ${it.javaClass.simpleName} ${it.message?.take(120)}") }.getOrNull(); if (p != null) break }
                     if (p == null) err[0] = "YouTube @$handle: no se pudo abrir ningún video"
                     p
                 }

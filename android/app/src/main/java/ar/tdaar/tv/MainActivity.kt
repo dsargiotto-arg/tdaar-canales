@@ -76,7 +76,7 @@ class MainActivity : Activity() {
     private var srcIndex = 0
     private val errors = ArrayList<String>()
     private var sameRetries = 0           // reintentos de la misma fuente antes de pasar a la siguiente
-    private var startFallback = false     // solo en el arranque: si Telefe falla, A24
+    private val startFallbacks = ArrayDeque<String>()   // solo en el arranque: si Telefe falla, A24, luego otros que andan
     private var introActive = false       // Short de Emint360 al iniciar la app
     private var startIdx = 0              // posición de Telefe en la lista de TV
     private lateinit var clockView: TextView
@@ -149,7 +149,7 @@ class MainActivity : Activity() {
             }
             override fun onPlaybackStateChanged(st: Int) {
                 ui.removeCallbacksAndMessages("buf")
-                if (st == Player.STATE_READY) { loadingBox.visibility = View.GONE; sameRetries = 0; Log.i("TDA", "READY ${if (introActive) "INTRO" else cur.getOrNull(current)?.name}") }
+                if (st == Player.STATE_READY) { loadingBox.visibility = View.GONE; sameRetries = 0; if (!introActive) startFallbacks.clear(); Log.i("TDA", "READY ${if (introActive) "INTRO" else cur.getOrNull(current)?.name}") }
                 if (st == Player.STATE_BUFFERING) {
                     loadingBox.visibility = View.VISIBLE
                     Log.i("TDA", "BUFFERING ${if (introActive) "INTRO" else cur.getOrNull(current)?.name}")
@@ -372,7 +372,7 @@ class MainActivity : Activity() {
         if (!introActive) return
         introActive = false; ++token; clockView.visibility = View.GONE
         player.stop(); player.clearMediaItems()
-        startFallback = true
+        startFallbacks.clear(); startFallbacks.addAll(listOf("A24", "TV Pública (Canal 7)", "América TV", "Canal 26"))
         play(startIdx)
     }
 
@@ -402,10 +402,12 @@ class MainActivity : Activity() {
         val ch = cur[current]; val my = ++token
         loadingBox.visibility = View.VISIBLE
         if (srcIndex == 0) { web.visibility = View.GONE; web.loadUrl("about:blank") }
-        if (srcIndex >= ch.sources.size && startFallback && mode == 0) {   // Telefe no está en vivo: arranca en A24
-            startFallback = false
-            val a24 = cur.indexOfFirst { it.name.equals("A24", true) }
-            if (a24 >= 0) { Log.i("TDA", "FALLBACK A24"); play(a24); return }
+        if (srcIndex >= ch.sources.size && startFallbacks.isNotEmpty() && mode == 0) {   // el canal de arranque no abre: prueba el siguiente
+            while (startFallbacks.isNotEmpty()) {
+                val n = startFallbacks.removeFirst()
+                val k = cur.indexOfFirst { it.name.equals(n, true) }
+                if (k >= 0 && k != current) { Log.i("TDA", "FALLBACK $n"); play(k); return }
+            }
         }
         if (srcIndex >= ch.sources.size) { player.stop(); loadingBox.visibility = View.GONE; showBanner("${ch.name} — sin señal, reintentando…", ch, 8000)
             ui.postDelayed({ if (my == token) { srcIndex = 0; errors.clear(); start() } }, 20000)
