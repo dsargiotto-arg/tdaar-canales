@@ -422,7 +422,7 @@ class MainActivity : Activity() {
                 if (p == null) { errors.add(err[0]); nextSource(); return@post }
                 if (p.web) {
                     loadingBox.visibility = View.GONE
-                    player.stop(); web.visibility = View.VISIBLE; web.loadUrl(p.url)
+                    player.stop(); web.visibility = View.VISIBLE; web.loadUrl(p.url, mapOf("Referer" to "https://www.emint360.com/"))
                 } else {
                     web.visibility = View.GONE; web.loadUrl("about:blank")
                     player.setMediaItem(MediaItem.Builder().setUri(p.url).setLiveConfiguration(
