@@ -140,7 +140,8 @@
      "k": "yt",
      "v": "infobae"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/BvlDAbXA9gtllpd9IB1mmCRh9nd5ftrFnWGjcTDmm_M3rXCMXqGG5nHSqNxgFCaQcLt7vjDNAk4=s400"
   },
   {
    "name": "Luzu TV",
@@ -149,7 +150,8 @@
      "k": "yt",
      "v": "luzutv"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/1-K9ikW6iP0nnfCVhcCnH2MpGSWVUee1DUL4Y8-8i_xwa-JKAv-9GEs1OKAl8ddpXMaFxOyB=s400"
   },
   {
    "name": "Canal Rural",
@@ -168,7 +170,8 @@
      "k": "yt",
      "v": "chacratv"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/hzTt2W8ruz2LH4AovzvfnQa9PLkbwq2Wmh5dyCgX9VCKqiwBgul3PGj1rh6rBek2YYUvifg4Rw=s400"
   },
   {
    "name": "CNN en Español",
@@ -191,7 +194,8 @@
      "k": "yt",
      "v": "DWEspanol"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/TOHGshxAMW2Meq-N9EWB3T71en-ziaWoiFYWcjrhxQpOW4Wog3HwrAjDZIeCvj1q9VLPt_YsCA=s400"
   },
   {
    "name": "France 24 Español",
@@ -200,7 +204,8 @@
      "k": "yt",
      "v": "France24_es"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/ytc/AIdro_kzqAgL2TukPL1ijpuPdoOgU75Av9cdQVf0mahAZSySyA=s400"
   },
   {
    "name": "RTVE 24H (España)",
@@ -229,7 +234,8 @@
      "k": "yt",
      "v": "NoticiasCaracol"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/dHWWoN9qQQz6IXAAU7VdROXXhql4QA_1Nc1W4pYzHcbnrSy4YOtrXwyrqbIEdyWv_gnddgWY=s400"
   },
   {
    "name": "Canal RCN (Colombia)",
@@ -258,7 +264,8 @@
      "k": "yt",
      "v": "Milenio"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/Mnrn8WLyDj1Iy1HvltVPmhx_GMsPz8ezhijNUXn510-eWSTYXVf75rdOXgmWBwAHbnwaJzk8MQ=s400"
   },
   {
    "name": "N+ Foro (México)",
@@ -267,7 +274,8 @@
      "k": "yt",
      "v": "nmas"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/LS9cwO8HbaSm2eut9R5cQaz9eARzkWkoimKs4RQm5x6CDH9tCfYhsTw4yj-uq5Rz4GU3ZZC8WQ=s400"
   },
   {
    "name": "Azteca Noticias (México)",
@@ -276,7 +284,8 @@
      "k": "yt",
      "v": "AztecaNoticias"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/8vYy-7fhWLi-ATklYbT1DRz9rmr_OEO7x8ar-BWGgfhVRpiYf0ioHvNYD8orGPBGtkVAsKfVfw=s400"
   },
   {
    "name": "Euronews Español",
@@ -317,7 +326,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3"
     }
-   ]
+   ],
+   "logo": "http://cdn-profiles.tunein.com/s6984/images/logod.jpg"
   },
   {
    "name": "Aspen 102.3",
@@ -326,7 +336,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3"
     }
-   ]
+   ],
+   "logo": "https://radioarg.net/storage/radios/27596/84630/conversions/nX7DEIEjnDKuWQe2ZC4GyZjw0uaQkB-metaYXNwZW4tbWFyLWRlbC1wbGF0YS5qcGc=--lg.webp"
   },
   {
    "name": "Radio Rivadavia AM 630",
@@ -339,7 +350,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIA.mp3"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/hjzSx03CJlOWaEDB3ZvWPh7lzU_ONci5_NCefYp2jNnCx4SOJuEZ_3E3eJK-VtD-6ifqfd_L0jw=s400"
   },
   {
    "name": "Radio Con Vos 89.9",
@@ -352,7 +364,8 @@
      "k": "hls",
      "v": "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/T0kc3wJIrewoTiJTESM7Pkk0VeGSy04fSiwexJDD6MLVL9z8i2WnT4YX7vhlLtPzVOkCaZM2_A=s400"
   },
   {
    "name": "Metro 95.1",
@@ -361,7 +374,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3"
     }
-   ]
+   ],
+   "logo": "https://radioarg.net/storage/radios/7998/10120/conversions/metropolitana-fm-953-lg.webp"
   },
   {
    "name": "Radio Disney 94.3",
@@ -370,7 +384,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac"
     }
-   ]
+   ],
+   "logo": "https://ar.radiodisney.com/favicon.ico"
   },
   {
    "name": "AM 750",
@@ -383,7 +398,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM750AAC.aac"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/lMBBFqolx5Vst3QDdndpmIVIg6lAj2FXKwwhEaOmCXB-GtewqhWPqZuc4R4rdjEAek-bKnuUiQ=s400"
   },
   {
    "name": "Vorterix",
@@ -392,7 +408,8 @@
      "k": "audio",
      "v": "https://ice2.edge-apps.net/radio1_high-20057.audio"
     }
-   ]
+   ],
+   "logo": "https://admin.auto-messenger.ru/storage/city_radio/10858/23636/conversions/6ZL7qqD1a5Xc6arWDUOIuWelovd5yh-metadm9ydGVyaXgtYmFoaWEucG5n--lg.webp"
   },
   {
    "name": "Rock & Pop 95.9",
@@ -405,7 +422,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/iZNw0LFYjOISz4r620JU8Ocw-b-xqRsOvUkxmYFuBDGTKcMZeUbGNrCetgfcb57ktU53qi2W=s400"
   },
   {
    "name": "Los 40 Argentina",
@@ -427,7 +445,8 @@
      "k": "hls",
      "v": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/Vj0r5JD9nAk6o_YuvqUflObjedKjXHmbL4iptEUfsbtPUbxsrPJlqErc4f6j_8JS5JfFVLT_PQ=s400"
   },
   {
    "name": "Vale 97.1",
@@ -440,7 +459,8 @@
      "k": "hls",
      "v": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/dSUIajC33WGJo_HwI-31JOOAbGoEJLePAJ94FQyPNRtGclj5ASHMxVJ0DhaV8SAmYHrRqpaAEA=s400"
   },
   {
    "name": "Radio Nacional AM 870",
@@ -449,7 +469,8 @@
      "k": "audio",
      "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad1"
     }
-   ]
+   ],
+   "logo": "https://radioarg.net/storage/radios/7853/73050/conversions/SBpKi6a8TTFvVnHfz7P89UvhnfltzR-metabmFjaW9uYWwtY2xhc2ljYS5qcGc=--lg.webp"
   },
   {
    "name": "Nacional Rock 93.7",
@@ -467,7 +488,8 @@
      "k": "audio",
      "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad38"
     }
-   ]
+   ],
+   "logo": "https://www.radionacional.com.ar/reproductor/images/Logo_Folklorica.png"
   },
   {
    "name": "Nacional Clásica 96.7",
@@ -476,7 +498,8 @@
      "k": "audio",
      "v": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad37"
     }
-   ]
+   ],
+   "logo": "https://radioarg.net/storage/radios/7853/73050/conversions/SBpKi6a8TTFvVnHfz7P89UvhnfltzR-metabmFjaW9uYWwtY2xhc2ljYS5qcGc=--lg.webp"
   },
   {
    "name": "La Nación Más Música 104.9",
@@ -489,7 +512,8 @@
      "k": "audio",
      "v": "https://stream.radio.co/s2ed3bec0a/listen"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/xZdXcBSxDo6gS2B77AYY7OMVkLuFchlD4T8pbcbH3Tlj0NFly25VlvzDRtRwOoIdPPZLKwk9nEM=s400"
   },
   {
    "name": "Radio Splendid AM 990",
@@ -498,7 +522,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM990AAC.aac"
     }
-   ]
+   ],
+   "logo": "https://radioarg.net/storage/radios/7653/60365/conversions/s1qOTNBGiItGZhWKRbpphCIvStIKLD-metabGEtOTkwLmpwZw==--lg.webp"
   },
   {
    "name": "Radio X",
@@ -507,7 +532,8 @@
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOX_56AAC.aac"
     }
-   ]
+   ],
+   "logo": "https://cloudfront-arc.cienradios.com/ar/favicons/apple-icon-120x120.png"
   },
   {
    "name": "DSports Radio",
@@ -525,7 +551,8 @@
      "k": "audio",
      "v": "https://sonicpanel.hostradios.com/8002/stream"
     }
-   ]
+   ],
+   "logo": "https://radioarg.net/storage/radios/7894/10016/conversions/milenium-lg.webp"
   },
   {
    "name": "FM Concepto 95.5",
@@ -534,7 +561,8 @@
      "k": "audio",
      "v": "https://radios.solumedia.com:6002/stream"
     }
-   ]
+   ],
+   "logo": "https://www.conceptofm.com.ar/nuevaweb/wp-content/uploads/2022/06/logo.png"
   },
   {
    "name": "Pop Radio 101.5",
@@ -547,7 +575,8 @@
      "k": "hls",
      "v": "https://popradio.stweb.tv/popradio/live/chunks.m3u8"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/Q9zdD-nhBZ0RnSc42_E4CHScE-ChvMTlzFwO2UWSY3ZAfZD9WhDwvb4hnaz_HlzgSonBWvkB=s400"
   },
   {
    "name": "107.9 El Observador",
@@ -574,7 +603,8 @@
      "k": "yt",
      "v": "UrbanaPlayFM"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/sSxwLgkOZdL88sctVl9Eg9CdCa4NrUDLOFI8wuS_irzBEwQMUFf_3YfU18wA02TCAICIjEP8=s400"
   },
   {
    "name": "Radio Mitre AM 790",
@@ -583,7 +613,8 @@
      "k": "yt",
      "v": "Radiomitre"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/rlZ4i5QPz8o-gJNgmJjLDiwqVVb3z-2IFqiIEoITkztr0YOzygb0k9lzvD0m_i-TwYlxnV0HpQ=s400"
   },
   {
    "name": "Radio La Red AM 910",
@@ -592,7 +623,8 @@
      "k": "yt",
      "v": "radiolared"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/DD0e853lpi0sTbSzgpG9MXH42a4z4xz6L5RRjeJ5Ci1y8fPNTSa7n1Q-SJXir_vfyGNTmYQZ=s400"
   },
   {
    "name": "Radio 10 AM 710",
@@ -601,7 +633,8 @@
      "k": "yt",
      "v": "Radio10am"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/JNgRg6pXRhwOdpUI6VEGU9fxmE7o8ztlEPqnQa0_aHAG7oOrpv7_uw8wcbSoebARXQwJRjDo0Q=s400"
   },
   {
    "name": "Radio Continental AM 590",
@@ -610,7 +643,8 @@
      "k": "yt",
      "v": "radiocontinental590"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/yOW0thDQ1pQnhVPTuE017XcbRP4cUE_tKR3pAdvjQgxH5-1gjBqEr02fHj9YBVLfYCPq4VvUM2I=s400"
   },
   {
    "name": "Mega 98.3 FM",
@@ -619,7 +653,8 @@
      "k": "yt",
      "v": "Mega983FM"
     }
-   ]
+   ],
+   "logo": "https://yt3.googleusercontent.com/sDg6qQ96ebRV9fyJs77ICypi-YYlT8_tc8S54v4P_1pyUK_f71nHkaBkBxy-v5S5JmmibuB1Tw=s400"
   }
  ],
  "interior": [
