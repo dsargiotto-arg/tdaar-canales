@@ -660,6 +660,20 @@
     }
    ],
    "logo": "https://yt3.googleusercontent.com/sDg6qQ96ebRV9fyJs77ICypi-YYlT8_tc8S54v4P_1pyUK_f71nHkaBkBxy-v5S5JmmibuB1Tw=s400"
+  },
+  {
+   "name": "Radio Horizonte 101.9",
+   "logo": "https://yt3.ggpht.com/5vHrxTcALSmGTkHhKWHdDmWy5JgCes2Si4YPdqG3mC7aXn96QR3hUXPMidgwEnnJ1RkjdhktWg=s400",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8"
+    },
+    {
+     "k": "hls",
+     "v": "https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/index1-edge.m3u8?ndvc=0&sid=ba5t1l1xb31025697742658986019c401"
+    }
+   ]
   }
  ],
  "interior": [
