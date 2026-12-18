@@ -323,6 +323,10 @@
    "name": "La 100 99.9",
    "sources": [
     {
+     "k": "yt",
+     "v": "La100"
+    },
+    {
      "k": "audio",
      "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3"
     }
@@ -404,6 +408,10 @@
   {
    "name": "Vorterix",
    "sources": [
+    {
+     "k": "yt",
+     "v": "VorterixOficial"
+    },
     {
      "k": "audio",
      "v": "https://ice2.edge-apps.net/radio1_high-20057.audio"
@@ -594,6 +602,10 @@
   {
    "name": "FM La Patriada",
    "sources": [
+    {
+     "k": "yt",
+     "v": "fmlapatriada"
+    },
     {
      "k": "audio",
      "v": "https://server.laradio.online/proxy/fm_la_patriada?mp=/stream"
@@ -7559,7 +7571,7 @@
    "logo": "https://radiocaroline259.nl/favicon.ico"
   }
  ],
- "version": 9,
+ "version": 10,
  "paises": [
   {
    "name": "España · 24 Horas (Spain)",
