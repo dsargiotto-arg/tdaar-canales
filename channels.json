@@ -7559,7 +7559,7 @@
    "logo": "https://radiocaroline259.nl/favicon.ico"
   }
  ],
- "version": 7,
+ "version": 8,
  "paises": [
   {
    "name": "España · 24 Horas (Spain)",
@@ -20010,6 +20010,966 @@
     }
    ],
    "logo": "https://i.imgur.com/0bCLNUG.png"
+  },
+  {
+   "name": "PodCast · Video al azar",
+   "label": "▶ Video al azar",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytrand",
+     "v": "emint360|videos"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Short al azar",
+   "label": "▶ Short al azar",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytrand",
+     "v": "emint360|shorts"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Limpieza, integraciones y Lista 360: los datos están, pero nadie los encuentra | Historias de pyme",
+   "label": "Limpieza, integraciones y Lista 360: los datos están, pero nadie los encuentra | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "m7452jF7f2g"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Pasaje a histórico: diez años de datos en la misma pantalla (parte 2 de 2) | Historias de pyme",
+   "label": "Pasaje a histórico: diez años de datos en la misma pantalla (parte 2 de 2) | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "67gxgpSJquk"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Pasaje a histórico: diez años de datos en la misma pantalla (parte 1 de 2) | Historias de pyme",
+   "label": "Pasaje a histórico: diez años de datos en la misma pantalla (parte 1 de 2) | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "H9TSxDfMz3E"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Obras y servicios: ¿por qué el proyecto dio pérdida? | Historias de pyme",
+   "label": "Obras y servicios: ¿por qué el proyecto dio pérdida? | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "WXu61h14Slo"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Cierre de mes: ¿por qué los números llegan tarde? | Historias de pyme",
+   "label": "Cierre de mes: ¿por qué los números llegan tarde? | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "RDomcVanZEM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Cadena de locales: ¿qué hay en cada local y cuánto gana cada canal? (parte 2 de 2)",
+   "label": "Cadena de locales: ¿qué hay en cada local y cuánto gana cada canal? (parte 2 de 2)",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "2zjt1uceHIM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Cadena de locales: ¿qué hay en cada local y cuánto gana cada canal? (parte 1 de 2)",
+   "label": "Cadena de locales: ¿qué hay en cada local y cuánto gana cada canal? (parte 1 de 2)",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "AqQUUxhPdZU"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Talleres de afuera: ¿dónde está mi pedido y cuánto me costó? | Historias de pyme",
+   "label": "Talleres de afuera: ¿dónde está mi pedido y cuánto me costó? | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "GGn7MY3wzIA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Lotes y calidad: ¿de qué lote salió y a quién se lo vendiste? | Historias de pyme",
+   "label": "Lotes y calidad: ¿de qué lote salió y a quién se lo vendiste? | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "lMM4pZ2RPnk"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Comercio exterior: ¿cuánto te costó de verdad lo que importaste? | Historias de pyme",
+   "label": "Comercio exterior: ¿cuánto te costó de verdad lo que importaste? | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "JzCZNQwGbF8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Silvia y el talle que faltaba: ¿te explicaron el sistema por teléfono? | EMINT 360",
+   "label": "Silvia y el talle que faltaba: ¿te explicaron el sistema por teléfono? | EMINT 360",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "cWfR5wk1edQ"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Silvia y la demo más linda: ¿elegiste tu sistema por cómo se ve? | EMINT 360",
+   "label": "Silvia y la demo más linda: ¿elegiste tu sistema por cómo se ve? | EMINT 360",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "KPwCA8lcLUA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios 6/6: Portales, chat y resultados | EMINT 360 ERP",
+   "label": "Concesionarios 6/6: Portales, chat y resultados | EMINT 360 ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "PP6la5L10g8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios 5/6: La postventa | EMINT 360 ERP",
+   "label": "Concesionarios 5/6: La postventa | EMINT 360 ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "v-CYjwZosFY"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios 4/6: Campaña, leasing, banco y cobranza | EMINT 360 ERP",
+   "label": "Concesionarios 4/6: Campaña, leasing, banco y cobranza | EMINT 360 ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "4_-sS6P3JE0"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios 3/6: La financiación | EMINT 360 ERP",
+   "label": "Concesionarios 3/6: La financiación | EMINT 360 ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "P3jwQM9jeI4"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios 2/6: La unidad y la venta | EMINT 360 ERP",
+   "label": "Concesionarios 2/6: La unidad y la venta | EMINT 360 ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "MB0Q630nPdU"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios 1/6: El concesionario y el CRM | EMINT 360 ERP",
+   "label": "Concesionarios 1/6: El concesionario y el CRM | EMINT 360 ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "JIvBkRwYGPM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · El método: la herramienta no alcanza | Historias de pyme",
+   "label": "El método: la herramienta no alcanza | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "_TGDtd6t32M"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios: de la venta de la unidad al taller (parte 2 de 2) | Historias de pyme",
+   "label": "Concesionarios: de la venta de la unidad al taller (parte 2 de 2) | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "RtonzX_hGfA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Concesionarios: de la venta de la unidad al taller (parte 1 de 2) | Historias de pyme",
+   "label": "Concesionarios: de la venta de la unidad al taller (parte 1 de 2) | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "YUI2uZE4ATs"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Agro y hacienda: del cuaderno en la guantera al tablero | Historias de pyme",
+   "label": "Agro y hacienda: del cuaderno en la guantera al tablero | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "83XCMhla8iw"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Cooperativas de crédito: del préstamo en planillas a la cartera bajo control | Historias de pyme",
+   "label": "Cooperativas de crédito: del préstamo en planillas a la cartera bajo control | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "AlVaH3KWvFM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Minería: de la excavadora parada al control | Historias de pyme",
+   "label": "Minería: de la excavadora parada al control | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "G5ZKXRlTvU0"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Enlace 360: tiendas, cobros y envíos conectados | Historias de pyme",
+   "label": "Enlace 360: tiendas, cobros y envíos conectados | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "U2VSruzJmO0"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Portales: proveedores y clientes que se atienden solos | Historias de pyme",
+   "label": "Portales: proveedores y clientes que se atienden solos | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "xGY_mgmypUc"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Recursos humanos: quién reemplaza al que se va (parte 2 de 2) | Historias de pyme",
+   "label": "Recursos humanos: quién reemplaza al que se va (parte 2 de 2) | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "2_7bzmNb3YE"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Recursos humanos: quién reemplaza al que se va (parte 1 de 2) | Historias de pyme",
+   "label": "Recursos humanos: quién reemplaza al que se va (parte 1 de 2) | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "H6ImD4n1O5s"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Producción: cuánto costó de verdad fabricar | Historias de pyme",
+   "label": "Producción: cuánto costó de verdad fabricar | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "3cjFczGRqEY"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast · Punto de venta: el metro cuadrado que más plata pierde | Historias de pyme",
+   "label": "Punto de venta: el metro cuadrado que más plata pierde | Historias de pyme",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "f3wyfGRdYcg"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Tu mantenimiento se mide o se siente? 5 indicadores para tu planta",
+   "label": "Short · ¿Tu mantenimiento se mide o se siente? 5 indicadores para tu planta",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "misxYsP4rQk"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Antes de cambiar de sistema: ¿es el sistema o el proceso?",
+   "label": "Short · Antes de cambiar de sistema: ¿es el sistema o el proceso?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "UORAzrWI7AA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · EMINT 360 por dentro: 20 pantallas reales de un ERP",
+   "label": "Short · EMINT 360 por dentro: 20 pantallas reales de un ERP",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "25YX7lONNEc"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Y si el cierre de mes no te quitara el sábado? | Match point",
+   "label": "Short · ¿Y si el cierre de mes no te quitara el sábado? | Match point",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "5qZkTOxJqDc"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Por dónde empieza una implementación que funciona? | Set point",
+   "label": "Short · ¿Por dónde empieza una implementación que funciona? | Set point",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "tLcYComgLIk"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Cuántas versiones del stock hay en tu empresa? | Tie break",
+   "label": "Short · ¿Cuántas versiones del stock hay en tu empresa? | Tie break",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "kL4m7uFwrqw"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Y si el sistema se cae el día de facturar? | Break point",
+   "label": "Short · ¿Y si el sistema se cae el día de facturar? | Break point",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "WsA9OaqChzg"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Máximo, cantidad y clientes distintos al pie de la consulta, sin Excel",
+   "label": "Short · Máximo, cantidad y clientes distintos al pie de la consulta, sin Excel",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "iucnDWyzykY"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Tres centavos que mantienen abierta una factura: cómo se limpian",
+   "label": "Short · Tres centavos que mantienen abierta una factura: cómo se limpian",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "Jc3GamO5lGg"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · La pregunta del viernes que deja a toda la oficina esperando dos días",
+   "label": "Short · La pregunta del viernes que deja a toda la oficina esperando dos días",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "6eVR0SJSk88"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Dos pedidos anulados que desaparecen de la pantalla y vuelven con un clic",
+   "label": "Short · Dos pedidos anulados que desaparecen de la pantalla y vuelven con un clic",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "f2pnghrSWlU"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Una factura de hace tres años con saldo pendiente: ¿se archiva o no?",
+   "label": "Short · Una factura de hace tres años con saldo pendiente: ¿se archiva o no?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "O40C2ua3WJ8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Borrar datos viejos para que el sistema ande rápido: el riesgo que nadie mide",
+   "label": "Short · Borrar datos viejos para que el sistema ande rápido: el riesgo que nadie mide",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "tEKV29Vxlc8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Producción, obra y mantenimiento piden la misma máquina: ¿quién gana?",
+   "label": "Short · Producción, obra y mantenimiento piden la misma máquina: ¿quién gana?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "gc1TxBkxj40"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El camión se rompe por lo mismo de hace tres meses: cómo cortarlo",
+   "label": "Short · El camión se rompe por lo mismo de hace tres meses: cómo cortarlo",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "QSHDa0WDB00"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Ganaron la obra, festejaron y meses después: el proyecto dio pérdida",
+   "label": "Short · Ganaron la obra, festejaron y meses después: el proyecto dio pérdida",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "CnLx5mtCDrs"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · La sucursal manda la recaudación y faltan 500: ¿quién la perdió?",
+   "label": "Short · La sucursal manda la recaudación y faltan 500: ¿quién la perdió?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "EpUrTrRKqSM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Conciliar el banco sin papel ni resaltador: así se hace",
+   "label": "Short · Conciliar el banco sin papel ni resaltador: así se hace",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "NTByEzm78ik"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Día 20: el balance llega y los números ya son historia",
+   "label": "Short · Día 20: el balance llega y los números ya son historia",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "jeXKhJa6YXw"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Comisiones sobre lo cobrado: el vendedor pasa a cuidar la plata",
+   "label": "Short · Comisiones sobre lo cobrado: el vendedor pasa a cuidar la plata",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "O3S68YObgRA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Viernes, pedido urgente y el seguro del camión vencido: ¿sale igual?",
+   "label": "Short · Viernes, pedido urgente y el seguro del camión vencido: ¿sale igual?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "Q3iAhVfh83M"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Facturó un millón de dólares en el mes y la cuenta está vacía",
+   "label": "Short · Facturó un millón de dólares en el mes y la cuenta está vacía",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "6aDhADsSQLU"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · La factura del taller llega tarde: cómo vender sin romper el costo",
+   "label": "Short · La factura del taller llega tarde: cómo vender sin romper el costo",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "nb8iTQOOFl4"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Seguir 100 órdenes por 5 talleres en planillas: misión imposible",
+   "label": "Short · Seguir 100 órdenes por 5 talleres en planillas: misión imposible",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "veuahHuJsbg"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Mandás 100 piezas al taller y vuelven 96: ¿dónde quedan las otras?",
+   "label": "Short · Mandás 100 piezas al taller y vuelven 96: ¿dónde quedan las otras?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "UAwyxHRcTU0"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Primero vence, primero sale: así no se despacha un lote vencido",
+   "label": "Short · Primero vence, primero sale: así no se despacha un lote vencido",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "JB1t_vcgmyE"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Inspección de calidad guiada: un solo punto afuera y el lote no pasa",
+   "label": "Short · Inspección de calidad guiada: un solo punto afuera y el lote no pasa",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "9Z9HPc2dJJA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Reclamo grave: ¿de qué lote salió y a quién más se lo vendiste?",
+   "label": "Short · Reclamo grave: ¿de qué lote salió y a quién más se lo vendiste?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "pHka9jZVcgU"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Llega un gasto de importación cuando ya vendiste la mitad del lote",
+   "label": "Short · Llega un gasto de importación cuando ya vendiste la mitad del lote",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "mwyT3N65Y7Y"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El agente de carga factura un flete distinto: ¿quién lo frena?",
+   "label": "Short · El agente de carga factura un flete distinto: ¿quién lo frena?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "4tktP9SpfVI"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Vendiste todo el contenedor y 45 días después llega la multa",
+   "label": "Short · Vendiste todo el contenedor y 45 días después llega la multa",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "-ZUMnpuygbk"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Te explicaron el sistema por teléfono?",
+   "label": "Short · ¿Te explicaron el sistema por teléfono?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "BheQohO62ZM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Elegiste tu sistema por la demo más linda?",
+   "label": "Short · ¿Elegiste tu sistema por la demo más linda?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "vYZ-iLlXPTA"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Y si la IA le promete al cliente un tractor a mitad de precio?",
+   "label": "Short · ¿Y si la IA le promete al cliente un tractor a mitad de precio?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "0bKJJx5ZKbY"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El banco nunca pagó el camión y el concesionario no se enteró",
+   "label": "Short · El banco nunca pagó el camión y el concesionario no se enteró",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "C2FiGkTbF_Y"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Cobranza escalonada: del correo amable a la visita presencial",
+   "label": "Short · Cobranza escalonada: del correo amable a la visita presencial",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "LKeAS1K77pM"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · La excavadora parada que no es mala suerte",
+   "label": "Short · La excavadora parada que no es mala suerte",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "5wgIzda2xY8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El período de carencia que te puede hacer perder la venta",
+   "label": "Short · El período de carencia que te puede hacer perder la venta",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "rpT8t2UctN8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · ¿Qué pasa si un proveedor sube el recibo de luz como factura?",
+   "label": "Short · ¿Qué pasa si un proveedor sube el recibo de luz como factura?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "VdjD0P7eojc"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Por qué EMINT 360 no hace demos en vivo",
+   "label": "Short · Por qué EMINT 360 no hace demos en vivo",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "xsqzS1HmhwY"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El síndrome de la planilla de seguridad: dos stocks, cero verdad",
+   "label": "Short · El síndrome de la planilla de seguridad: dos stocks, cero verdad",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "3uVD0Cl-6B4"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · La máquina de gimnasio más cara del mundo, en el living",
+   "label": "Short · La máquina de gimnasio más cara del mundo, en el living",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "C1Nn0xk-zok"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El filtro que sale del depósito y nunca se cobra: cómo frenarlo",
+   "label": "Short · El filtro que sale del depósito y nunca se cobra: cómo frenarlo",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "t38oZp5GR7w"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Si prestás plata y te la devuelven, ¿por qué no va en la factura?",
+   "label": "Short · Si prestás plata y te la devuelven, ¿por qué no va en la factura?",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "KLnnz5o1ay4"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Tres meses sin pagar y nadie avisó: el lunes de una mutual",
+   "label": "Short · Tres meses sin pagar y nadie avisó: el lunes de una mutual",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "onjSY98i6_E"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Tolerancia cero: el viaje no arranca si falla un control",
+   "label": "Short · Tolerancia cero: el viaje no arranca si falla un control",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "N18LyH6j75k"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · El presupuesto minero que avisa antes del desastre",
+   "label": "Short · El presupuesto minero que avisa antes del desastre",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "495XB65D2tk"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
+  },
+  {
+   "name": "PodCast Short · Cuando el dato no viene del tractorista sino del tractor",
+   "label": "Short · Cuando el dato no viene del tractorista sino del tractor",
+   "country": "PodCast",
+   "sources": [
+    {
+     "k": "ytvid",
+     "v": "P2DAjqrvTj8"
+    }
+   ],
+   "logo": "https://yt3.ggpht.com/Sm_HEu9b-4lBSWWx3C28r9vAsw-4dwQtJfimhY6LnatKi3ZNYBN0V0rhy54x7wbrsr8TBHYa=s400"
   }
  ]
 }
