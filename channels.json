@@ -1268,5 +1268,2944 @@
    ],
    "logo": "https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png"
   }
+ ],
+ "mundo": [
+  {
+   "name": "LOS40 Classic · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3"
+    }
+   ],
+   "logo": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png"
+  },
+  {
+   "name": "Cope Madrid FM · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
+    }
+   ],
+   "logo": "https://static.mytuner.mobi/media/tvos_radios/871/cope-madrid.51d780e3.png"
+  },
+  {
+   "name": "Radio Nacional de España - Radio 5 Todo · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://d131.rndfnk.com/star/crtve/rne5/main/mp3/128/stream.mp3?aggregator=tunein&cid=01GEP4MW5CAHPYP1EXHVKWFJ8W&sid=2OeE42hivuba6dTGvjnMGjKByQe&token=cdczXcnimVx4AY4iamqYbTMdu3cK7oBxmS2UQN9cWc0&tvf=pdPcDBxuVxdkMTMxLnJuZGZuay5jb20"
+    }
+   ],
+   "logo": "https://img2.rtve.es/css//rtve.2021/i/rtve-logos/logos_cadenas/radio-5_color.svg"
+  },
+  {
+   "name": "Kiss FM España · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3"
+    }
+   ],
+   "logo": "https://www.kissfm.es/wp-content/uploads/2020/09/favicon_KISS.jpg"
+  },
+  {
+   "name": "RAC1 +1 · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3"
+    }
+   ],
+   "logo": "https://www.rac1.cat/apple-touch-icon-120x120.png"
+  },
+  {
+   "name": "__80 EXITOS · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://80sexitos.stream.laut.fm/80sexitos"
+    }
+   ],
+   "logo": "https://assets.laut.fm/51443b263d4b82dd4e7c24b811b8ddd7?t=_640x640"
+  },
+  {
+   "name": "ROCK FM · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3"
+    }
+   ],
+   "logo": "https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png"
+  },
+  {
+   "name": "RNE Radio Nacional · ES",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8"
+    }
+   ],
+   "logo": "https://www.rtve.es/favicon.ico"
+  },
+  {
+   "name": "Cadena Ser + Madrid · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3"
+    }
+   ],
+   "logo": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_210054883.jpg?alt=media&token=175e5ab8-cd0d-47e3-a6cb-6bf5bf6edec2"
+  },
+  {
+   "name": "Radio Marca · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb"
+    }
+   ],
+   "logo": "https://www.marca.com/apple-touch-icon-precomposed.png"
+  },
+  {
+   "name": "RNE Radio 3 · ES",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8"
+    }
+   ],
+   "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rtve.es/play/radio/radio-3/&size=16"
+  },
+  {
+   "name": "Onda Cero Malaga · ES",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://atres-live.ondacero.es/live/delegaciones/oc/malaga/master.m3u8"
+    }
+   ],
+   "logo": "https://static.ondacero.es/img/favicon.ico?ondacero"
+  },
+  {
+   "name": "LOS40 · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://20103.live.streamtheworld.com/LOS40_SC"
+    }
+   ],
+   "logo": "https://logo.clearbit.com/los40.com"
+  },
+  {
+   "name": "Onda Cero Madrid · ES",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8"
+    }
+   ],
+   "logo": "https://statics.atresmedia.com/ondacero/webapp/static/logotipo.svg"
+  },
+  {
+   "name": "Catalunya Informació (Catinfo) · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://shoutcast.ccma.cat/ccma/catalunyainformacioHD.mp3"
+    }
+   ],
+   "logo": "https://statics.ccma.cat/img/favicons/catinfo-favicon-96x96.png"
+  },
+  {
+   "name": "Flaix FM · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.flaixfm.cat/icecast"
+    }
+   ],
+   "logo": "https://flaixfm.cat/favicon.ico"
+  },
+  {
+   "name": "RNE - R1 --> Madrid · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://d121.rndfnk.com/star/crtve/rne1/mad/mp3/128/stream.mp3?cid=01GEM7S23A9B744SKFN04XA893&sid=2HgEg5aD71G8EuEf67MKTba5AnL&token=n_qXJorii6EVsZ_IP-RSzQP8sRamUc8gqb1nDnqiNT8&tvf=HHgasgd8KBdkMTIxLnJuZGZuay5jb20"
+    }
+   ],
+   "logo": "https://img2.rtve.es/a/3893534/square/?h=320"
+  },
+  {
+   "name": "Cadena SER - Ràdio Barcelona · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3"
+    }
+   ],
+   "logo": "https://cadenaser00.epimg.net/favicon.png"
+  },
+  {
+   "name": "KISS FM · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3&lang=es&gdpr=0&gdpr_consent=null"
+    }
+   ],
+   "logo": "https://www.kissfm.es/wp-content/uploads/2024/10/Logo-KISS-FM_Negativo-Color.png"
+  },
+  {
+   "name": "Los 40 classic · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://22543.live.streamtheworld.com/LOS40_CLASSIC.mp3"
+    }
+   ],
+   "logo": "https://los40es00.epimg.net/favicon.png"
+  },
+  {
+   "name": "LOS 40 URBAN · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Marca Madrid · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC"
+    }
+   ]
+  },
+  {
+   "name": "Ibiza X Radio · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.radiojar.com/p1f2vpv37reuv"
+    }
+   ]
+  },
+  {
+   "name": "Free FM 80s · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://freefm80.radioca.st/"
+    }
+   ],
+   "logo": "https://freefmworld.com/assets/img/freefmworld-logo-oficial.jpg"
+  },
+  {
+   "name": "Radio España · ES",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/7ywx2u45vv8uv"
+    }
+   ],
+   "logo": "https://cdn.onlineradiobox.com/img/l/9/109189.v2.png"
+  },
+  {
+   "name": "90S DANCE by Mix: Dance de los 90 · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/5c769b2fe7770a23546c3d7f"
+  },
+  {
+   "name": "ROCK EN ESPAÑOL: Rock de México, España · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR20_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/5bc5ed6ac7977ca1c9302285"
+  },
+  {
+   "name": "UNIVERSAL Ciudad de México - 88.1 FM - X · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/5ef0b2287ec97a064f3322c7"
+  },
+  {
+   "name": "SOFT JAZZ: Sax, piano, guitarra y voz: c · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR22_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/assets.streams/6a3ec03e0403ab6ab5176e60"
+  },
+  {
+   "name": "El Fonógrafo, Música las 24 horas (elfon · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AM_SC"
+    }
+   ]
+  },
+  {
+   "name": "MIX OCHENTAS: New Wave, Glam y Rock de l · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR13_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/assets.streams/68bf86835185727cd52a13bc"
+  },
+  {
+   "name": "Wonder 80's Flashback · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://80.streeemer.com/listen/80s/radio.aac"
+    }
+   ],
+   "logo": "https://static.mytuner.mobi/media/tvos_radios/2C5DZ9pVXS.jpg"
+  },
+  {
+   "name": "BBC RADIO 1XTRA UK: Amplifying black mus · MX",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_1xtra.m3u8"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s20277/images/logod.png"
+  },
+  {
+   "name": "Cumbia Total (iHeart Radio) - Online - A · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR40_S01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/5eff662feea000ce70b6428a"
+  },
+  {
+   "name": "Radio Fórmula 103.3 (CDMX) - 103.3 FM - · MX",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://mdstrm.com/audio/6102ce7ef33d0b0830ec3adc/live.m3u8"
+    }
+   ],
+   "logo": "https://i.postimg.cc/hPtBvdNs/formula1033.png"
+  },
+  {
+   "name": "LAS IMPRESCINDIBLES de Radio Felicidad: · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR18_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/assets.streams/665e52bd7db66d6a1b95c737"
+  },
+  {
+   "name": "La Mejor Ciudad de México - 97.7 FM - XE · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC"
+    }
+   ],
+   "logo": "https://www.lamejor.com.mx/u/plantillas/p/la-mejor-fm/imgs/favicons//apple-touch-icon.png?v2"
+  },
+  {
+   "name": "LAS LLEGADORAS de Radio Felicidad: Balad · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR19_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/assets.streams/68c1b270941ec01dfd9a1ddd"
+  },
+  {
+   "name": "EL FONÓGRAFO - 690 AM - XEN-AM - Grupo R · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AMAAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "AMOR SOLO POP: Pop y baladas en español · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR03_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/6230ca02be123875849470cd"
+  },
+  {
+   "name": "La Mejor Monterrey - 92.5 FM - XHSRO-FM · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSROFM_SC"
+    }
+   ],
+   "logo": "https://www.lamejor.com.mx/favicon.ico"
+  },
+  {
+   "name": "LG LA GRANDE 95.5 (León) - 95.5 FM - XHE · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/9ty3tty0ra0uv"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s91217/images/logod.jpg"
+  },
+  {
+   "name": "Llegó El Mariachi (iHeart Radio) - Onlin · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR34_s01AAC.aac"
+    }
+   ],
+   "logo": "https://www.iheart.com/favicon.ico"
+  },
+  {
+   "name": "PIANO LANDSCAPES: Música instrumental pa · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR23_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/5bd35fe16217a1eceece2270"
+  },
+  {
+   "name": "Café Romántico RADIO (Monterrey) - Onlin · MX",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://panel.retrolandigital.com/radio/8110/listen"
+    }
+   ],
+   "logo": "https://big-radio.net/uploads/posts/2024-04/cafe-romantico-radio-001.webp"
+  },
+  {
+   "name": "CX 20 Radio Monte Carlo · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streamingcasazorrilla.innovanexo.com:8000/montecarlo.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Azul FM 101.9 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://azul-2.nty.uy/"
+    }
+   ],
+   "logo": "https://azulfm.com.uy/public/img/favicons/apple-touch-icon.png?v=5"
+  },
+  {
+   "name": "Sarandi 690 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radiolatina.live:10977/sarandi"
+    }
+   ]
+  },
+  {
+   "name": "Carve Deportiva · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streamingcasazorrilla.innovanexo.com:8000/carvedeportiva.mp3"
+    }
+   ],
+   "logo": "https://carvedeportiva.uy/wp-content/themes/radio1010_theme/assets/images/logo-carve-deportiva.svg"
+  },
+  {
+   "name": "Radio Uruguay 1050 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radios.iwstreaming.uy/8036/stream"
+    }
+   ]
+  },
+  {
+   "name": "Babel FM 97.1 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radios.iwstreaming.uy/8030/stream"
+    }
+   ]
+  },
+  {
+   "name": "Fm Inolvidable 93.1 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://inolvidable-2.nty.uy/"
+    }
+   ]
+  },
+  {
+   "name": "Aire FM 100.3 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streaming3.hostingmontevideo.com/8064/stream"
+    }
+   ]
+  },
+  {
+   "name": "970 Universal · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://970universal-3.nty.uy/"
+    }
+   ]
+  },
+  {
+   "name": "Oceano FM · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://oceano-2.nty.uy/"
+    }
+   ]
+  },
+  {
+   "name": "Radio Pipí Cucú · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://comodin.uy/radio/8000/320.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Metropolis 104.9 · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://metropolis-web-1.nty.uy/"
+    }
+   ]
+  },
+  {
+   "name": "Radiomundo · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream1.enperspectiva.net:8443/radio.mp4"
+    }
+   ],
+   "logo": "https://enperspectiva.uy/logo_radiomundo.jpeg"
+  },
+  {
+   "name": "La Regional 94.7 FM - Salto · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://emisora.unorte.edu.uy/"
+    }
+   ]
+  },
+  {
+   "name": "Cosquin Rock Radio Uruguay · UY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast15.innovanexo.com:9000/radiocero.mp3"
+    }
+   ],
+   "logo": "https://cosquinrockuy.net/wp-content/uploads/2025/11/logo-color-17.png"
+  },
+  {
+   "name": "BioBio Chile · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://unlimited3-cl.dps.live/biobiosantiago/aac/icecast.audio"
+    }
+   ],
+   "logo": "https://www.biobiochile.cl/assets/biobiochile/img/icons/apple-touch-icon-120x120.png"
+  },
+  {
+   "name": "La Retro 80s Chile · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://s2.radio.co:80/s9ecef4f68/listen"
+    }
+   ],
+   "logo": "https://www.laretro.cl/icons/apple-icon-120x120.png"
+  },
+  {
+   "name": "RADIO COOPERATIVA · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://unlimited3-cl.dps.live/cooperativafm/mp3/icecast.audio"
+    }
+   ]
+  },
+  {
+   "name": "100.9 Play FM · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio"
+    }
+   ],
+   "logo": "https://ott-assets.mdstrm.com/5c58a34e176c2c0813b22e4b/633db501b938191960de607d/assets/playconfondo.png"
+  },
+  {
+   "name": "ADN Radio · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ADNAAC.aac"
+    }
+   ],
+   "logo": "https://www.adnradio.cl/pf/resources/adn-radio/favicon.ico?d=91"
+  },
+  {
+   "name": "LOS40 Chile · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILEAAC.aac"
+    }
+   ],
+   "logo": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png"
+  },
+  {
+   "name": "Sonar 105.3 FM · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mdstrm.com/audio/5c915724519bce27671c4d15/icecast.audio?property=radiobox"
+    }
+   ]
+  },
+  {
+   "name": "Radio Bio Bio · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://unlimited3-cl.dps.live/biobiosantiago/mp3/icecast.audio"
+    }
+   ]
+  },
+  {
+   "name": "Radio Club 80 Trance FLAC · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.radioclub80.cl:8052/trance80.flac"
+    }
+   ]
+  },
+  {
+   "name": "Radio Agricultura · CL",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8"
+    }
+   ],
+   "logo": "https://play-lh.googleusercontent.com/wXT2vZ5ai-MAEN-oO3BwFpOulBYlDqoywVnQBDR9uDIMHo0yK02Osa_RT5wBSgDKbw=w240-h480-rw"
+  },
+  {
+   "name": "Radio Mix 360 | · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sp001.servidoresph.com:7035/stream"
+    }
+   ],
+   "logo": "https://radiomix360.cl/favicon.png"
+  },
+  {
+   "name": "Distorsion FM FLAC · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radioemisoras.cl/distorsion.flac"
+    }
+   ]
+  },
+  {
+   "name": "Radio Club 80: Retro · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.radioclub80.cl:8022/retro80.flac"
+    }
+   ],
+   "logo": "https://cdn.sanity.io/images/orhkaa59/production/143a67d9a64de62032bdb8f06b0e665f82a62d4a-1080x1080.jpg?w=384&q=75"
+  },
+  {
+   "name": "Bío-Bío Concepción 98.1 · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://unlimited3-cl.dps.live/biobioconcepcion/aac/icecast.audio"
+    }
+   ]
+  },
+  {
+   "name": "Beethoven - Santiago FM · CL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://unlimited4-us.dps.live/beethovenfm/aac/icecast.audio"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Logo_Radio_Beethoven_FM.png/800px-Logo_Radio_Beethoven_FM.png"
+  },
+  {
+   "name": "Caracol Radio (Bogotá) - 100.9 FM / 810 · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac"
+    }
+   ],
+   "logo": "https://caracol.com.co/pf/resources/caracol-colombia/touch-icon-ipad.png?d=174"
+  },
+  {
+   "name": "Radioacktiva (Bogotá) - 97.9 FM - HJJK - · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVAAAC.aac"
+    }
+   ],
+   "logo": "https://www.radioacktiva.com/wp-content/uploads/2024/12/cropped-favicon-new1-180x180.png"
+  },
+  {
+   "name": "Olímpica Stereo (Medellín) 104.9-FM · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac"
+    }
+   ],
+   "logo": "https://olimpicastereo.com.co/wp-content/uploads/2019/12/Logo_olimpica_stereologo.png"
+  },
+  {
+   "name": "LOS40 Colombia · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC.aac"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/p1306541/images/logod.png"
+  },
+  {
+   "name": "Bésame (Medellín) 94.9 FM · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC.aac"
+    }
+   ],
+   "logo": "https://www.besame.fm/wp-content/uploads/2020/11/cropped-favicon-besame-32x32.png"
+  },
+  {
+   "name": "Colombia Salsa Dura · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://play10.tikast.com/proxy/colsalsadura?mp=/stream"
+    }
+   ],
+   "logo": "https://colombiacrossover.com/wp-content/uploads/Logo-colombia-salsa-dura-png-1024x985.png"
+  },
+  {
+   "name": "Mix (Medellín) 89.9 FM · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac"
+    }
+   ],
+   "logo": "https://mixradio.co/icon?b8748d2f62517688"
+  },
+  {
+   "name": "Olímpica Stéreo 104.5 Cali · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CALI.mp3"
+    }
+   ],
+   "logo": "https://olimpicastereo.com.co/_next/image?url=https%3A%2F%2Fstrapi-aws-s3-images-olimpica-stereo-bucket.s3.us-east-1.amazonaws.com%2Flogo_olimpica_stereo_179b80381a.webp&w=384&q=75"
+  },
+  {
+   "name": "La Mega (Medellín) 92.9 FM · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632cb48f613bac0856b931ab"
+    }
+   ]
+  },
+  {
+   "name": "Salsa y mas Cali · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/42w3pfn7pzzuv"
+    }
+   ],
+   "logo": "https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/YlhOoehrohBhfDGCefjS_yR_5GOAfXYHkcld-YID0mg/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EtdGZCaXdrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EtckN4bEFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4MzY5NzEwMzAwMA.webp"
+  },
+  {
+   "name": "Salsa Latina · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://play10.tikast.com/proxy/zsalsalatina?mp=/stream"
+    }
+   ],
+   "logo": "https://cdn.mytuner.mobi/static/ctr/images/country/co.png"
+  },
+  {
+   "name": "Olímpica Stereo(Bogotá) · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac"
+    }
+   ],
+   "logo": "https://olimpicastereo.com.co/icon?b8748d2f62517688"
+  },
+  {
+   "name": "La FM Plus 96.9 - Medellín · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632cb5dd08346a0889655d9d"
+    }
+   ],
+   "logo": "https://platform-static.cdn.mdstrm.com/player/multilive/690224a58252c73250037045_1761748133536.png"
+  },
+  {
+   "name": "Medellin 104.9 - Olimpica Stereo · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac?1707017722"
+    }
+   ],
+   "logo": "http://www.olimpicastereo.com.co/icon?b8748d2f62517688"
+  },
+  {
+   "name": "Tropicana (Medellín) 98.9 FM · CO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/TR_MEDELLINAAC.aac"
+    }
+   ],
+   "logo": "https://www.tropicanafm.com/wp-content/uploads/2021/02/cropped-favicon_tropicana-32x32.png"
+  },
+  {
+   "name": "Radio Oxígeno · PE",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8"
+    }
+   ],
+   "logo": "https://graph.facebook.com/RadioOxigenoFM/picture?width=200&height=200"
+  },
+  {
+   "name": "La Noventera · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://host.gometri.com/proxy/lanoventera/stream/"
+    }
+   ],
+   "logo": "https://static-media.streema.com/media/cache/8b/d3/8bd399b199aaed5951244fd124dab993.jpg"
+  },
+  {
+   "name": "Radio RPP Noticias · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio"
+    }
+   ],
+   "logo": "https://mds.rpp-noticias.io/static/img/favicons/apple-touch-icon-120x120.png"
+  },
+  {
+   "name": "Radio Exitosa · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561"
+    }
+   ],
+   "logo": "https://statics.exitosanoticias.pe/exitosa/img/global/favicon.png"
+  },
+  {
+   "name": "Radio Cumbia Mix · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio"
+    }
+   ]
+  },
+  {
+   "name": "Radio Panamericana · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio"
+    }
+   ],
+   "logo": "https://static-media.streema.com/media/cache/88/74/8874c7e02e56f56b4d18607b234c95ba.jpg"
+  },
+  {
+   "name": "La Salsa Maestra · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/c1skkw28pfeuv"
+    }
+   ],
+   "logo": "https://i.imgur.com/rMKkm0b.png"
+  },
+  {
+   "name": "Radio Mágica 88.3 FM · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9&amp;pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUo&amp;sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUI&amp;uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u&amp;es=pe-p1-p-e-xm2-audio.cdn.mdstrm.com&amp;ote=1767062598351&amp;ot=f8MpWy_qc1rzl0h33cbq6g&amp;proto=https&amp;pz=us&amp;cP=128000&amp;awCollectionId=68386a6e44ba64f6064b25c9&amp;liveId=6839e28eb3fdc597ac2e2e43&amp;listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u"
+    }
+   ],
+   "logo": "https://mmo.aiircdn.com/766/64637f9984614.png"
+  },
+  {
+   "name": "La Inolvidable 93.7 FM · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4"
+    }
+   ],
+   "logo": "https://mmo.aiircdn.com/766/69c18f5b26674.png"
+  },
+  {
+   "name": "Radio Moda 97.3 FM · PE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd"
+    }
+   ],
+   "logo": "https://static-media.streema.com/media/cache/96/c3/96c30e7a59031307d30f29c426f20a37.png"
+  },
+  {
+   "name": "24/7 Deep Sleep Music Relaxing · PY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/30drqrdsyc9uv"
+    }
+   ],
+   "logo": "https://ui-avatars.com/api/?name=24%2F7+Deep+Sleep+Music+Relaxing&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true"
+  },
+  {
+   "name": "Rock&Pop Paraguay · PY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cp9.serverse.com/proxy/rockandpop/stream"
+    }
+   ],
+   "logo": "https://rockandpop.com.py/wp-content/uploads/2020/06/cropped-cropped-logorockas-180x180-1-180x180.png"
+  },
+  {
+   "name": "Tereré Mix Paraguay · PY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/a0z8gjrlucluv"
+    }
+   ],
+   "logo": "https://zeno.fm/apple-icon-120x120.png"
+  },
+  {
+   "name": "100% Reggaeton Radio · PY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/8wup8yd9dm0uv"
+    }
+   ],
+   "logo": "https://ui-avatars.com/api/?name=100%25+Reggaeton+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true"
+  },
+  {
+   "name": "Radio Amor 95.9FM · PY",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://copaco.desdeparaguay.net/movamor/movamor.stream/playlist.m3u8"
+    }
+   ],
+   "logo": "https://www.facebook.com/favicon.ico"
+  },
+  {
+   "name": "Tropicalia 93.9FM · PY",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://rds3.desdeparaguay.net/movtropicalia/movtropicalia.stream/playlist.m3u8"
+    }
+   ],
+   "logo": "https://www.tropicalia.com.py/dist/images/apple-touch-icon.png"
+  },
+  {
+   "name": "Musica Para tomar y Recordar entre Cumbi · PY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/ew91g7eb2hhvv"
+    }
+   ],
+   "logo": "https://ui-avatars.com/api/?name=Musica+Para+tomar+y+Recordar+entre+Cumbi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true"
+  },
+  {
+   "name": "Vallenatos Romanticos con Monchi Bogarin · PY",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/4neferxbzy8uv"
+    }
+   ],
+   "logo": "https://ui-avatars.com/api/?name=Vallenatos+Romanticos+con+Monchi+Bogarin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true"
+  },
+  {
+   "name": "Radio Cumbia 90s · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://emiteradio.com/proxy/cumbia90s?mp=/stream"
+    }
+   ]
+  },
+  {
+   "name": "Radio Gigante Bolivia · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cloudstream2032.conectarhosting.com:7311/;"
+    }
+   ]
+  },
+  {
+   "name": "Red Uyuni: Radio Recuerdos · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://emiteradio.com/proxy/uyuni2?mp=/stream"
+    }
+   ]
+  },
+  {
+   "name": "Radio Fides La Paz · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s13712/images/logog.png?t=154460"
+  },
+  {
+   "name": "Radio Ritmo 97.3 FM · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://azura1.bitstreaming.net/listen/radio_ritmo/radio.aac"
+    }
+   ],
+   "logo": "https://radioritmobolivia.com/wp-content/uploads/2019/01/1024x500.png"
+  },
+  {
+   "name": "Stereo97 · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.consultoradas.com/8340/stream"
+    }
+   ],
+   "logo": "https://graph.facebook.com/Stereo97Bolivia/picture?type=large"
+  },
+  {
+   "name": "Radio Folklorica Uyuni · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://emiteradio.com/proxy/uyuni?mp=/stream"
+    }
+   ]
+  },
+  {
+   "name": "Radio Chacaltaya · BO",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast6.asurahosting.com/proxy/irfradio/stream"
+    }
+   ],
+   "logo": "https://graph.facebook.com/chacaltaya93.7/picture?width=200&height=200"
+  },
+  {
+   "name": "Radio La Otra - 91.3 FM · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://laotrafm.makrodigital.com/stream/laotrafmquito"
+    }
+   ]
+  },
+  {
+   "name": "Radio Canela Pichincha · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://canelaradio.makrodigital.com:9280/stream"
+    }
+   ]
+  },
+  {
+   "name": "La Nueva Unica · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streamingecuador.net:8035/stream"
+    }
+   ],
+   "logo": "https://radiounica945.com/wp-content/uploads/2024/03/LogoLaUnica2024.png"
+  },
+  {
+   "name": "Radio América 104.5 FM · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streamingecuador.com:7030/stream?1657848016283"
+    }
+   ]
+  },
+  {
+   "name": "Radio Disney Ecuador 93.7 FM Guayaquil - · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ECU_GYAAC.aac"
+    }
+   ],
+   "logo": "https://ec.radiodisney.com/favicon.ico"
+  },
+  {
+   "name": "la chismosa · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sp.dattavolt.com/8052/stream"
+    }
+   ],
+   "logo": "https://lachismosafm.ec/wp-content/uploads/elementor/thumbs/LOGO-LA-CHISMOSA-qis9zqmwpdkd3vsuxzl4s8l65m4b877e574iskpse8.png"
+  },
+  {
+   "name": "La 961 - Suprema estacion · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://dattavolt.com/8150/stream"
+    }
+   ],
+   "logo": "https://www.la961.com/images2/logo961.png"
+  },
+  {
+   "name": "HCJB La Voz de los Andes 89.3 FM · EC",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streamingecuador.net:8287/hcjb"
+    }
+   ]
+  },
+  {
+   "name": "Caracas. Salsa Romántica... · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/ftly191pojttv"
+    }
+   ],
+   "logo": "https://zenoimages.s3.us-west-001.backblazeb2.com/0554b123-d7ae-4423-82d8-a969a6f97871/cards/3b6a52c2-0705-4968-8d5e-a43023c4c452 "
+  },
+  {
+   "name": "Navidad Venezuela · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/vbvpvf6a6uvtv"
+    }
+   ],
+   "logo": "https://zenoimages.s3.us-west-001.backblazeb2.com/42972fb8-ace5-40ab-a46f-7c5097b34541/cards/2cf036a7-51b5-44e6-84c1-53e5e552b863 "
+  },
+  {
+   "name": "Radio Cristiana Venezuela · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/r7zrx18xcfhvv"
+    }
+   ],
+   "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/x8lKEbh9hnkUvJKn-nDY2CsHWVjIs7XvxGKYdRkLteI/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHcxNDdHM3dnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0l2TE9sNkFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTk2NDAxOTAwMA.webp"
+  },
+  {
+   "name": "Radio La Romantica · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/28hgnyp8568uv"
+    }
+   ],
+   "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/DjYp_OR2CCDutCHOdv6zBebZIK9Y8wxbmRPZOQDWzSs/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHc2TDNWalFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHdtUFhTM1FnTW9nRUVlbVZ1YncvaW1hZ2Uv.webp"
+  },
+  {
+   "name": "Radio Retro · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/07brb24epkhvv"
+    }
+   ],
+   "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/TF_wMBFbZWl97sSY0s58Lj9N6p8cHisriaUDEGk1pxA/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHc2TDNWalFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0lxZFhGMFFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4MjI2NjYxMTAwMA.webp"
+  },
+  {
+   "name": "Caracas. Salsa Brava... · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/fq0c9ohszctuv"
+    }
+   ],
+   "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/SYCYOPUdV8Ho1PV7IQG4SeglGWv_yN7Z6_lpsMRbNIY/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZDRiNGE4NjgtNzIyNi00NTZkLTk5ZmUtZDNkYTA0ZmM4YmU4L2ltYWdlLz91PTE3Mjk1OTIxNTAwMDA.webp"
+  },
+  {
+   "name": "Estereo 88.7 FM · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/3e2keb1e7tzuv"
+    }
+   ]
+  },
+  {
+   "name": "DJ Shaggy Venezuela Radio · VE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://laradiossl.online:9226/;"
+    }
+   ],
+   "logo": "https://cdn.onlineradiobox.com/img/l/5/60575.v24.png"
+  },
+  {
+   "name": "Rádio Jovem Pan 100.9 FM · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/c45wbq2us3buv"
+    }
+   ],
+   "logo": "https://img.radios.com.br/radio/lg/radio8829_1708517690.png"
+  },
+  {
+   "name": "Smooth Jazz Lounge · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge"
+    }
+   ],
+   "logo": "https://www.vip-radios.fm/favicon.ico"
+  },
+  {
+   "name": "Rádio Mix 106.3 FM · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac"
+    }
+   ],
+   "logo": "https://img.radios.com.br/radio/lg/radio13955_1720711597.png"
+  },
+  {
+   "name": "80 Hits Brasil · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stm5.painelcast.com:7662/stream"
+    }
+   ],
+   "logo": "https://i.ibb.co/5x1yHdR0/LOGO2025.png"
+  },
+  {
+   "name": "Sertaneja 106.7 · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sc4s.cdn.upx.com:8067/stream"
+    }
+   ],
+   "logo": "https://assets.clubefm.com.br/uploads/site/logo/2/106-sertaneja-4fff3e1f118ab621432fa4d74136e042e86b6eedbabf561ded0dfd61123d980e.png"
+  },
+  {
+   "name": "Bons Tempos FM · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://server02.ouvir.radio.br:8050/stream?1609720768800"
+    }
+   ],
+   "logo": "https://static.radios.com.br/img/apple-touch-icon.png"
+  },
+  {
+   "name": "Rádio Studio Flashback · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA"
+    }
+   ],
+   "logo": "https://pbs.twimg.com/media/GE7jNgZWQAEcxNb?format=png&name=240x240"
+  },
+  {
+   "name": "BR - The Classic Rock · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/nbq1aq62gd0uv"
+    }
+   ],
+   "logo": "https://cdn.onlineradiobox.com/img/l/5/94775.v6.png"
+  },
+  {
+   "name": "Rádio Band FM 96.1 FM · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC"
+    }
+   ],
+   "logo": "https://img.radios.com.br/radio/lg/radio10358_1526480428.jpg"
+  },
+  {
+   "name": "bandnews fm sp · BR",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8"
+    }
+   ],
+   "logo": "https://img.radios.com.br/radio/lg/radio24477_1579261235.jpg"
+  },
+  {
+   "name": "Rádio FM O Dia 99.7 FM · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://wz7.servidoresbrasil.com:8274/stream"
+    }
+   ],
+   "logo": "https://img.radios.com.br/radio/lg/radio229211_1706128532.jpeg"
+  },
+  {
+   "name": "CBN São Paulo · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac"
+    }
+   ]
+  },
+  {
+   "name": "Super Radio Tupi 96.5 · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://8923.brasilstream.com.br/stream"
+    }
+   ]
+  },
+  {
+   "name": "Rádio JB FM 99.9 · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401"
+    }
+   ],
+   "logo": "https://img.radios.com.br/radio/lg/radio13654_1668607474.jpg"
+  },
+  {
+   "name": "LOVETIMES - Romantic Music Hits · BR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://c15.radioboss.fm:8152/stream"
+    }
+   ],
+   "logo": "https://radiolovetimes.com/radio-lovetimes-images/radio-lovetimes-icon.png"
+  },
+  {
+   "name": "Classic Vinyl HD · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.walmradio.com:8443/classic"
+    }
+   ],
+   "logo": "https://icecast.walmradio.com:8443/classic.jpg"
+  },
+  {
+   "name": "Fox News Radio · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web"
+    }
+   ],
+   "logo": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png"
+  },
+  {
+   "name": "WALM 2 HD · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.walmradio.com:8443/walm2"
+    }
+   ],
+   "logo": "https://icecast.walmradio.com:8443/walm.jpg"
+  },
+  {
+   "name": "SomaFM Groove Salad (128k MP3) · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice6.somafm.com/groovesalad-128-mp3"
+    }
+   ],
+   "logo": "https://somafm.com/img3/groovesalad-400.jpg"
+  },
+  {
+   "name": "Only Hits K-Pop · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://kpop.onlyhit.us/play"
+    }
+   ],
+   "logo": "https://cdn.onlyhitsradio.net/logo/kpop.png"
+  },
+  {
+   "name": "Classic Vinyl HD Opus · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.walmradio.com:8443/classic_opus"
+    }
+   ],
+   "logo": "https://icecast.walmradio.com:8443/classic.jpg"
+  },
+  {
+   "name": "ROCK FM Classic Rock · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?"
+    }
+   ],
+   "logo": "http://www.my-radios.com/favicon.ico"
+  },
+  {
+   "name": "SomaFM Indie Pop Rocks! (128k AAC) · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice6.somafm.com/indiepop-128-aac"
+    }
+   ],
+   "logo": "https://somafm.com/img3/indiepop-400.jpg"
+  },
+  {
+   "name": "KEXP · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue"
+    }
+   ],
+   "logo": "https://www.kexp.org/static/assets/img/logo-header.svg"
+  },
+  {
+   "name": "SomaFM Secret Agent (128k MP3) · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice6.somafm.com/secretagent-128-mp3"
+    }
+   ],
+   "logo": "https://somafm.com/img3/secretagent-400.jpg"
+  },
+  {
+   "name": "MSNBC · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://tunein.cdnstream1.com/3511_96.mp3"
+    }
+   ],
+   "logo": "https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png"
+  },
+  {
+   "name": "Top Hits · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://api.onlyhit.us/tophits"
+    }
+   ],
+   "logo": "https://cdn.onlyhitsradio.net/logo/tophits.png"
+  },
+  {
+   "name": "metal rock radio · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://kathy.torontocast.com:2800/;"
+    }
+   ]
+  },
+  {
+   "name": "80s Drive · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://samcloud.spacial.com/api/listen?sid=111415&m=sc&rid=293634&t=ssl?&80sradio128mp3stereo44"
+    }
+   ],
+   "logo": "https://static2.mytuner.mobi/media/tvos_radios/s39agjsfxs3v.png"
+  },
+  {
+   "name": "Christmas Vinyl HD · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.walmradio.com:8443/christmas"
+    }
+   ],
+   "logo": "https://icecast.walmradio.com:8443/christmas.png"
+  },
+  {
+   "name": "181.FM - Christmas Classics · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://listen.181fm.com/181-xtraditional_128k.mp3"
+    }
+   ],
+   "logo": "http://www.181.fm/favicon.ico"
+  },
+  {
+   "name": "SomaFM Underground 80s (128k MP3) · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice4.somafm.com/u80s-128-mp3"
+    }
+   ],
+   "logo": "https://somafm.com/img3/u80s-400.png"
+  },
+  {
+   "name": "SomaFM Christmas Lounge 256k · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice6.somafm.com/christmas-256-mp3"
+    }
+   ],
+   "logo": "https://somafm.com/img3/christmas-400.jpg"
+  },
+  {
+   "name": "SomaFM Space Station Soma (128k AAC) · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice6.somafm.com/spacestation-128-aac"
+    }
+   ],
+   "logo": "https://somafm.com/img3/spacestation-400.png"
+  },
+  {
+   "name": "SomaFM Left Coast 70s (320k MP3) · US",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice6.somafm.com/seventies-320-mp3"
+    }
+   ],
+   "logo": "https://somafm.com/img3/seventies400.jpg"
+  },
+  {
+   "name": "Heart 80s · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/Heart80sMP3"
+    }
+   ],
+   "logo": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png"
+  },
+  {
+   "name": "BBC World Service · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
+    }
+   ],
+   "logo": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg"
+  },
+  {
+   "name": "CAPITAL - The UK's No.1 Hit Music Statio · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/CapitalUK"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s241396/images/logod.jpg"
+  },
+  {
+   "name": "Heart 90s · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/Heart90sMP3"
+    }
+   ],
+   "logo": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png"
+  },
+  {
+   "name": "Gold · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/GoldMP3"
+    }
+   ],
+   "logo": "https://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png"
+  },
+  {
+   "name": "talkSPORT · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radio.talksport.com/stream"
+    }
+   ],
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAcdmwRcs4FcWk_OQqxq4EyZH5YA7ixM2dvQ&usqp=CAU"
+  },
+  {
+   "name": "Smooth Chill · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/ChillMP3"
+    }
+   ],
+   "logo": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png"
+  },
+  {
+   "name": "Classic FM HD · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80"
+    }
+   ],
+   "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/a7/bf/bda7bf4f-16e9-6b60-0d87-a39d432b505e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/492x0w.webp"
+  },
+  {
+   "name": "Heart Dance · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/HeartDanceMP3"
+    }
+   ],
+   "logo": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png"
+  },
+  {
+   "name": "BBC News HD (720P) · GB",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/24/BBC_News_HD_Logo.svg/2560px-BBC_News_HD_Logo.svg.png"
+  },
+  {
+   "name": "PLANET ROCK: Where Rock Lives · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s2377/images/logod.png"
+  },
+  {
+   "name": "KISS - The Best Vibes & Energy · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s6004/images/logod.png"
+  },
+  {
+   "name": "BBC Radio One · GB",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_one.m3u8"
+    }
+   ],
+   "logo": "https://cdn-radiotime-logos.tunein.com/s24939q.png"
+  },
+  {
+   "name": "Smooth Christmas · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ice.musicradio.com/SmoothXmasMP3"
+    }
+   ]
+  },
+  {
+   "name": "TMM 1 · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://listen-msmn.sharp-stream.com/nme1.mp3"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s159857/images/logod.png"
+  },
+  {
+   "name": "Magic Radio UK · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag"
+    }
+   ],
+   "logo": "https://www.celsoazevedo.com/files/2025/magic.png"
+  },
+  {
+   "name": "VIRGIN RADIO UK: Rock‘n’Roll Radio From · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://virgin.live.stream.broadcasting.news/stream"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s266113/images/logod.png"
+  },
+  {
+   "name": "Classic FM Calm · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ice.musicradio.com/ClassicFMCalmMP3"
+    }
+   ]
+  },
+  {
+   "name": "LBC News · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://media-ssl.musicradio.com/LBCNewsUK"
+    }
+   ],
+   "logo": "https://herald.musicradio.com/media/02a3caa1-dacf-47b1-ad54-c10728b66cd9.png"
+  },
+  {
+   "name": "Greatest Hits Radio · GB",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1"
+    }
+   ],
+   "logo": "https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/381.svg?ver=1545132394"
+  },
+  {
+   "name": "RTL · FR",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8"
+    }
+   ],
+   "logo": "https://duckduckgo.com/i/035a5e15d396c67a.png"
+  },
+  {
+   "name": "RMC Info Talk Sport · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web"
+    }
+   ],
+   "logo": "https://rmc.bfmtv.com/android-icon-192x192.png"
+  },
+  {
+   "name": "Europe 1 · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://europe1.lmn.fm/europe1.mp3"
+    }
+   ],
+   "logo": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg"
+  },
+  {
+   "name": "Nostalgie HQ · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station="
+    }
+   ],
+   "logo": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png"
+  },
+  {
+   "name": "Nrj Hits · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits"
+    }
+   ],
+   "logo": "https://img.nrj.fr/8loJFyDgG_Gm_fgnk1fhkYIewhI=/medias%2F2021%2F06%2Flogo-nrj_60db2627d4729.svg"
+  },
+  {
+   "name": "EuroDance 90 radio · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323"
+    }
+   ],
+   "logo": "https://eurodance90.fr/favicon.ico"
+  },
+  {
+   "name": "Chérie FM · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cdnradio.streamakaci.com/cheriefm1.mp3"
+    }
+   ],
+   "logo": "https://media.info/l/o/6/6812.1503485369.png"
+  },
+  {
+   "name": "FIP · FR",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.radiofrance.fr/fip/fip.m3u8"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/fr/thumb/d/d5/FIP_logo_2005.svg/1024px-FIP_logo_2005.svg.png"
+  },
+  {
+   "name": "RFI-Chinese · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Rire et Chansons Sketches · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streaming.nrjaudio.fm/ou8oqegk7oiu?aw_0_1st.station=Rire-Chansons-SKETCHES&origine=mytuner"
+    }
+   ],
+   "logo": "https://img.nrj.fr/pIABw7XJL-WSr_yM15yCzAxG394=/360x360/smart/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Frire%2Flogos%2F640x640%2FRIRE-WR-Sketches.jpg"
+  },
+  {
+   "name": "France Inter · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.radiofrance.fr/franceinter-hifi.aac"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/France_Inter_logo_2021.svg"
+  },
+  {
+   "name": "NRJ Paris · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streaming.nrjaudio.fm/ou5k6tirv93h"
+    }
+   ],
+   "logo": "https://cdn.uc.assets.prezly.com/b1be11c1-7593-48e0-b0d3-dfedd93ef5a2/-/preview/512x512/-/format/png/Newsroom%20Icon-NRJ.png"
+  },
+  {
+   "name": "France Info · FR",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.radiofrance.fr/franceinfo/franceinfo_hifi.m3u8"
+    }
+   ],
+   "logo": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png"
+  },
+  {
+   "name": "Radio Classique · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Skyrock Klassics · FR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr&tvr_section1=64aac"
+    }
+   ],
+   "logo": "https://skyrock.fm/favicon.ico"
+  },
+  {
+   "name": "Radio Armisa · IT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://onair.armisa.it/listen/armisa/radio.mp3"
+    }
+   ],
+   "logo": "https://armisa.it/assets/favicon/android-chrome-512x512.png"
+  },
+  {
+   "name": "Radio Italia Solo Musica Italiana · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8"
+    }
+   ],
+   "logo": "https://www.radioitalia.it/images/logo-radioitalia.png"
+  },
+  {
+   "name": "Virgin Radio Italy · IT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icy.unitedradio.it/Virgin.mp3"
+    }
+   ],
+   "logo": "https://www.virginradio.it/wp-content/themes/virgin-radio-theme/public/images/VRG-symbol-footer.066739.png"
+  },
+  {
+   "name": "Radio Deejay · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8"
+    }
+   ],
+   "logo": "https://www.deejay.it/favicon.ico"
+  },
+  {
+   "name": "RTL 102.5 · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8"
+    }
+   ],
+   "logo": "https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png"
+  },
+  {
+   "name": "70 80 90 · IT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://rblive.it:8170/radio.mp3"
+    }
+   ],
+   "logo": "https://www.radio708090.it/wp-content/uploads/2021/10/708090-160-150x150.png"
+  },
+  {
+   "name": "m2o · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8"
+    }
+   ],
+   "logo": "https://www.radioindiretta.fm/img-radio/m2o-radio.jp"
+  },
+  {
+   "name": "RDS 100% Grandi Successi · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "Radio 105 · IT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast.unitedradio.it/Radio105.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Sportiva · IT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sportiva.inmystream.it/stream/sportiva"
+    }
+   ],
+   "logo": "https://www.radiosportiva.com/wp-content/uploads/2021/10/256x256-px-soluzione-2.png"
+  },
+  {
+   "name": "Radio Freccia · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_audio.m3u8"
+    }
+   ],
+   "logo": "https://cloud.radiofreccia.it/assets/www.radiofreccia.it/1.0.43/img/logo/android-icon-192x192.png"
+  },
+  {
+   "name": "Radio Capital · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8"
+    }
+   ],
+   "logo": "https://www.capital.it/wp-content/themes/network-capital/favicon.ico"
+  },
+  {
+   "name": "RTL 102.5 Disco · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/Sz3kCA55PrRh/playlist_audio.m3u8"
+    }
+   ],
+   "logo": "https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png"
+  },
+  {
+   "name": "RDS - Radio Dimensione Suono · IT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "Lattemiele · IT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sr15.inmystream.it:8000/stream"
+    }
+   ],
+   "logo": "https://www.lattemiele.com/wp-content/uploads/2020/07/cropped-logo-autore-lm-32x32.png"
+  },
+  {
+   "name": "MANGORADIO · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mangoradio.stream.laut.fm/mangoradio"
+    }
+   ],
+   "logo": "https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp"
+  },
+  {
+   "name": "SWR3 · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://liveradio.swr.de/sw282p3/swr3/play.mp3"
+    }
+   ],
+   "logo": "https://swr3.de/assets/swr3/icons/apple-touch-icon.png"
+  },
+  {
+   "name": "Deutschlandfunk | DLF | MP3 128k · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web"
+    }
+   ],
+   "logo": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png"
+  },
+  {
+   "name": "Bayern 3 · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid"
+    }
+   ],
+   "logo": "https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512"
+  },
+  {
+   "name": "1LIVE · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3"
+    }
+   ],
+   "logo": "https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png"
+  },
+  {
+   "name": "# TOP 100 DJ CHARTS - DJ REMIX & CHARTS · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts"
+    }
+   ],
+   "logo": "https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png"
+  },
+  {
+   "name": "Deutschlandfunk | DLF | AAC 192k · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://st01.sslstream.dlf.de/dlf/01/high/aac/stream.aac?aggregator=web"
+    }
+   ],
+   "logo": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png"
+  },
+  {
+   "name": "IBIZA CHILLOUT LOUNGE - Ambient, Deep Ho · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://0nlineradio.radioho.st/lounge-ibiza-chillout-lounge?ref=rb26"
+    }
+   ],
+   "logo": "https://i.ibb.co/jPkfdprq/rb-Ibiza.png"
+  },
+  {
+   "name": "OLDIE ANTENNE · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer"
+    }
+   ],
+   "logo": "https://www.oldie-antenne.de/logos/oldie-antenne/apple-touch-icon.png"
+  },
+  {
+   "name": "BR24 · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://dispatcher.rndfnk.com/br/br24/live/mp3/mid"
+    }
+   ],
+   "logo": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c3ab9296f3b282bf?w=512"
+  },
+  {
+   "name": "WDR4 · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3"
+    }
+   ],
+   "logo": "https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg"
+  },
+  {
+   "name": "Radio Regenbogen Christmas Hits · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser"
+    }
+   ],
+   "logo": "https://cdn.regenbogen.de/sites/default/files/scald/image/RR2_Christmas_Rock_600x600.jpg"
+  },
+  {
+   "name": "Deutschlandfunk | DLF | OPUS 24k · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://st01.sslstream.dlf.de/dlf/01/low/opus/stream.opus?aggregator=web"
+    }
+   ],
+   "logo": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png"
+  },
+  {
+   "name": "_DEEJAY REMIXE_ Your Radio for finest Ho · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio"
+    }
+   ],
+   "logo": "https://i.ibb.co/sP4q4Wh/breakz-fm-logo-fav.png "
+  },
+  {
+   "name": "#CLUB CHARTS -> TOP 100 || IMMER AKTUELL · DE",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radio.breakz.fm/?ref=club2-71"
+    }
+   ],
+   "logo": "https://i.ibb.co/m5jrHLWC/DJ-CLUB-CHARTS.png"
+  },
+  {
+   "name": "Rádio Comercial · PT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8"
+    }
+   ],
+   "logo": "https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png"
+  },
+  {
+   "name": "TSF Rádio Notícias · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://directo.tsf.pt/tsfdirecto.mp3"
+    }
+   ],
+   "logo": "https://www.celsoazevedo.com/files/2024/tsf.png"
+  },
+  {
+   "name": "RFM · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://23603.live.streamtheworld.com/RFMAAC.aac"
+    }
+   ],
+   "logo": "https://rfmsite-images.azureedge.net/icons/touch-icon-iphone-retina.png"
+  },
+  {
+   "name": "Antena 1 (Portugal) · PT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8?DVR"
+    }
+   ],
+   "logo": "https://www.celsoazevedo.com/files/2022/antena-1.png"
+  },
+  {
+   "name": "Cidade FM · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-icy.bauermedia.pt/cidade.mp3"
+    }
+   ],
+   "logo": "https://cidade.fm/favicon.ico"
+  },
+  {
+   "name": "M80 Rádio – Ballads · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-icy.bauermedia.pt/m80ballads.aac"
+    }
+   ]
+  },
+  {
+   "name": "Antena 3 (Portugal) · PT",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8?DVR"
+    }
+   ],
+   "logo": "https://i.ibb.co/1rcQ9sr/1-143718101410.webp"
+  },
+  {
+   "name": "M80 Rádio – Portugal · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-icy.bauermedia.pt/m80nacional.aac"
+    }
+   ],
+   "logo": "http://webradiodirectory.com/wp-content/uploads/2021/01/f506762ed247f010c6c41c494c279e57.jpg"
+  },
+  {
+   "name": "Wonder 80's · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://80.streeemer.com/listen/80s/radio.mp3"
+    }
+   ],
+   "logo": "https://static2.mytuner.mobi/media/tvos_radios/2C5DZ9pVXS.jpg"
+  },
+  {
+   "name": "M80 Rádio – 60s · PT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-icy.bauermedia.pt/m8060.aac"
+    }
+   ],
+   "logo": "http://webradiodirectory.com/wp-content/uploads/2021/01/fe90a6d0b5158acae63737fe4b9b204f.jpg"
+  },
+  {
+   "name": "Retro-Ko Radio · JP",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radio.retroko.com/listen/retroko/radio.mp3"
+    }
+   ],
+   "logo": "https://radio.retroko.com/static/uploads/browser_icon/original.1794115059.png"
+  },
+  {
+   "name": "NHK WORLD RADIO · JP",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media2/index.m3u8"
+    }
+   ],
+   "logo": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg"
+  },
+  {
+   "name": "BOX : Japan City Pop - 日本のシティポップ · JP",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://play.streamafrica.net/japancitypop"
+    }
+   ],
+   "logo": "https://assets.radioapi.me/radios/01J65CR99GVHS3A7CT7D53C415.jpg"
+  },
+  {
+   "name": "SOUND UP STATION NFRS · JP",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream2.rcast.net/70945"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/ficons/1173e1_15807acf4a474b03a67c854178f38727~mv2.ico"
+  },
+  {
+   "name": "Gensokyo Radio · JP",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.gensokyoradio.net/3"
+    }
+   ],
+   "logo": "https://gensokyoradio.net/favicon.ico"
+  },
+  {
+   "name": "NHKワールド・ラジオ日本 · JP",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8"
+    }
+   ],
+   "logo": "https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png"
+  },
+  {
+   "name": "Anime Para Ti · JP",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/qpn8mkt8c4duv"
+    }
+   ],
+   "logo": "https://images.zeno.fm/TrBD3tEtOJbMAdKu3XR64pWUT2XTjBhzgn2n2w_lFnE/rs:fit:500:500/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNBeF92bDF3b01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNBZ0lEeWlBb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9NTAweDUwMCZ1cGRhdGVkPTE2NjI3NzM0MjEwMDA.webp"
+  },
+  {
+   "name": "J-Pop Christmas · JP",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast3.torontocast.com:1170/;"
+    }
+   ],
+   "logo": "https://moremalc.com/jc512.jpeg"
+  },
+  {
+   "name": "# RdMix Classic Rock 70s 80s 90s · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast1.torontocast.com:4610/stream"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg"
+  },
+  {
+   "name": "REGGAE CHILL CAFE · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://maggie.torontocast.com:2020/stream/reggaechillcafe"
+    }
+   ]
+  },
+  {
+   "name": "# 100 GREATEST HEAVY METAL · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast1.torontocast.com:4660/stream"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg"
+  },
+  {
+   "name": "# 70s 80s 90s RdMix Network · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast1.torontocast.com:1830/stream"
+    }
+   ]
+  },
+  {
+   "name": "# RdMix DJSET 70s 80s 90s · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast1.torontocast.com:4560/stream"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/media/f361b3_ee09b4fc28354c5287c3be2392e0b1e3~mv2.png"
+  },
+  {
+   "name": "A MISSISSIPPI BLUES · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391"
+    }
+   ],
+   "logo": "https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-26/7358e7e8c2649a65c1a9d821887e32e3.ico.png"
+  },
+  {
+   "name": "100% ACID JAZZ · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://mpc1.mediacp.eu:8356/stream"
+    }
+   ],
+   "logo": "https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2024-10-25/f83dbfeda4fbcf3399eb5afd0949c4b1.ico.png"
+  },
+  {
+   "name": "# RdMix Italo Disco 80s · CA",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://cast1.torontocast.com:2130/stream"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/media/f361b3_12e18c80af1f44a283eb3115b0ddd750~mv2.jpg"
+  },
+  {
+   "name": "Christmas Hits Radio NL · NL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream06.dotpoint.nl:8006/stream"
+    }
+   ]
+  },
+  {
+   "name": "Intense Radio - We love Dance 256K · NL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://secure.live-streams.nl/main"
+    }
+   ],
+   "logo": "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg"
+  },
+  {
+   "name": "Radio 10 · NL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO10.mp3?dist=radio10_web&amp;ttag=talpa_consent:0&amp;gdpr=1&amp;gdpr_consent=CPR8CQMPR8CRCADABCNLB7CgAAAAAEJAAAAAAAAMEgKgAVAAuACAAGQARAAmgBPADEAH4AQAAjABXADvAIQARYAjgBOwCsgIpAXmAwQAsJAJAAqACAAGQARAAmABPAHeARwBeY6AWABUAEAAMgAiABMACeAGIAd4BFgCOALzHAAwALgCuAIQUgFgAVABAADIAIgATAAngBiAHeARYAjgC8ygAIAC4BOyQAEAC5KAMAEQAJgAYgB3gEcAXmQgCABMADEAO8AjgYACAK4VADACYARwBeYyAGAEwAjgC8w.YAAAAAAAA4AA"
+    }
+   ],
+   "logo": "https://www.radio10.nl/favicon.ico"
+  },
+  {
+   "name": "Sky Radio · NL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://www.mp3streams.nl/zender/skyradio/stream/8-mp3-128"
+    }
+   ],
+   "logo": "https://www.skyradio.nl/favicon.ico"
+  },
+  {
+   "name": "Qmusic · NL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3"
+    }
+   ],
+   "logo": "https://qmusic.nl/assets/qmusic-a1d81a5f88375b3c5507cbc0b064ce1fc8778a076a245bddfd4f2a3e2417c330.png"
+  },
+  {
+   "name": "Sky Radio Christmas · NL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://29043.live.streamtheworld.com/SRGSTR08.mp3"
+    }
+   ],
+   "logo": "https://images.talpa.digital/fetch/f_webp,c_limit,w_3840,q_auto/https%3A%2F%2Fimages.ctfassets.net%2Fm3kfiwxadki8%2F5q4OnCKXDLYNUuuJrhdMIe%2Fe7cdaae48f709f5e16ef4595b4a54a04%2Fsky-christmas-tile.png"
+  },
+  {
+   "name": "Radio Swiss Jazz (AAC 192) · CH",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192"
+    }
+   ],
+   "logo": "https://www.radioswissjazz.ch/social-media/rsj-web.png"
+  },
+  {
+   "name": "Radio SRF 3 · CH",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.srg-ssr.ch/m/drs3/aacp_32"
+    }
+   ],
+   "logo": "https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png"
+  },
+  {
+   "name": "Radio Swiss Classic DE (AAC 192) · CH",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192"
+    }
+   ],
+   "logo": "https://www.radioswissclassic.ch/social-media/rsc-web.png"
+  },
+  {
+   "name": "80s Forever - We Keep The 80s Alive · CH",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://premium.shoutcastsolutions.com/radio/8050/256.mp3"
+    }
+   ],
+   "logo": "https://www.80sforever.radio/favicon.ico"
+  },
+  {
+   "name": "Radio Pilatus · CH",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.streambase.ch/radiopilatus/mp3-192/chmedia/"
+    }
+   ],
+   "logo": "https://ch.az-cdn.ch/static/4.10.3/radiopilatus/device-icons/192x192.png"
+  },
+  {
+   "name": "Energy Bern (NRJ) · CH",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://energybern.ice.infomaniak.ch/energybern-high.mp3"
+    }
+   ],
+   "logo": "https://storage.energy.ch/broadcast/covers/channels/logo_v2_bern_1638178870.svg"
+  },
+  {
+   "name": "Christmas FM Non-stop! · FI",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://xmas-node1.zip.wf/live.aac"
+    }
+   ],
+   "logo": "https://zip.wf/chfm.jpg"
+  },
+  {
+   "name": "Hindi Gold Radio · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://azuracast.vibesounds.in:8010/radio.mp3"
+    }
+   ],
+   "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg"
+  },
+  {
+   "name": "Power POP · TR",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8"
+    }
+   ],
+   "logo": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817"
+  },
+  {
+   "name": "Dance Wave! · INT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://dancewave.online/dance.mp3"
+    }
+   ],
+   "logo": "https://dancewave.online/dw_logo.png"
+  },
+  {
+   "name": "Bollywood Gaane Purane · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/6n6ewddtad0uv"
+    }
+   ],
+   "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg"
+  },
+  {
+   "name": "DamarTurk FM · TR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881"
+    }
+   ],
+   "logo": "https://www.damarturkfm.com/favicon.ico"
+  },
+  {
+   "name": "KRAL FM · TR",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8"
+    }
+   ],
+   "logo": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2"
+  },
+  {
+   "name": "CNR-1 中国之声 · CN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://lhttp.qtfm.cn/live/15318317/64k.mp3"
+    }
+   ]
+  },
+  {
+   "name": "BIG 92.7 FM · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/dbstwo3dvhhtv"
+    }
+   ],
+   "logo": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png"
+  },
+  {
+   "name": "Diverse FM · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://carol.epichosts.co.uk:8570/;"
+    }
+   ],
+   "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg"
+  },
+  {
+   "name": "kishorekumarradio · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/0ghtfp8ztm0uv"
+    }
+   ],
+   "logo": "https://radiosindia.com/images/kishorekumarradio.jpg"
+  },
+  {
+   "name": "JOY TÜRK TURKEY · TR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-13 新闻（伴音） · CN",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "Kumar Sanu Radio · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-164.zeno.fm/shxt7qxapy8uv"
+    }
+   ],
+   "logo": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg"
+  },
+  {
+   "name": "РАДИО ВАНЯ · RU",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast-radiovanya.cdnvideo.ru/radiovanya"
+    }
+   ]
+  },
+  {
+   "name": "Alem Fm · TR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://turkmedya.radyotvonline.net/alemfmaac"
+    }
+   ],
+   "logo": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png"
+  },
+  {
+   "name": "怀集音乐之声 · CN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://lhttp.qingting.fm/live/4804/64k.mp3"
+    }
+   ],
+   "logo": "http://www.hj0758.cn/favicon.ico"
+  },
+  {
+   "name": "Filmy Mirchi · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg"
+    }
+   ],
+   "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/filmy-mirchi-hindi.jpg"
+  },
+  {
+   "name": "ORF Hitradio Ö3 | HQ · AT",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://orf-live.ors-shoutcast.at/oe3-q2a"
+    }
+   ],
+   "logo": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png"
+  },
+  {
+   "name": "Radio Hungama Bollywood Dil Se · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/143d7gty24zuv"
+    }
+   ],
+   "logo": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg"
+  },
+  {
+   "name": "Bollywood 2010's · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://drive.uber.radio/uber/bollywood2010s/icecast.audio"
+    }
+   ]
+  },
+  {
+   "name": "Radio 357 · PL",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0"
+    }
+   ],
+   "logo": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png"
+  },
+  {
+   "name": "国际新闻 · CN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://lhttp.qtfm.cn/live/20500172/64k.mp3"
+    }
+   ],
+   "logo": "https://pic.qtfm.cn/sso/48/1678171152584_a6BwhQSVz.png"
+  },
+  {
+   "name": "Iran International (HTTPS stream) · IR",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.radiojar.com/iintl_c"
+    }
+   ],
+   "logo": "https://www.iranintl.com/favicon.ico"
+  },
+  {
+   "name": "Русское Радио · RU",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://rusradio.hostingradio.ru/rusradio96.aacp"
+    }
+   ],
+   "logo": "https://cdn.onlineradiobox.com/img/l/8/248.v10.png"
+  },
+  {
+   "name": "Nostalgic Bollywood 90s · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://www.desizoneradio.com/relay3"
+    }
+   ]
+  },
+  {
+   "name": "清晨音乐台 · CN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://lhttp.qingting.fm/live/4915/64k.mp3"
+    }
+   ],
+   "logo": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg"
+  },
+  {
+   "name": "60sforever · IN",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.zeno.fm/btrks671ynhvv"
+    }
+   ],
+   "logo": "https://radiosindia.com/images/60sforever.jpg"
+  },
+  {
+   "name": "中廣新聞網 · TW",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://n03.rcs.revma.com/78fm9wyy2tzuv"
+    }
+   ],
+   "logo": "https://www.bcc.com.tw/images/lg1.jpg"
+  }
  ]
 }
