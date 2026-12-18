@@ -1300,7 +1300,8 @@
    "logo": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png",
    "label": "LOS40 Classic",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Rock"
   },
   {
    "name": "Cope Madrid FM · ES",
@@ -1313,7 +1314,8 @@
    "logo": "https://static.mytuner.mobi/media/tvos_radios/871/cope-madrid.51d780e3.png",
    "label": "Cope Madrid FM",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Otros"
   },
   {
    "name": "Radio Nacional de España - Radio 5 Todo · ES",
@@ -1326,7 +1328,8 @@
    "logo": "https://img2.rtve.es/css//rtve.2021/i/rtve-logos/logos_cadenas/radio-5_color.svg",
    "label": "Radio Nacional de España - Radio 5 Todo",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Otros"
   },
   {
    "name": "Kiss FM España · ES",
@@ -1339,7 +1342,8 @@
    "logo": "https://www.kissfm.es/wp-content/uploads/2020/09/favicon_KISS.jpg",
    "label": "Kiss FM España",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Años 90"
   },
   {
    "name": "RAC1 +1 · ES",
@@ -1352,7 +1356,8 @@
    "logo": "https://www.rac1.cat/apple-touch-icon-120x120.png",
    "label": "RAC1 +1",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "__80 EXITOS · ES",
@@ -1365,7 +1370,8 @@
    "logo": "https://assets.laut.fm/51443b263d4b82dd4e7c24b811b8ddd7?t=_640x640",
    "label": "__80 EXITOS",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Años 70"
   },
   {
    "name": "ROCK FM · ES",
@@ -1378,7 +1384,8 @@
    "logo": "https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png",
    "label": "ROCK FM",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Rock"
   },
   {
    "name": "RNE Radio Nacional · ES",
@@ -1391,7 +1398,8 @@
    "logo": "https://www.rtve.es/favicon.ico",
    "label": "RNE Radio Nacional",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Cadena Ser + Madrid · ES",
@@ -1404,7 +1412,8 @@
    "logo": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_210054883.jpg?alt=media&token=175e5ab8-cd0d-47e3-a6cb-6bf5bf6edec2",
    "label": "Cadena Ser + Madrid",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Marca · ES",
@@ -1417,7 +1426,8 @@
    "logo": "https://www.marca.com/apple-touch-icon-precomposed.png",
    "label": "Radio Marca",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Country"
   },
   {
    "name": "RNE Radio 3 · ES",
@@ -1430,7 +1440,8 @@
    "logo": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rtve.es/play/radio/radio-3/&size=16",
    "label": "RNE Radio 3",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Jazz"
   },
   {
    "name": "Onda Cero Malaga · ES",
@@ -1443,7 +1454,8 @@
    "logo": "https://static.ondacero.es/img/favicon.ico?ondacero",
    "label": "Onda Cero Malaga",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "LOS40 · ES",
@@ -1456,7 +1468,8 @@
    "logo": "https://logo.clearbit.com/los40.com",
    "label": "LOS40",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Pop y hits"
   },
   {
    "name": "Onda Cero Madrid · ES",
@@ -1469,7 +1482,8 @@
    "logo": "https://statics.atresmedia.com/ondacero/webapp/static/logotipo.svg",
    "label": "Onda Cero Madrid",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Otros"
   },
   {
    "name": "Catalunya Informació (Catinfo) · ES",
@@ -1482,7 +1496,8 @@
    "logo": "https://statics.ccma.cat/img/favicons/catinfo-favicon-96x96.png",
    "label": "Catalunya Informació (Catinfo)",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Flaix FM · ES",
@@ -1495,7 +1510,8 @@
    "logo": "https://flaixfm.cat/favicon.ico",
    "label": "Flaix FM",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "RNE - R1 --> Madrid · ES",
@@ -1508,7 +1524,8 @@
    "logo": "https://img2.rtve.es/a/3893534/square/?h=320",
    "label": "RNE - R1 --> Madrid",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Otros"
   },
   {
    "name": "Cadena SER - Ràdio Barcelona · ES",
@@ -1521,7 +1538,8 @@
    "logo": "https://cadenaser00.epimg.net/favicon.png",
    "label": "Cadena SER - Ràdio Barcelona",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "KISS FM · ES",
@@ -1534,7 +1552,8 @@
    "logo": "https://www.kissfm.es/wp-content/uploads/2024/10/Logo-KISS-FM_Negativo-Color.png",
    "label": "KISS FM",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Otros"
   },
   {
    "name": "Los 40 classic · ES",
@@ -1547,7 +1566,8 @@
    "logo": "https://los40es00.epimg.net/favicon.png",
    "label": "Los 40 classic",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Oldies y clásicos"
   },
   {
    "name": "LOS 40 URBAN · ES",
@@ -1559,7 +1579,8 @@
    ],
    "label": "LOS 40 URBAN",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "Radio Marca Madrid · ES",
@@ -1571,7 +1592,8 @@
    ],
    "label": "Radio Marca Madrid",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Ibiza X Radio · ES",
@@ -1583,7 +1605,8 @@
    ],
    "label": "Ibiza X Radio",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Free FM 80s · ES",
@@ -1596,7 +1619,8 @@
    "logo": "https://freefmworld.com/assets/img/freefmworld-logo-oficial.jpg",
    "label": "Free FM 80s",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Años 80"
   },
   {
    "name": "Radio España · ES",
@@ -1609,7 +1633,8 @@
    "logo": "https://cdn.onlineradiobox.com/img/l/9/109189.v2.png",
    "label": "Radio España",
    "country": "España",
-   "cc": "es"
+   "cc": "es",
+   "genre": "Noticias y charla"
   },
   {
    "name": "90S DANCE by Mix: Dance de los 90 · MX",
@@ -1622,7 +1647,8 @@
    "logo": "https://i.iheart.com/v3/re/new_assets/5c769b2fe7770a23546c3d7f",
    "label": "90S DANCE by Mix: Dance de los 90",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Años 90"
   },
   {
    "name": "ROCK EN ESPAÑOL: Rock de México, España · MX",
@@ -1635,7 +1661,8 @@
    "logo": "https://i.iheart.com/v3/re/new_assets/5bc5ed6ac7977ca1c9302285",
    "label": "ROCK EN ESPAÑOL: Rock de México, España",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Rock"
   },
   {
    "name": "UNIVERSAL Ciudad de México - 88.1 FM - X · MX",
@@ -1648,7 +1675,8 @@
    "logo": "https://i.iheart.com/v3/re/new_assets/5ef0b2287ec97a064f3322c7",
    "label": "UNIVERSAL Ciudad de México - 88.1 FM - X",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "SOFT JAZZ: Sax, piano, guitarra y voz: c · MX",
@@ -1661,7 +1689,8 @@
    "logo": "https://i.iheart.com/v3/re/assets.streams/6a3ec03e0403ab6ab5176e60",
    "label": "SOFT JAZZ: Sax, piano, guitarra y voz: c",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Jazz"
   },
   {
    "name": "El Fonógrafo, Música las 24 horas (elfon · MX",
@@ -1673,7 +1702,8 @@
    ],
    "label": "El Fonógrafo, Música las 24 horas (elfon",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "MIX OCHENTAS: New Wave, Glam y Rock de l · MX",
@@ -1686,7 +1716,8 @@
    "logo": "https://i.iheart.com/v3/re/assets.streams/68bf86835185727cd52a13bc",
    "label": "MIX OCHENTAS: New Wave, Glam y Rock de l",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Rock"
   },
   {
    "name": "Wonder 80's Flashback · MX",
@@ -1699,7 +1730,8 @@
    "logo": "https://static.mytuner.mobi/media/tvos_radios/2C5DZ9pVXS.jpg",
    "label": "Wonder 80's Flashback",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Años 80"
   },
   {
    "name": "BBC RADIO 1XTRA UK: Amplifying black mus · MX",
@@ -1712,7 +1744,8 @@
    "logo": "https://cdn-profiles.tunein.com/s20277/images/logod.png",
    "label": "BBC RADIO 1XTRA UK: Amplifying black mus",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Cumbia Total (iHeart Radio) - Online - A · MX",
@@ -1725,7 +1758,8 @@
    "logo": "https://i.iheart.com/v3/re/new_assets/5eff662feea000ce70b6428a",
    "label": "Cumbia Total (iHeart Radio) - Online - A",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Latina"
   },
   {
    "name": "Radio Fórmula 103.3 (CDMX) - 103.3 FM - · MX",
@@ -1738,7 +1772,8 @@
    "logo": "https://i.postimg.cc/hPtBvdNs/formula1033.png",
    "label": "Radio Fórmula 103.3 (CDMX) - 103.3 FM -",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "LAS IMPRESCINDIBLES de Radio Felicidad: · MX",
@@ -1751,7 +1786,8 @@
    "logo": "https://i.iheart.com/v3/re/assets.streams/665e52bd7db66d6a1b95c737",
    "label": "LAS IMPRESCINDIBLES de Radio Felicidad:",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "La Mejor Ciudad de México - 97.7 FM - XE · MX",
@@ -1764,7 +1800,8 @@
    "logo": "https://www.lamejor.com.mx/u/plantillas/p/la-mejor-fm/imgs/favicons//apple-touch-icon.png?v2",
    "label": "La Mejor Ciudad de México - 97.7 FM - XE",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "LAS LLEGADORAS de Radio Felicidad: Balad · MX",
@@ -1777,7 +1814,8 @@
    "logo": "https://i.iheart.com/v3/re/assets.streams/68c1b270941ec01dfd9a1ddd",
    "label": "LAS LLEGADORAS de Radio Felicidad: Balad",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "EL FONÓGRAFO - 690 AM - XEN-AM - Grupo R · MX",
@@ -1789,7 +1827,8 @@
    ],
    "label": "EL FONÓGRAFO - 690 AM - XEN-AM - Grupo R",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "AMOR SOLO POP: Pop y baladas en español · MX",
@@ -1802,7 +1841,8 @@
    "logo": "https://i.iheart.com/v3/re/new_assets/6230ca02be123875849470cd",
    "label": "AMOR SOLO POP: Pop y baladas en español",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Rock"
   },
   {
    "name": "La Mejor Monterrey - 92.5 FM - XHSRO-FM · MX",
@@ -1815,7 +1855,8 @@
    "logo": "https://www.lamejor.com.mx/favicon.ico",
    "label": "La Mejor Monterrey - 92.5 FM - XHSRO-FM",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "LG LA GRANDE 95.5 (León) - 95.5 FM - XHE · MX",
@@ -1828,7 +1869,8 @@
    "logo": "https://cdn-profiles.tunein.com/s91217/images/logod.jpg",
    "label": "LG LA GRANDE 95.5 (León) - 95.5 FM - XHE",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "Llegó El Mariachi (iHeart Radio) - Onlin · MX",
@@ -1841,7 +1883,8 @@
    "logo": "https://www.iheart.com/favicon.ico",
    "label": "Llegó El Mariachi (iHeart Radio) - Onlin",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "PIANO LANDSCAPES: Música instrumental pa · MX",
@@ -1854,7 +1897,8 @@
    "logo": "https://i.iheart.com/v3/re/new_assets/5bd35fe16217a1eceece2270",
    "label": "PIANO LANDSCAPES: Música instrumental pa",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "Café Romántico RADIO (Monterrey) - Onlin · MX",
@@ -1867,7 +1911,8 @@
    "logo": "https://big-radio.net/uploads/posts/2024-04/cafe-romantico-radio-001.webp",
    "label": "Café Romántico RADIO (Monterrey) - Onlin",
    "country": "México",
-   "cc": "mx"
+   "cc": "mx",
+   "genre": "Otros"
   },
   {
    "name": "CX 20 Radio Monte Carlo · UY",
@@ -1879,7 +1924,8 @@
    ],
    "label": "CX 20 Radio Monte Carlo",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Azul FM 101.9 · UY",
@@ -1892,7 +1938,8 @@
    "logo": "https://azulfm.com.uy/public/img/favicons/apple-touch-icon.png?v=5",
    "label": "Azul FM 101.9",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Otros"
   },
   {
    "name": "Sarandi 690 · UY",
@@ -1904,7 +1951,8 @@
    ],
    "label": "Sarandi 690",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Carve Deportiva · UY",
@@ -1917,7 +1965,8 @@
    "logo": "https://carvedeportiva.uy/wp-content/themes/radio1010_theme/assets/images/logo-carve-deportiva.svg",
    "label": "Carve Deportiva",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Otros"
   },
   {
    "name": "Radio Uruguay 1050 · UY",
@@ -1929,7 +1978,8 @@
    ],
    "label": "Radio Uruguay 1050",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Otros"
   },
   {
    "name": "Babel FM 97.1 · UY",
@@ -1941,7 +1991,8 @@
    ],
    "label": "Babel FM 97.1",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Jazz"
   },
   {
    "name": "Fm Inolvidable 93.1 · UY",
@@ -1953,7 +2004,8 @@
    ],
    "label": "Fm Inolvidable 93.1",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Otros"
   },
   {
    "name": "Aire FM 100.3 · UY",
@@ -1965,7 +2017,8 @@
    ],
    "label": "Aire FM 100.3",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Latina"
   },
   {
    "name": "970 Universal · UY",
@@ -1977,7 +2030,8 @@
    ],
    "label": "970 Universal",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Oceano FM · UY",
@@ -1989,7 +2043,8 @@
    ],
    "label": "Oceano FM",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Otros"
   },
   {
    "name": "Radio Pipí Cucú · UY",
@@ -2001,7 +2056,8 @@
    ],
    "label": "Radio Pipí Cucú",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Pop y hits"
   },
   {
    "name": "Metropolis 104.9 · UY",
@@ -2013,7 +2069,8 @@
    ],
    "label": "Metropolis 104.9",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Otros"
   },
   {
    "name": "Radiomundo · UY",
@@ -2026,7 +2083,8 @@
    "logo": "https://enperspectiva.uy/logo_radiomundo.jpeg",
    "label": "Radiomundo",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Noticias y charla"
   },
   {
    "name": "La Regional 94.7 FM - Salto · UY",
@@ -2038,7 +2096,8 @@
    ],
    "label": "La Regional 94.7 FM - Salto",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Latina"
   },
   {
    "name": "Cosquin Rock Radio Uruguay · UY",
@@ -2051,7 +2110,8 @@
    "logo": "https://cosquinrockuy.net/wp-content/uploads/2025/11/logo-color-17.png",
    "label": "Cosquin Rock Radio Uruguay",
    "country": "Uruguay",
-   "cc": "uy"
+   "cc": "uy",
+   "genre": "Rock"
   },
   {
    "name": "BioBio Chile · CL",
@@ -2064,7 +2124,8 @@
    "logo": "https://www.biobiochile.cl/assets/biobiochile/img/icons/apple-touch-icon-120x120.png",
    "label": "BioBio Chile",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Noticias y charla"
   },
   {
    "name": "La Retro 80s Chile · CL",
@@ -2077,7 +2138,8 @@
    "logo": "https://www.laretro.cl/icons/apple-icon-120x120.png",
    "label": "La Retro 80s Chile",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Años 80"
   },
   {
    "name": "RADIO COOPERATIVA · CL",
@@ -2089,7 +2151,8 @@
    ],
    "label": "RADIO COOPERATIVA",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Clásica"
   },
   {
    "name": "100.9 Play FM · CL",
@@ -2102,7 +2165,8 @@
    "logo": "https://ott-assets.mdstrm.com/5c58a34e176c2c0813b22e4b/633db501b938191960de607d/assets/playconfondo.png",
    "label": "100.9 Play FM",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Rock"
   },
   {
    "name": "ADN Radio · CL",
@@ -2115,7 +2179,8 @@
    "logo": "https://www.adnradio.cl/pf/resources/adn-radio/favicon.ico?d=91",
    "label": "ADN Radio",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Noticias y charla"
   },
   {
    "name": "LOS40 Chile · CL",
@@ -2128,7 +2193,8 @@
    "logo": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png",
    "label": "LOS40 Chile",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Rock"
   },
   {
    "name": "Sonar 105.3 FM · CL",
@@ -2140,7 +2206,8 @@
    ],
    "label": "Sonar 105.3 FM",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Bio Bio · CL",
@@ -2152,7 +2219,8 @@
    ],
    "label": "Radio Bio Bio",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Otros"
   },
   {
    "name": "Radio Club 80 Trance FLAC · CL",
@@ -2164,7 +2232,8 @@
    ],
    "label": "Radio Club 80 Trance FLAC",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Radio Agricultura · CL",
@@ -2177,7 +2246,8 @@
    "logo": "https://play-lh.googleusercontent.com/wXT2vZ5ai-MAEN-oO3BwFpOulBYlDqoywVnQBDR9uDIMHo0yK02Osa_RT5wBSgDKbw=w240-h480-rw",
    "label": "Radio Agricultura",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Mix 360 | · CL",
@@ -2190,7 +2260,8 @@
    "logo": "https://radiomix360.cl/favicon.png",
    "label": "Radio Mix 360 |",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Otros"
   },
   {
    "name": "Distorsion FM FLAC · CL",
@@ -2202,7 +2273,8 @@
    ],
    "label": "Distorsion FM FLAC",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Jazz"
   },
   {
    "name": "Radio Club 80: Retro · CL",
@@ -2215,7 +2287,8 @@
    "logo": "https://cdn.sanity.io/images/orhkaa59/production/143a67d9a64de62032bdb8f06b0e665f82a62d4a-1080x1080.jpg?w=384&q=75",
    "label": "Radio Club 80: Retro",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Otros"
   },
   {
    "name": "Bío-Bío Concepción 98.1 · CL",
@@ -2227,7 +2300,8 @@
    ],
    "label": "Bío-Bío Concepción 98.1",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Beethoven - Santiago FM · CL",
@@ -2240,7 +2314,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Logo_Radio_Beethoven_FM.png/800px-Logo_Radio_Beethoven_FM.png",
    "label": "Beethoven - Santiago FM",
    "country": "Chile",
-   "cc": "cl"
+   "cc": "cl",
+   "genre": "Clásica"
   },
   {
    "name": "Caracol Radio (Bogotá) - 100.9 FM / 810 · CO",
@@ -2253,7 +2328,8 @@
    "logo": "https://caracol.com.co/pf/resources/caracol-colombia/touch-icon-ipad.png?d=174",
    "label": "Caracol Radio (Bogotá) - 100.9 FM / 810",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Otros"
   },
   {
    "name": "Radioacktiva (Bogotá) - 97.9 FM - HJJK - · CO",
@@ -2266,7 +2342,8 @@
    "logo": "https://www.radioacktiva.com/wp-content/uploads/2024/12/cropped-favicon-new1-180x180.png",
    "label": "Radioacktiva (Bogotá) - 97.9 FM - HJJK -",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Otros"
   },
   {
    "name": "Olímpica Stereo (Medellín) 104.9-FM · CO",
@@ -2279,7 +2356,8 @@
    "logo": "https://olimpicastereo.com.co/wp-content/uploads/2019/12/Logo_olimpica_stereologo.png",
    "label": "Olímpica Stereo (Medellín) 104.9-FM",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Latina"
   },
   {
    "name": "LOS40 Colombia · CO",
@@ -2292,7 +2370,8 @@
    "logo": "https://cdn-profiles.tunein.com/p1306541/images/logod.png",
    "label": "LOS40 Colombia",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Otros"
   },
   {
    "name": "Bésame (Medellín) 94.9 FM · CO",
@@ -2305,7 +2384,8 @@
    "logo": "https://www.besame.fm/wp-content/uploads/2020/11/cropped-favicon-besame-32x32.png",
    "label": "Bésame (Medellín) 94.9 FM",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Pop y hits"
   },
   {
    "name": "Colombia Salsa Dura · CO",
@@ -2318,7 +2398,8 @@
    "logo": "https://colombiacrossover.com/wp-content/uploads/Logo-colombia-salsa-dura-png-1024x985.png",
    "label": "Colombia Salsa Dura",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Latina"
   },
   {
    "name": "Mix (Medellín) 89.9 FM · CO",
@@ -2331,7 +2412,8 @@
    "logo": "https://mixradio.co/icon?b8748d2f62517688",
    "label": "Mix (Medellín) 89.9 FM",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "Olímpica Stéreo 104.5 Cali · CO",
@@ -2344,7 +2426,8 @@
    "logo": "https://olimpicastereo.com.co/_next/image?url=https%3A%2F%2Fstrapi-aws-s3-images-olimpica-stereo-bucket.s3.us-east-1.amazonaws.com%2Flogo_olimpica_stereo_179b80381a.webp&w=384&q=75",
    "label": "Olímpica Stéreo 104.5 Cali",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Pop y hits"
   },
   {
    "name": "La Mega (Medellín) 92.9 FM · CO",
@@ -2356,7 +2439,8 @@
    ],
    "label": "La Mega (Medellín) 92.9 FM",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "Salsa y mas Cali · CO",
@@ -2369,7 +2453,8 @@
    "logo": "https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/YlhOoehrohBhfDGCefjS_yR_5GOAfXYHkcld-YID0mg/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EtdGZCaXdrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EtckN4bEFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4MzY5NzEwMzAwMA.webp",
    "label": "Salsa y mas Cali",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Latina"
   },
   {
    "name": "Salsa Latina · CO",
@@ -2382,7 +2467,8 @@
    "logo": "https://cdn.mytuner.mobi/static/ctr/images/country/co.png",
    "label": "Salsa Latina",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Jazz"
   },
   {
    "name": "Olímpica Stereo(Bogotá) · CO",
@@ -2395,7 +2481,8 @@
    "logo": "https://olimpicastereo.com.co/icon?b8748d2f62517688",
    "label": "Olímpica Stereo(Bogotá)",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Otros"
   },
   {
    "name": "La FM Plus 96.9 - Medellín · CO",
@@ -2408,7 +2495,8 @@
    "logo": "https://platform-static.cdn.mdstrm.com/player/multilive/690224a58252c73250037045_1761748133536.png",
    "label": "La FM Plus 96.9 - Medellín",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Rock"
   },
   {
    "name": "Medellin 104.9 - Olimpica Stereo · CO",
@@ -2421,7 +2509,8 @@
    "logo": "http://www.olimpicastereo.com.co/icon?b8748d2f62517688",
    "label": "Medellin 104.9 - Olimpica Stereo",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Otros"
   },
   {
    "name": "Tropicana (Medellín) 98.9 FM · CO",
@@ -2434,7 +2523,8 @@
    "logo": "https://www.tropicanafm.com/wp-content/uploads/2021/02/cropped-favicon_tropicana-32x32.png",
    "label": "Tropicana (Medellín) 98.9 FM",
    "country": "Colombia",
-   "cc": "co"
+   "cc": "co",
+   "genre": "Latina"
   },
   {
    "name": "Radio Oxígeno · PE",
@@ -2447,7 +2537,8 @@
    "logo": "https://graph.facebook.com/RadioOxigenoFM/picture?width=200&height=200",
    "label": "Radio Oxígeno",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Rock"
   },
   {
    "name": "La Noventera · PE",
@@ -2460,7 +2551,8 @@
    "logo": "https://static-media.streema.com/media/cache/8b/d3/8bd399b199aaed5951244fd124dab993.jpg",
    "label": "La Noventera",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Otros"
   },
   {
    "name": "Radio RPP Noticias · PE",
@@ -2473,7 +2565,8 @@
    "logo": "https://mds.rpp-noticias.io/static/img/favicons/apple-touch-icon-120x120.png",
    "label": "Radio RPP Noticias",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Exitosa · PE",
@@ -2486,7 +2579,8 @@
    "logo": "https://statics.exitosanoticias.pe/exitosa/img/global/favicon.png",
    "label": "Radio Exitosa",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Cumbia Mix · PE",
@@ -2498,7 +2592,8 @@
    ],
    "label": "Radio Cumbia Mix",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Latina"
   },
   {
    "name": "Radio Panamericana · PE",
@@ -2511,7 +2606,8 @@
    "logo": "https://static-media.streema.com/media/cache/88/74/8874c7e02e56f56b4d18607b234c95ba.jpg",
    "label": "Radio Panamericana",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Años 90"
   },
   {
    "name": "La Salsa Maestra · PE",
@@ -2524,7 +2620,8 @@
    "logo": "https://i.imgur.com/rMKkm0b.png",
    "label": "La Salsa Maestra",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Latina"
   },
   {
    "name": "Radio Mágica 88.3 FM · PE",
@@ -2537,7 +2634,8 @@
    "logo": "https://mmo.aiircdn.com/766/64637f9984614.png",
    "label": "Radio Mágica 88.3 FM",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Otros"
   },
   {
    "name": "La Inolvidable 93.7 FM · PE",
@@ -2550,7 +2648,8 @@
    "logo": "https://mmo.aiircdn.com/766/69c18f5b26674.png",
    "label": "La Inolvidable 93.7 FM",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Latina"
   },
   {
    "name": "Radio Moda 97.3 FM · PE",
@@ -2563,7 +2662,8 @@
    "logo": "https://static-media.streema.com/media/cache/96/c3/96c30e7a59031307d30f29c426f20a37.png",
    "label": "Radio Moda 97.3 FM",
    "country": "Perú",
-   "cc": "pe"
+   "cc": "pe",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "24/7 Deep Sleep Music Relaxing · PY",
@@ -2576,7 +2676,8 @@
    "logo": "https://ui-avatars.com/api/?name=24%2F7+Deep+Sleep+Music+Relaxing&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
    "label": "24/7 Deep Sleep Music Relaxing",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Otros"
   },
   {
    "name": "Rock&Pop Paraguay · PY",
@@ -2589,7 +2690,8 @@
    "logo": "https://rockandpop.com.py/wp-content/uploads/2020/06/cropped-cropped-logorockas-180x180-1-180x180.png",
    "label": "Rock&Pop Paraguay",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Rock"
   },
   {
    "name": "Tereré Mix Paraguay · PY",
@@ -2602,7 +2704,8 @@
    "logo": "https://zeno.fm/apple-icon-120x120.png",
    "label": "Tereré Mix Paraguay",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Latina"
   },
   {
    "name": "100% Reggaeton Radio · PY",
@@ -2615,7 +2718,8 @@
    "logo": "https://ui-avatars.com/api/?name=100%25+Reggaeton+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
    "label": "100% Reggaeton Radio",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Latina"
   },
   {
    "name": "Radio Amor 95.9FM · PY",
@@ -2628,7 +2732,8 @@
    "logo": "https://www.facebook.com/favicon.ico",
    "label": "Radio Amor 95.9FM",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Latina"
   },
   {
    "name": "Tropicalia 93.9FM · PY",
@@ -2641,7 +2746,8 @@
    "logo": "https://www.tropicalia.com.py/dist/images/apple-touch-icon.png",
    "label": "Tropicalia 93.9FM",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "Musica Para tomar y Recordar entre Cumbi · PY",
@@ -2654,7 +2760,8 @@
    "logo": "https://ui-avatars.com/api/?name=Musica+Para+tomar+y+Recordar+entre+Cumbi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
    "label": "Musica Para tomar y Recordar entre Cumbi",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Otros"
   },
   {
    "name": "Vallenatos Romanticos con Monchi Bogarin · PY",
@@ -2667,7 +2774,8 @@
    "logo": "https://ui-avatars.com/api/?name=Vallenatos+Romanticos+con+Monchi+Bogarin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
    "label": "Vallenatos Romanticos con Monchi Bogarin",
    "country": "Paraguay",
-   "cc": "py"
+   "cc": "py",
+   "genre": "Otros"
   },
   {
    "name": "Radio Cumbia 90s · BO",
@@ -2679,7 +2787,8 @@
    ],
    "label": "Radio Cumbia 90s",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Años 90"
   },
   {
    "name": "Radio Gigante Bolivia · BO",
@@ -2691,7 +2800,8 @@
    ],
    "label": "Radio Gigante Bolivia",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Latina"
   },
   {
    "name": "Red Uyuni: Radio Recuerdos · BO",
@@ -2703,7 +2813,8 @@
    ],
    "label": "Red Uyuni: Radio Recuerdos",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Latina"
   },
   {
    "name": "Radio Fides La Paz · BO",
@@ -2716,7 +2827,8 @@
    "logo": "https://cdn-profiles.tunein.com/s13712/images/logog.png?t=154460",
    "label": "Radio Fides La Paz",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Ritmo 97.3 FM · BO",
@@ -2729,7 +2841,8 @@
    "logo": "https://radioritmobolivia.com/wp-content/uploads/2019/01/1024x500.png",
    "label": "Radio Ritmo 97.3 FM",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Años 80"
   },
   {
    "name": "Stereo97 · BO",
@@ -2742,7 +2855,8 @@
    "logo": "https://graph.facebook.com/Stereo97Bolivia/picture?type=large",
    "label": "Stereo97",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Rock"
   },
   {
    "name": "Radio Folklorica Uyuni · BO",
@@ -2754,7 +2868,8 @@
    ],
    "label": "Radio Folklorica Uyuni",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Otros"
   },
   {
    "name": "Radio Chacaltaya · BO",
@@ -2767,7 +2882,8 @@
    "logo": "https://graph.facebook.com/chacaltaya93.7/picture?width=200&height=200",
    "label": "Radio Chacaltaya",
    "country": "Bolivia",
-   "cc": "bo"
+   "cc": "bo",
+   "genre": "Otros"
   },
   {
    "name": "Radio La Otra - 91.3 FM · EC",
@@ -2779,7 +2895,8 @@
    ],
    "label": "Radio La Otra - 91.3 FM",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Otros"
   },
   {
    "name": "Radio Canela Pichincha · EC",
@@ -2791,7 +2908,8 @@
    ],
    "label": "Radio Canela Pichincha",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Otros"
   },
   {
    "name": "La Nueva Unica · EC",
@@ -2804,7 +2922,8 @@
    "logo": "https://radiounica945.com/wp-content/uploads/2024/03/LogoLaUnica2024.png",
    "label": "La Nueva Unica",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Otros"
   },
   {
    "name": "Radio América 104.5 FM · EC",
@@ -2816,7 +2935,8 @@
    ],
    "label": "Radio América 104.5 FM",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Otros"
   },
   {
    "name": "Radio Disney Ecuador 93.7 FM Guayaquil - · EC",
@@ -2829,7 +2949,8 @@
    "logo": "https://ec.radiodisney.com/favicon.ico",
    "label": "Radio Disney Ecuador 93.7 FM Guayaquil -",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Otros"
   },
   {
    "name": "la chismosa · EC",
@@ -2842,7 +2963,8 @@
    "logo": "https://lachismosafm.ec/wp-content/uploads/elementor/thumbs/LOGO-LA-CHISMOSA-qis9zqmwpdkd3vsuxzl4s8l65m4b877e574iskpse8.png",
    "label": "la chismosa",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Rock"
   },
   {
    "name": "La 961 - Suprema estacion · EC",
@@ -2855,7 +2977,8 @@
    "logo": "https://www.la961.com/images2/logo961.png",
    "label": "La 961 - Suprema estacion",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Latina"
   },
   {
    "name": "HCJB La Voz de los Andes 89.3 FM · EC",
@@ -2867,7 +2990,8 @@
    ],
    "label": "HCJB La Voz de los Andes 89.3 FM",
    "country": "Ecuador",
-   "cc": "ec"
+   "cc": "ec",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Caracas. Salsa Romántica... · VE",
@@ -2880,7 +3004,8 @@
    "logo": "https://zenoimages.s3.us-west-001.backblazeb2.com/0554b123-d7ae-4423-82d8-a969a6f97871/cards/3b6a52c2-0705-4968-8d5e-a43023c4c452 ",
    "label": "Caracas. Salsa Romántica...",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Latina"
   },
   {
    "name": "Navidad Venezuela · VE",
@@ -2893,7 +3018,8 @@
    "logo": "https://zenoimages.s3.us-west-001.backblazeb2.com/42972fb8-ace5-40ab-a46f-7c5097b34541/cards/2cf036a7-51b5-44e6-84c1-53e5e552b863 ",
    "label": "Navidad Venezuela",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Otros"
   },
   {
    "name": "Radio Cristiana Venezuela · VE",
@@ -2906,7 +3032,8 @@
    "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/x8lKEbh9hnkUvJKn-nDY2CsHWVjIs7XvxGKYdRkLteI/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHcxNDdHM3dnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0l2TE9sNkFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTk2NDAxOTAwMA.webp",
    "label": "Radio Cristiana Venezuela",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Otros"
   },
   {
    "name": "Radio La Romantica · VE",
@@ -2919,7 +3046,8 @@
    "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/DjYp_OR2CCDutCHOdv6zBebZIK9Y8wxbmRPZOQDWzSs/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHc2TDNWalFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHdtUFhTM1FnTW9nRUVlbVZ1YncvaW1hZ2Uv.webp",
    "label": "Radio La Romantica",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Otros"
   },
   {
    "name": "Radio Retro · VE",
@@ -2932,7 +3060,8 @@
    "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/TF_wMBFbZWl97sSY0s58Lj9N6p8cHisriaUDEGk1pxA/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHc2TDNWalFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0lxZFhGMFFzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4MjI2NjYxMTAwMA.webp",
    "label": "Radio Retro",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Años 70"
   },
   {
    "name": "Caracas. Salsa Brava... · VE",
@@ -2945,7 +3074,8 @@
    "logo": "https://zeno.fm/_ipx/f_webp&q_100&fit_cover&s_160x160/https://images.zeno.fm/SYCYOPUdV8Ho1PV7IQG4SeglGWv_yN7Z6_lpsMRbNIY/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZDRiNGE4NjgtNzIyNi00NTZkLTk5ZmUtZDNkYTA0ZmM4YmU4L2ltYWdlLz91PTE3Mjk1OTIxNTAwMDA.webp",
    "label": "Caracas. Salsa Brava...",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Latina"
   },
   {
    "name": "Estereo 88.7 FM · VE",
@@ -2957,7 +3087,8 @@
    ],
    "label": "Estereo 88.7 FM",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Latina"
   },
   {
    "name": "DJ Shaggy Venezuela Radio · VE",
@@ -2970,7 +3101,8 @@
    "logo": "https://cdn.onlineradiobox.com/img/l/5/60575.v24.png",
    "label": "DJ Shaggy Venezuela Radio",
    "country": "Venezuela",
-   "cc": "ve"
+   "cc": "ve",
+   "genre": "Pop y hits"
   },
   {
    "name": "Rádio Jovem Pan 100.9 FM · BR",
@@ -2983,7 +3115,8 @@
    "logo": "https://img.radios.com.br/radio/lg/radio8829_1708517690.png",
    "label": "Rádio Jovem Pan 100.9 FM",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Smooth Jazz Lounge · BR",
@@ -2996,7 +3129,8 @@
    "logo": "https://www.vip-radios.fm/favicon.ico",
    "label": "Smooth Jazz Lounge",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Jazz"
   },
   {
    "name": "Rádio Mix 106.3 FM · BR",
@@ -3009,7 +3143,8 @@
    "logo": "https://img.radios.com.br/radio/lg/radio13955_1720711597.png",
    "label": "Rádio Mix 106.3 FM",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Rock"
   },
   {
    "name": "80 Hits Brasil · BR",
@@ -3022,7 +3157,8 @@
    "logo": "https://i.ibb.co/5x1yHdR0/LOGO2025.png",
    "label": "80 Hits Brasil",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Años 80"
   },
   {
    "name": "Sertaneja 106.7 · BR",
@@ -3035,7 +3171,8 @@
    "logo": "https://assets.clubefm.com.br/uploads/site/logo/2/106-sertaneja-4fff3e1f118ab621432fa4d74136e042e86b6eedbabf561ded0dfd61123d980e.png",
    "label": "Sertaneja 106.7",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Country"
   },
   {
    "name": "Bons Tempos FM · BR",
@@ -3048,7 +3185,8 @@
    "logo": "https://static.radios.com.br/img/apple-touch-icon.png",
    "label": "Bons Tempos FM",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Rock"
   },
   {
    "name": "Rádio Studio Flashback · BR",
@@ -3061,7 +3199,8 @@
    "logo": "https://pbs.twimg.com/media/GE7jNgZWQAEcxNb?format=png&name=240x240",
    "label": "Rádio Studio Flashback",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Años 70"
   },
   {
    "name": "BR - The Classic Rock · BR",
@@ -3074,7 +3213,8 @@
    "logo": "https://cdn.onlineradiobox.com/img/l/5/94775.v6.png",
    "label": "BR - The Classic Rock",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Rock"
   },
   {
    "name": "Rádio Band FM 96.1 FM · BR",
@@ -3087,7 +3227,8 @@
    "logo": "https://img.radios.com.br/radio/lg/radio10358_1526480428.jpg",
    "label": "Rádio Band FM 96.1 FM",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Pop y hits"
   },
   {
    "name": "bandnews fm sp · BR",
@@ -3100,7 +3241,8 @@
    "logo": "https://img.radios.com.br/radio/lg/radio24477_1579261235.jpg",
    "label": "bandnews fm sp",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Rádio FM O Dia 99.7 FM · BR",
@@ -3113,7 +3255,8 @@
    "logo": "https://img.radios.com.br/radio/lg/radio229211_1706128532.jpeg",
    "label": "Rádio FM O Dia 99.7 FM",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Pop y hits"
   },
   {
    "name": "CBN São Paulo · BR",
@@ -3125,7 +3268,8 @@
    ],
    "label": "CBN São Paulo",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Super Radio Tupi 96.5 · BR",
@@ -3137,7 +3281,8 @@
    ],
    "label": "Super Radio Tupi 96.5",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Rádio JB FM 99.9 · BR",
@@ -3150,7 +3295,8 @@
    "logo": "https://img.radios.com.br/radio/lg/radio13654_1668607474.jpg",
    "label": "Rádio JB FM 99.9",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Otros"
   },
   {
    "name": "LOVETIMES - Romantic Music Hits · BR",
@@ -3163,7 +3309,8 @@
    "logo": "https://radiolovetimes.com/radio-lovetimes-images/radio-lovetimes-icon.png",
    "label": "LOVETIMES - Romantic Music Hits",
    "country": "Brasil",
-   "cc": "br"
+   "cc": "br",
+   "genre": "Pop y hits"
   },
   {
    "name": "Classic Vinyl HD · US",
@@ -3176,7 +3323,8 @@
    "logo": "https://icecast.walmradio.com:8443/classic.jpg",
    "label": "Classic Vinyl HD",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "Fox News Radio · US",
@@ -3189,7 +3337,8 @@
    "logo": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
    "label": "Fox News Radio",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Noticias y charla"
   },
   {
    "name": "WALM 2 HD · US",
@@ -3202,7 +3351,8 @@
    "logo": "https://icecast.walmradio.com:8443/walm.jpg",
    "label": "WALM 2 HD",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Clásica"
   },
   {
    "name": "SomaFM Groove Salad (128k MP3) · US",
@@ -3215,7 +3365,8 @@
    "logo": "https://somafm.com/img3/groovesalad-400.jpg",
    "label": "SomaFM Groove Salad (128k MP3)",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Only Hits K-Pop · US",
@@ -3228,7 +3379,8 @@
    "logo": "https://cdn.onlyhitsradio.net/logo/kpop.png",
    "label": "Only Hits K-Pop",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Pop y hits"
   },
   {
    "name": "Classic Vinyl HD Opus · US",
@@ -3241,7 +3393,8 @@
    "logo": "https://icecast.walmradio.com:8443/classic.jpg",
    "label": "Classic Vinyl HD Opus",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "ROCK FM Classic Rock · US",
@@ -3254,7 +3407,8 @@
    "logo": "http://www.my-radios.com/favicon.ico",
    "label": "ROCK FM Classic Rock",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Rock"
   },
   {
    "name": "SomaFM Indie Pop Rocks! (128k AAC) · US",
@@ -3267,7 +3421,8 @@
    "logo": "https://somafm.com/img3/indiepop-400.jpg",
    "label": "SomaFM Indie Pop Rocks! (128k AAC)",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Rock"
   },
   {
    "name": "KEXP · US",
@@ -3280,7 +3435,8 @@
    "logo": "https://www.kexp.org/static/assets/img/logo-header.svg",
    "label": "KEXP",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "SomaFM Secret Agent (128k MP3) · US",
@@ -3293,7 +3449,8 @@
    "logo": "https://somafm.com/img3/secretagent-400.jpg",
    "label": "SomaFM Secret Agent (128k MP3)",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "MSNBC · US",
@@ -3306,7 +3463,8 @@
    "logo": "https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png",
    "label": "MSNBC",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Top Hits · US",
@@ -3319,7 +3477,8 @@
    "logo": "https://cdn.onlyhitsradio.net/logo/tophits.png",
    "label": "Top Hits",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Pop y hits"
   },
   {
    "name": "metal rock radio · US",
@@ -3331,7 +3490,8 @@
    ],
    "label": "metal rock radio",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Rock"
   },
   {
    "name": "80s Drive · US",
@@ -3344,7 +3504,8 @@
    "logo": "https://static2.mytuner.mobi/media/tvos_radios/s39agjsfxs3v.png",
    "label": "80s Drive",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 80"
   },
   {
    "name": "Christmas Vinyl HD · US",
@@ -3357,7 +3518,8 @@
    "logo": "https://icecast.walmradio.com:8443/christmas.png",
    "label": "Christmas Vinyl HD",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Oldies y clásicos"
   },
   {
    "name": "181.FM - Christmas Classics · US",
@@ -3370,7 +3532,8 @@
    "logo": "http://www.181.fm/favicon.ico",
    "label": "181.FM - Christmas Classics",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "SomaFM Underground 80s (128k MP3) · US",
@@ -3383,7 +3546,8 @@
    "logo": "https://somafm.com/img3/u80s-400.png",
    "label": "SomaFM Underground 80s (128k MP3)",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 80"
   },
   {
    "name": "SomaFM Christmas Lounge 256k · US",
@@ -3396,7 +3560,8 @@
    "logo": "https://somafm.com/img3/christmas-400.jpg",
    "label": "SomaFM Christmas Lounge 256k",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "SomaFM Space Station Soma (128k AAC) · US",
@@ -3409,7 +3574,8 @@
    "logo": "https://somafm.com/img3/spacestation-400.png",
    "label": "SomaFM Space Station Soma (128k AAC)",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "SomaFM Left Coast 70s (320k MP3) · US",
@@ -3422,7 +3588,8 @@
    "logo": "https://somafm.com/img3/seventies400.jpg",
    "label": "SomaFM Left Coast 70s (320k MP3)",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 70"
   },
   {
    "name": "Heart 80s · GB",
@@ -3435,7 +3602,8 @@
    "logo": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
    "label": "Heart 80s",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Años 80"
   },
   {
    "name": "BBC World Service · GB",
@@ -3448,7 +3616,8 @@
    "logo": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
    "label": "BBC World Service",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "CAPITAL - The UK's No.1 Hit Music Statio · GB",
@@ -3461,7 +3630,8 @@
    "logo": "https://cdn-profiles.tunein.com/s241396/images/logod.jpg",
    "label": "CAPITAL - The UK's No.1 Hit Music Statio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "Heart 90s · GB",
@@ -3474,7 +3644,8 @@
    "logo": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
    "label": "Heart 90s",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Años 90"
   },
   {
    "name": "Gold · GB",
@@ -3487,7 +3658,8 @@
    "logo": "https://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png",
    "label": "Gold",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "talkSPORT · GB",
@@ -3500,7 +3672,8 @@
    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAcdmwRcs4FcWk_OQqxq4EyZH5YA7ixM2dvQ&usqp=CAU",
    "label": "talkSPORT",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Smooth Chill · GB",
@@ -3513,7 +3686,8 @@
    "logo": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
    "label": "Smooth Chill",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Classic FM HD · GB",
@@ -3526,7 +3700,8 @@
    "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/a7/bf/bda7bf4f-16e9-6b60-0d87-a39d432b505e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/492x0w.webp",
    "label": "Classic FM HD",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
   },
   {
    "name": "Heart Dance · GB",
@@ -3539,7 +3714,8 @@
    "logo": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
    "label": "Heart Dance",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Años 90"
   },
   {
    "name": "BBC News HD (720P) · GB",
@@ -3552,7 +3728,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/24/BBC_News_HD_Logo.svg/2560px-BBC_News_HD_Logo.svg.png",
    "label": "BBC News HD (720P)",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "PLANET ROCK: Where Rock Lives · GB",
@@ -3565,7 +3742,8 @@
    "logo": "https://cdn-profiles.tunein.com/s2377/images/logod.png",
    "label": "PLANET ROCK: Where Rock Lives",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "KISS - The Best Vibes & Energy · GB",
@@ -3578,7 +3756,8 @@
    "logo": "https://cdn-profiles.tunein.com/s6004/images/logod.png",
    "label": "KISS - The Best Vibes & Energy",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "BBC Radio One · GB",
@@ -3591,7 +3770,8 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s24939q.png",
    "label": "BBC Radio One",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Smooth Christmas · GB",
@@ -3603,7 +3783,8 @@
    ],
    "label": "Smooth Christmas",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "TMM 1 · GB",
@@ -3616,7 +3797,8 @@
    "logo": "https://cdn-profiles.tunein.com/s159857/images/logod.png",
    "label": "TMM 1",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "Magic Radio UK · GB",
@@ -3629,7 +3811,8 @@
    "logo": "https://www.celsoazevedo.com/files/2025/magic.png",
    "label": "Magic Radio UK",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Años 70"
   },
   {
    "name": "VIRGIN RADIO UK: Rock‘n’Roll Radio From · GB",
@@ -3642,7 +3825,8 @@
    "logo": "https://cdn-profiles.tunein.com/s266113/images/logod.png",
    "label": "VIRGIN RADIO UK: Rock‘n’Roll Radio From",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "Classic FM Calm · GB",
@@ -3654,7 +3838,8 @@
    ],
    "label": "Classic FM Calm",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
   },
   {
    "name": "LBC News · GB",
@@ -3667,7 +3852,8 @@
    "logo": "https://herald.musicradio.com/media/02a3caa1-dacf-47b1-ad54-c10728b66cd9.png",
    "label": "LBC News",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Greatest Hits Radio · GB",
@@ -3680,7 +3866,8 @@
    "logo": "https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/381.svg?ver=1545132394",
    "label": "Greatest Hits Radio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Pop y hits"
   },
   {
    "name": "RTL · FR",
@@ -3693,7 +3880,8 @@
    "logo": "https://duckduckgo.com/i/035a5e15d396c67a.png",
    "label": "RTL",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "RMC Info Talk Sport · FR",
@@ -3706,7 +3894,8 @@
    "logo": "https://rmc.bfmtv.com/android-icon-192x192.png",
    "label": "RMC Info Talk Sport",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Europe 1 · FR",
@@ -3719,7 +3908,8 @@
    "logo": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg",
    "label": "Europe 1",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "Nostalgie HQ · FR",
@@ -3732,7 +3922,8 @@
    "logo": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
    "label": "Nostalgie HQ",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "Nrj Hits · FR",
@@ -3745,7 +3936,8 @@
    "logo": "https://img.nrj.fr/8loJFyDgG_Gm_fgnk1fhkYIewhI=/medias%2F2021%2F06%2Flogo-nrj_60db2627d4729.svg",
    "label": "Nrj Hits",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Pop y hits"
   },
   {
    "name": "EuroDance 90 radio · FR",
@@ -3758,7 +3950,8 @@
    "logo": "https://eurodance90.fr/favicon.ico",
    "label": "EuroDance 90 radio",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Chérie FM · FR",
@@ -3771,7 +3964,8 @@
    "logo": "https://media.info/l/o/6/6812.1503485369.png",
    "label": "Chérie FM",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "FIP · FR",
@@ -3784,7 +3978,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/fr/thumb/d/d5/FIP_logo_2005.svg/1024px-FIP_logo_2005.svg.png",
    "label": "FIP",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Noticias y charla"
   },
   {
    "name": "RFI-Chinese · FR",
@@ -3796,7 +3991,8 @@
    ],
    "label": "RFI-Chinese",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "Rire et Chansons Sketches · FR",
@@ -3809,7 +4005,8 @@
    "logo": "https://img.nrj.fr/pIABw7XJL-WSr_yM15yCzAxG394=/360x360/smart/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Frire%2Flogos%2F640x640%2FRIRE-WR-Sketches.jpg",
    "label": "Rire et Chansons Sketches",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "France Inter · FR",
@@ -3822,7 +4019,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/France_Inter_logo_2021.svg",
    "label": "France Inter",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "NRJ Paris · FR",
@@ -3835,7 +4033,8 @@
    "logo": "https://cdn.uc.assets.prezly.com/b1be11c1-7593-48e0-b0d3-dfedd93ef5a2/-/preview/512x512/-/format/png/Newsroom%20Icon-NRJ.png",
    "label": "NRJ Paris",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "France Info · FR",
@@ -3848,7 +4047,8 @@
    "logo": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
    "label": "France Info",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Otros"
   },
   {
    "name": "Radio Classique · FR",
@@ -3860,7 +4060,8 @@
    ],
    "label": "Radio Classique",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Clásica"
   },
   {
    "name": "Skyrock Klassics · FR",
@@ -3873,7 +4074,8 @@
    "logo": "https://skyrock.fm/favicon.ico",
    "label": "Skyrock Klassics",
    "country": "Francia",
-   "cc": "fr"
+   "cc": "fr",
+   "genre": "Rock"
   },
   {
    "name": "Radio Armisa · IT",
@@ -3886,7 +4088,8 @@
    "logo": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
    "label": "Radio Armisa",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Radio Italia Solo Musica Italiana · IT",
@@ -3899,7 +4102,8 @@
    "logo": "https://www.radioitalia.it/images/logo-radioitalia.png",
    "label": "Radio Italia Solo Musica Italiana",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Pop y hits"
   },
   {
    "name": "Virgin Radio Italy · IT",
@@ -3912,7 +4116,8 @@
    "logo": "https://www.virginradio.it/wp-content/themes/virgin-radio-theme/public/images/VRG-symbol-footer.066739.png",
    "label": "Virgin Radio Italy",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Rock"
   },
   {
    "name": "Radio Deejay · IT",
@@ -3925,7 +4130,8 @@
    "logo": "https://www.deejay.it/favicon.ico",
    "label": "Radio Deejay",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Otros"
   },
   {
    "name": "RTL 102.5 · IT",
@@ -3938,7 +4144,8 @@
    "logo": "https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png",
    "label": "RTL 102.5",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Otros"
   },
   {
    "name": "70 80 90 · IT",
@@ -3951,7 +4158,8 @@
    "logo": "https://www.radio708090.it/wp-content/uploads/2021/10/708090-160-150x150.png",
    "label": "70 80 90",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Años 70"
   },
   {
    "name": "m2o · IT",
@@ -3964,7 +4172,8 @@
    "logo": "https://www.radioindiretta.fm/img-radio/m2o-radio.jp",
    "label": "m2o",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "RDS 100% Grandi Successi · IT",
@@ -3976,7 +4185,8 @@
    ],
    "label": "RDS 100% Grandi Successi",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Otros"
   },
   {
    "name": "Radio 105 · IT",
@@ -3988,7 +4198,8 @@
    ],
    "label": "Radio 105",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Otros"
   },
   {
    "name": "Radio Sportiva · IT",
@@ -4001,7 +4212,8 @@
    "logo": "https://www.radiosportiva.com/wp-content/uploads/2021/10/256x256-px-soluzione-2.png",
    "label": "Radio Sportiva",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Freccia · IT",
@@ -4014,7 +4226,8 @@
    "logo": "https://cloud.radiofreccia.it/assets/www.radiofreccia.it/1.0.43/img/logo/android-icon-192x192.png",
    "label": "Radio Freccia",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Rock"
   },
   {
    "name": "Radio Capital · IT",
@@ -4027,7 +4240,8 @@
    "logo": "https://www.capital.it/wp-content/themes/network-capital/favicon.ico",
    "label": "Radio Capital",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Otros"
   },
   {
    "name": "RTL 102.5 Disco · IT",
@@ -4040,7 +4254,8 @@
    "logo": "https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png",
    "label": "RTL 102.5 Disco",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "RDS - Radio Dimensione Suono · IT",
@@ -4052,7 +4267,8 @@
    ],
    "label": "RDS - Radio Dimensione Suono",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Otros"
   },
   {
    "name": "Lattemiele · IT",
@@ -4065,7 +4281,8 @@
    "logo": "https://www.lattemiele.com/wp-content/uploads/2020/07/cropped-logo-autore-lm-32x32.png",
    "label": "Lattemiele",
    "country": "Italia",
-   "cc": "it"
+   "cc": "it",
+   "genre": "Pop y hits"
   },
   {
    "name": "MANGORADIO · DE",
@@ -4078,7 +4295,8 @@
    "logo": "https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp",
    "label": "MANGORADIO",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Pop y hits"
   },
   {
    "name": "SWR3 · DE",
@@ -4091,7 +4309,8 @@
    "logo": "https://swr3.de/assets/swr3/icons/apple-touch-icon.png",
    "label": "SWR3",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Rock"
   },
   {
    "name": "Deutschlandfunk | DLF | MP3 128k · DE",
@@ -4104,7 +4323,8 @@
    "logo": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
    "label": "Deutschlandfunk | DLF | MP3 128k",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Bayern 3 · DE",
@@ -4117,7 +4337,8 @@
    "logo": "https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512",
    "label": "Bayern 3",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Pop y hits"
   },
   {
    "name": "1LIVE · DE",
@@ -4130,7 +4351,8 @@
    "logo": "https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png",
    "label": "1LIVE",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Rock"
   },
   {
    "name": "# TOP 100 DJ CHARTS - DJ REMIX & CHARTS · DE",
@@ -4143,7 +4365,8 @@
    "logo": "https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png",
    "label": "# TOP 100 DJ CHARTS - DJ REMIX & CHARTS",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Otros"
   },
   {
    "name": "Deutschlandfunk | DLF | AAC 192k · DE",
@@ -4156,7 +4379,8 @@
    "logo": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
    "label": "Deutschlandfunk | DLF | AAC 192k",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Noticias y charla"
   },
   {
    "name": "IBIZA CHILLOUT LOUNGE - Ambient, Deep Ho · DE",
@@ -4169,7 +4393,8 @@
    "logo": "https://i.ibb.co/jPkfdprq/rb-Ibiza.png",
    "label": "IBIZA CHILLOUT LOUNGE - Ambient, Deep Ho",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "OLDIE ANTENNE · DE",
@@ -4182,7 +4407,8 @@
    "logo": "https://www.oldie-antenne.de/logos/oldie-antenne/apple-touch-icon.png",
    "label": "OLDIE ANTENNE",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Años 80"
   },
   {
    "name": "BR24 · DE",
@@ -4195,7 +4421,8 @@
    "logo": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c3ab9296f3b282bf?w=512",
    "label": "BR24",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Noticias y charla"
   },
   {
    "name": "WDR4 · DE",
@@ -4208,7 +4435,8 @@
    "logo": "https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg",
    "label": "WDR4",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Oldies y clásicos"
   },
   {
    "name": "Radio Regenbogen Christmas Hits · DE",
@@ -4221,7 +4449,8 @@
    "logo": "https://cdn.regenbogen.de/sites/default/files/scald/image/RR2_Christmas_Rock_600x600.jpg",
    "label": "Radio Regenbogen Christmas Hits",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Pop y hits"
   },
   {
    "name": "Deutschlandfunk | DLF | OPUS 24k · DE",
@@ -4234,7 +4463,8 @@
    "logo": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
    "label": "Deutschlandfunk | DLF | OPUS 24k",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Noticias y charla"
   },
   {
    "name": "_DEEJAY REMIXE_ Your Radio for finest Ho · DE",
@@ -4247,7 +4477,8 @@
    "logo": "https://i.ibb.co/sP4q4Wh/breakz-fm-logo-fav.png ",
    "label": "_DEEJAY REMIXE_ Your Radio for finest Ho",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Otros"
   },
   {
    "name": "#CLUB CHARTS -> TOP 100 || IMMER AKTUELL · DE",
@@ -4260,7 +4491,8 @@
    "logo": "https://i.ibb.co/m5jrHLWC/DJ-CLUB-CHARTS.png",
    "label": "#CLUB CHARTS -> TOP 100 || IMMER AKTUELL",
    "country": "Alemania",
-   "cc": "de"
+   "cc": "de",
+   "genre": "Otros"
   },
   {
    "name": "Rádio Comercial · PT",
@@ -4273,7 +4505,8 @@
    "logo": "https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png",
    "label": "Rádio Comercial",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Rock"
   },
   {
    "name": "TSF Rádio Notícias · PT",
@@ -4286,7 +4519,8 @@
    "logo": "https://www.celsoazevedo.com/files/2024/tsf.png",
    "label": "TSF Rádio Notícias",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Noticias y charla"
   },
   {
    "name": "RFM · PT",
@@ -4299,7 +4533,8 @@
    "logo": "https://rfmsite-images.azureedge.net/icons/touch-icon-iphone-retina.png",
    "label": "RFM",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Rock"
   },
   {
    "name": "Antena 1 (Portugal) · PT",
@@ -4312,7 +4547,8 @@
    "logo": "https://www.celsoazevedo.com/files/2022/antena-1.png",
    "label": "Antena 1 (Portugal)",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Otros"
   },
   {
    "name": "Cidade FM · PT",
@@ -4325,7 +4561,8 @@
    "logo": "https://cidade.fm/favicon.ico",
    "label": "Cidade FM",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Otros"
   },
   {
    "name": "M80 Rádio – Ballads · PT",
@@ -4337,7 +4574,8 @@
    ],
    "label": "M80 Rádio – Ballads",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Años 70"
   },
   {
    "name": "Antena 3 (Portugal) · PT",
@@ -4350,7 +4588,8 @@
    "logo": "https://i.ibb.co/1rcQ9sr/1-143718101410.webp",
    "label": "Antena 3 (Portugal)",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Rock"
   },
   {
    "name": "M80 Rádio – Portugal · PT",
@@ -4363,7 +4602,8 @@
    "logo": "http://webradiodirectory.com/wp-content/uploads/2021/01/f506762ed247f010c6c41c494c279e57.jpg",
    "label": "M80 Rádio – Portugal",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Pop y hits"
   },
   {
    "name": "Wonder 80's · PT",
@@ -4376,7 +4616,8 @@
    "logo": "https://static2.mytuner.mobi/media/tvos_radios/2C5DZ9pVXS.jpg",
    "label": "Wonder 80's",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Otros"
   },
   {
    "name": "M80 Rádio – 60s · PT",
@@ -4389,7 +4630,8 @@
    "logo": "http://webradiodirectory.com/wp-content/uploads/2021/01/fe90a6d0b5158acae63737fe4b9b204f.jpg",
    "label": "M80 Rádio – 60s",
    "country": "Portugal",
-   "cc": "pt"
+   "cc": "pt",
+   "genre": "Años 70"
   },
   {
    "name": "Retro-Ko Radio · JP",
@@ -4402,7 +4644,8 @@
    "logo": "https://radio.retroko.com/static/uploads/browser_icon/original.1794115059.png",
    "label": "Retro-Ko Radio",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "NHK WORLD RADIO · JP",
@@ -4415,7 +4658,8 @@
    "logo": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
    "label": "NHK WORLD RADIO",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Noticias y charla"
   },
   {
    "name": "BOX : Japan City Pop - 日本のシティポップ · JP",
@@ -4428,7 +4672,8 @@
    "logo": "https://assets.radioapi.me/radios/01J65CR99GVHS3A7CT7D53C415.jpg",
    "label": "BOX : Japan City Pop - 日本のシティポップ",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Pop y hits"
   },
   {
    "name": "SOUND UP STATION NFRS · JP",
@@ -4441,7 +4686,8 @@
    "logo": "https://static.wixstatic.com/ficons/1173e1_15807acf4a474b03a67c854178f38727~mv2.ico",
    "label": "SOUND UP STATION NFRS",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Rock"
   },
   {
    "name": "Gensokyo Radio · JP",
@@ -4454,7 +4700,8 @@
    "logo": "https://gensokyoradio.net/favicon.ico",
    "label": "Gensokyo Radio",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Otros"
   },
   {
    "name": "NHKワールド・ラジオ日本 · JP",
@@ -4467,7 +4714,8 @@
    "logo": "https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png",
    "label": "NHKワールド・ラジオ日本",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Otros"
   },
   {
    "name": "Anime Para Ti · JP",
@@ -4480,7 +4728,8 @@
    "logo": "https://images.zeno.fm/TrBD3tEtOJbMAdKu3XR64pWUT2XTjBhzgn2n2w_lFnE/rs:fit:500:500/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNBeF92bDF3b01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNBZ0lEeWlBb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9NTAweDUwMCZ1cGRhdGVkPTE2NjI3NzM0MjEwMDA.webp",
    "label": "Anime Para Ti",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Pop y hits"
   },
   {
    "name": "J-Pop Christmas · JP",
@@ -4493,7 +4742,8 @@
    "logo": "https://moremalc.com/jc512.jpeg",
    "label": "J-Pop Christmas",
    "country": "Japón",
-   "cc": "jp"
+   "cc": "jp",
+   "genre": "Pop y hits"
   },
   {
    "name": "# RdMix Classic Rock 70s 80s 90s · CA",
@@ -4506,7 +4756,8 @@
    "logo": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
    "label": "# RdMix Classic Rock 70s 80s 90s",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Años 70"
   },
   {
    "name": "REGGAE CHILL CAFE · CA",
@@ -4518,7 +4769,8 @@
    ],
    "label": "REGGAE CHILL CAFE",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "# 100 GREATEST HEAVY METAL · CA",
@@ -4531,7 +4783,8 @@
    "logo": "https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg",
    "label": "# 100 GREATEST HEAVY METAL",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Años 70"
   },
   {
    "name": "# 70s 80s 90s RdMix Network · CA",
@@ -4543,7 +4796,8 @@
    ],
    "label": "# 70s 80s 90s RdMix Network",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Años 70"
   },
   {
    "name": "# RdMix DJSET 70s 80s 90s · CA",
@@ -4556,7 +4810,8 @@
    "logo": "https://static.wixstatic.com/media/f361b3_ee09b4fc28354c5287c3be2392e0b1e3~mv2.png",
    "label": "# RdMix DJSET 70s 80s 90s",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Años 70"
   },
   {
    "name": "A MISSISSIPPI BLUES · CA",
@@ -4569,7 +4824,8 @@
    "logo": "https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-26/7358e7e8c2649a65c1a9d821887e32e3.ico.png",
    "label": "A MISSISSIPPI BLUES",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Country"
   },
   {
    "name": "100% ACID JAZZ · CA",
@@ -4582,7 +4838,8 @@
    "logo": "https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2024-10-25/f83dbfeda4fbcf3399eb5afd0949c4b1.ico.png",
    "label": "100% ACID JAZZ",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Jazz"
   },
   {
    "name": "# RdMix Italo Disco 80s · CA",
@@ -4595,7 +4852,8 @@
    "logo": "https://static.wixstatic.com/media/f361b3_12e18c80af1f44a283eb3115b0ddd750~mv2.jpg",
    "label": "# RdMix Italo Disco 80s",
    "country": "Canadá",
-   "cc": "ca"
+   "cc": "ca",
+   "genre": "Años 80"
   },
   {
    "name": "Christmas Hits Radio NL · NL",
@@ -4607,7 +4865,8 @@
    ],
    "label": "Christmas Hits Radio NL",
    "country": "Países Bajos",
-   "cc": "nl"
+   "cc": "nl",
+   "genre": "Rock"
   },
   {
    "name": "Intense Radio - We love Dance 256K · NL",
@@ -4620,7 +4879,8 @@
    "logo": "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg",
    "label": "Intense Radio - We love Dance 256K",
    "country": "Países Bajos",
-   "cc": "nl"
+   "cc": "nl",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Radio 10 · NL",
@@ -4633,7 +4893,8 @@
    "logo": "https://www.radio10.nl/favicon.ico",
    "label": "Radio 10",
    "country": "Países Bajos",
-   "cc": "nl"
+   "cc": "nl",
+   "genre": "Otros"
   },
   {
    "name": "Sky Radio · NL",
@@ -4646,7 +4907,8 @@
    "logo": "https://www.skyradio.nl/favicon.ico",
    "label": "Sky Radio",
    "country": "Países Bajos",
-   "cc": "nl"
+   "cc": "nl",
+   "genre": "Otros"
   },
   {
    "name": "Qmusic · NL",
@@ -4659,7 +4921,8 @@
    "logo": "https://qmusic.nl/assets/qmusic-a1d81a5f88375b3c5507cbc0b064ce1fc8778a076a245bddfd4f2a3e2417c330.png",
    "label": "Qmusic",
    "country": "Países Bajos",
-   "cc": "nl"
+   "cc": "nl",
+   "genre": "Pop y hits"
   },
   {
    "name": "Sky Radio Christmas · NL",
@@ -4672,7 +4935,8 @@
    "logo": "https://images.talpa.digital/fetch/f_webp,c_limit,w_3840,q_auto/https%3A%2F%2Fimages.ctfassets.net%2Fm3kfiwxadki8%2F5q4OnCKXDLYNUuuJrhdMIe%2Fe7cdaae48f709f5e16ef4595b4a54a04%2Fsky-christmas-tile.png",
    "label": "Sky Radio Christmas",
    "country": "Países Bajos",
-   "cc": "nl"
+   "cc": "nl",
+   "genre": "Pop y hits"
   },
   {
    "name": "Radio Swiss Jazz (AAC 192) · CH",
@@ -4685,7 +4949,8 @@
    "logo": "https://www.radioswissjazz.ch/social-media/rsj-web.png",
    "label": "Radio Swiss Jazz (AAC 192)",
    "country": "Suiza",
-   "cc": "ch"
+   "cc": "ch",
+   "genre": "Jazz"
   },
   {
    "name": "Radio SRF 3 · CH",
@@ -4698,7 +4963,8 @@
    "logo": "https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png",
    "label": "Radio SRF 3",
    "country": "Suiza",
-   "cc": "ch"
+   "cc": "ch",
+   "genre": "Rock"
   },
   {
    "name": "Radio Swiss Classic DE (AAC 192) · CH",
@@ -4711,7 +4977,8 @@
    "logo": "https://www.radioswissclassic.ch/social-media/rsc-web.png",
    "label": "Radio Swiss Classic DE (AAC 192)",
    "country": "Suiza",
-   "cc": "ch"
+   "cc": "ch",
+   "genre": "Clásica"
   },
   {
    "name": "80s Forever - We Keep The 80s Alive · CH",
@@ -4724,7 +4991,8 @@
    "logo": "https://www.80sforever.radio/favicon.ico",
    "label": "80s Forever - We Keep The 80s Alive",
    "country": "Suiza",
-   "cc": "ch"
+   "cc": "ch",
+   "genre": "Años 80"
   },
   {
    "name": "Radio Pilatus · CH",
@@ -4737,7 +5005,8 @@
    "logo": "https://ch.az-cdn.ch/static/4.10.3/radiopilatus/device-icons/192x192.png",
    "label": "Radio Pilatus",
    "country": "Suiza",
-   "cc": "ch"
+   "cc": "ch",
+   "genre": "Otros"
   },
   {
    "name": "Energy Bern (NRJ) · CH",
@@ -4750,7 +5019,8 @@
    "logo": "https://storage.energy.ch/broadcast/covers/channels/logo_v2_bern_1638178870.svg",
    "label": "Energy Bern (NRJ)",
    "country": "Suiza",
-   "cc": "ch"
+   "cc": "ch",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Christmas FM Non-stop! · FI",
@@ -4763,7 +5033,8 @@
    "logo": "https://zip.wf/chfm.jpg",
    "label": "Christmas FM Non-stop!",
    "country": "Finlandia",
-   "cc": "fi"
+   "cc": "fi",
+   "genre": "Jazz"
   },
   {
    "name": "Hindi Gold Radio · IN",
@@ -4776,7 +5047,8 @@
    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
    "label": "Hindi Gold Radio",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Oldies y clásicos"
   },
   {
    "name": "Power POP · TR",
@@ -4789,7 +5061,8 @@
    "logo": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817",
    "label": "Power POP",
    "country": "Turquía",
-   "cc": "tr"
+   "cc": "tr",
+   "genre": "Años 70"
   },
   {
    "name": "Dance Wave! · INT",
@@ -4802,7 +5075,8 @@
    "logo": "https://dancewave.online/dw_logo.png",
    "label": "Dance Wave!",
    "country": "Internacional",
-   "cc": "int"
+   "cc": "int",
+   "genre": "Otros"
   },
   {
    "name": "Bollywood Gaane Purane · IN",
@@ -4815,7 +5089,8 @@
    "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg",
    "label": "Bollywood Gaane Purane",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "DamarTurk FM · TR",
@@ -4828,7 +5103,8 @@
    "logo": "https://www.damarturkfm.com/favicon.ico",
    "label": "DamarTurk FM",
    "country": "Turquía",
-   "cc": "tr"
+   "cc": "tr",
+   "genre": "Otros"
   },
   {
    "name": "KRAL FM · TR",
@@ -4841,7 +5117,8 @@
    "logo": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
    "label": "KRAL FM",
    "country": "Turquía",
-   "cc": "tr"
+   "cc": "tr",
+   "genre": "Otros"
   },
   {
    "name": "CNR-1 中国之声 · CN",
@@ -4853,7 +5130,8 @@
    ],
    "label": "CNR-1 中国之声",
    "country": "China",
-   "cc": "cn"
+   "cc": "cn",
+   "genre": "Noticias y charla"
   },
   {
    "name": "BIG 92.7 FM · IN",
@@ -4866,7 +5144,8 @@
    "logo": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
    "label": "BIG 92.7 FM",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "Diverse FM · IN",
@@ -4879,7 +5158,8 @@
    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
    "label": "Diverse FM",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "kishorekumarradio · IN",
@@ -4892,7 +5172,8 @@
    "logo": "https://radiosindia.com/images/kishorekumarradio.jpg",
    "label": "kishorekumarradio",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "JOY TÜRK TURKEY · TR",
@@ -4904,7 +5185,8 @@
    ],
    "label": "JOY TÜRK TURKEY",
    "country": "Turquía",
-   "cc": "tr"
+   "cc": "tr",
+   "genre": "Otros"
   },
   {
    "name": "CCTV-13 新闻（伴音） · CN",
@@ -4916,7 +5198,8 @@
    ],
    "label": "CCTV-13 新闻（伴音）",
    "country": "China",
-   "cc": "cn"
+   "cc": "cn",
+   "genre": "Otros"
   },
   {
    "name": "Kumar Sanu Radio · IN",
@@ -4929,7 +5212,8 @@
    "logo": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
    "label": "Kumar Sanu Radio",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "РАДИО ВАНЯ · RU",
@@ -4941,7 +5225,8 @@
    ],
    "label": "РАДИО ВАНЯ",
    "country": "Rusia",
-   "cc": "ru"
+   "cc": "ru",
+   "genre": "Pop y hits"
   },
   {
    "name": "Alem Fm · TR",
@@ -4954,7 +5239,8 @@
    "logo": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png",
    "label": "Alem Fm",
    "country": "Turquía",
-   "cc": "tr"
+   "cc": "tr",
+   "genre": "Clásica"
   },
   {
    "name": "怀集音乐之声 · CN",
@@ -4967,7 +5253,8 @@
    "logo": "http://www.hj0758.cn/favicon.ico",
    "label": "怀集音乐之声",
    "country": "China",
-   "cc": "cn"
+   "cc": "cn",
+   "genre": "Otros"
   },
   {
    "name": "Filmy Mirchi · IN",
@@ -4980,7 +5267,8 @@
    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/filmy-mirchi-hindi.jpg",
    "label": "Filmy Mirchi",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "ORF Hitradio Ö3 | HQ · AT",
@@ -4993,7 +5281,8 @@
    "logo": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
    "label": "ORF Hitradio Ö3 | HQ",
    "country": "Austria",
-   "cc": "at"
+   "cc": "at",
+   "genre": "Pop y hits"
   },
   {
    "name": "Radio Hungama Bollywood Dil Se · IN",
@@ -5006,7 +5295,8 @@
    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg",
    "label": "Radio Hungama Bollywood Dil Se",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "Bollywood 2010's · IN",
@@ -5018,7 +5308,8 @@
    ],
    "label": "Bollywood 2010's",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "Radio 357 · PL",
@@ -5031,7 +5322,8 @@
    "logo": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png",
    "label": "Radio 357",
    "country": "Polonia",
-   "cc": "pl"
+   "cc": "pl",
+   "genre": "Otros"
   },
   {
    "name": "国际新闻 · CN",
@@ -5044,7 +5336,8 @@
    "logo": "https://pic.qtfm.cn/sso/48/1678171152584_a6BwhQSVz.png",
    "label": "国际新闻",
    "country": "China",
-   "cc": "cn"
+   "cc": "cn",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Iran International (HTTPS stream) · IR",
@@ -5057,7 +5350,8 @@
    "logo": "https://www.iranintl.com/favicon.ico",
    "label": "Iran International (HTTPS stream)",
    "country": "Irán",
-   "cc": "ir"
+   "cc": "ir",
+   "genre": "Otros"
   },
   {
    "name": "Русское Радио · RU",
@@ -5070,7 +5364,8 @@
    "logo": "https://cdn.onlineradiobox.com/img/l/8/248.v10.png",
    "label": "Русское Радио",
    "country": "Rusia",
-   "cc": "ru"
+   "cc": "ru",
+   "genre": "Pop y hits"
   },
   {
    "name": "Nostalgic Bollywood 90s · IN",
@@ -5082,7 +5377,8 @@
    ],
    "label": "Nostalgic Bollywood 90s",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Años 90"
   },
   {
    "name": "清晨音乐台 · CN",
@@ -5095,7 +5391,8 @@
    "logo": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
    "label": "清晨音乐台",
    "country": "China",
-   "cc": "cn"
+   "cc": "cn",
+   "genre": "Pop y hits"
   },
   {
    "name": "60sforever · IN",
@@ -5108,7 +5405,8 @@
    "logo": "https://radiosindia.com/images/60sforever.jpg",
    "label": "60sforever",
    "country": "India",
-   "cc": "in"
+   "cc": "in",
+   "genre": "Otros"
   },
   {
    "name": "中廣新聞網 · TW",
@@ -5121,7 +5419,8 @@
    "logo": "https://www.bcc.com.tw/images/lg1.jpg",
    "label": "中廣新聞網",
    "country": "Taiwán",
-   "cc": "tw"
+   "cc": "tw",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Paradise Main Mix (EU) 320k AAC · US",
@@ -5134,7 +5433,8 @@
    "logo": "https://radioparadise.com/apple-touch-icon.png",
    "label": "Radio Paradise Main Mix (EU) 320k AAC",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "101 SMOOTH JAZZ · US",
@@ -5147,7 +5447,8 @@
    "logo": "http://101smoothjazz.com/favicon.ico",
    "label": "101 SMOOTH JAZZ",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "Your Classical - Relax · US",
@@ -5160,7 +5461,8 @@
    "logo": "http://www.yourclassical.org/apple-touch-icon.png",
    "label": "Your Classical - Relax",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Clásica"
   },
   {
    "name": ".977 Country · US",
@@ -5172,7 +5474,8 @@
    ],
    "label": ".977 Country",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Country"
   },
   {
    "name": ".977 80s · US",
@@ -5184,7 +5487,8 @@
    ],
    "label": ".977 80s",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 80"
   },
   {
    "name": ".977 Hitz · US",
@@ -5196,7 +5500,8 @@
    ],
    "label": ".977 Hitz",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Pop y hits"
   },
   {
    "name": "Frisky · US",
@@ -5209,7 +5514,8 @@
    "logo": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
    "label": "Frisky",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Ambient Sleeping Pill · US",
@@ -5221,7 +5527,8 @@
    ],
    "label": "Ambient Sleeping Pill",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Dance y electrónica"
   },
   {
    "name": ".977 The Mix · US",
@@ -5233,7 +5540,8 @@
    ],
    "label": ".977 The Mix",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 80"
   },
   {
    "name": "Big R Radio - 80s Metal FM · US",
@@ -5246,7 +5554,8 @@
    "logo": "http://www.bigrradio.com/image/favicon/apple-touch-icon.png",
    "label": "Big R Radio - 80s Metal FM",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 80"
   },
   {
    "name": "Hard Rock Heaven · US",
@@ -5258,7 +5567,8 @@
    ],
    "label": "Hard Rock Heaven",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 80"
   },
   {
    "name": "NPR 24 Hour Program Stream · US",
@@ -5271,7 +5581,8 @@
    "logo": "https://static-assets.npr.org/static/images/favicon/favicon-96x96.png",
    "label": "NPR 24 Hour Program Stream",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Bassdrive · US",
@@ -5284,7 +5595,8 @@
    "logo": "https://thumbnailer.mixcloud.com/unsafe/160x160/extaudio/8/5/8/a/f8e6-9555-4eb9-8005-1ec4dabd55ce.jpg",
    "label": "Bassdrive",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "NBC News Radio · US",
@@ -5297,7 +5609,8 @@
    "logo": "https://iscale.iheart.com/catalog/live/6043",
    "label": "NBC News Radio",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Noticias y charla"
   },
   {
    "name": ".977 Smooth Jazz · US",
@@ -5309,7 +5622,8 @@
    ],
    "label": ".977 Smooth Jazz",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "181.FM - Highway 181 · US",
@@ -5322,7 +5636,8 @@
    "logo": "http://www.181.fm/favicon.ico",
    "label": "181.FM - Highway 181",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Country"
   },
   {
    "name": ".977 Oldies · US",
@@ -5334,7 +5649,8 @@
    ],
    "label": ".977 Oldies",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Oldies y clásicos"
   },
   {
    "name": "Miami Beach Radio · US",
@@ -5347,7 +5663,8 @@
    "logo": "https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico",
    "label": "Miami Beach Radio",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Pop y hits"
   },
   {
    "name": "2000 FM - RnB & Hip-Hop · US",
@@ -5359,7 +5676,8 @@
    ],
    "label": "2000 FM - RnB & Hip-Hop",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "WEOW FM 92.7 · US",
@@ -5371,7 +5689,8 @@
    ],
    "label": "WEOW FM 92.7",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Rock"
   },
   {
    "name": "101 SMOOTH JAZZ MELLOW MIX · US",
@@ -5383,7 +5702,8 @@
    ],
    "label": "101 SMOOTH JAZZ MELLOW MIX",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "98.1 KBEAR · US",
@@ -5396,7 +5716,8 @@
    "logo": "https://pwa.tunegenie.com/kyyaam/icon-192.png",
    "label": "98.1 KBEAR",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "181.FM - Kickin' Country · US",
@@ -5408,7 +5729,8 @@
    ],
    "label": "181.FM - Kickin' Country",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Country"
   },
   {
    "name": "Nostalgie New York · US",
@@ -5421,7 +5743,8 @@
    "logo": "https://demigod-assets.sgp1.cdn.digitaloceanspaces.com/landingpages/fatcai/faviconcai.webp",
    "label": "Nostalgie New York",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 70"
   },
   {
    "name": "70s 80s Disco Funk ModernSoul Boogie · US",
@@ -5433,7 +5756,8 @@
    ],
    "label": "70s 80s Disco Funk ModernSoul Boogie",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 70"
   },
   {
    "name": "Radio Paradise Mellow Mix 320k AAC · US",
@@ -5446,7 +5770,8 @@
    "logo": "https://radioparadise.com/apple-touch-icon.png",
    "label": "Radio Paradise Mellow Mix 320k AAC",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Rock"
   },
   {
    "name": "181.FM - True Blues · US",
@@ -5459,7 +5784,8 @@
    "logo": "http://www.181.fm/favicon.ico",
    "label": "181.FM - True Blues",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "SMOOTH JAZZ 24/7 · US",
@@ -5471,7 +5797,8 @@
    ],
    "label": "SMOOTH JAZZ 24/7",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": ".977 Comedy · US",
@@ -5483,7 +5810,8 @@
    ],
    "label": ".977 Comedy",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "Frisky Deep · US",
@@ -5496,7 +5824,8 @@
    "logo": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
    "label": "Frisky Deep",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "Hot 108 JAMZ · US",
@@ -5508,7 +5837,8 @@
    ],
    "label": "Hot 108 JAMZ",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Hip hop y R&B"
   },
   {
    "name": "SmoothJazz.com 128k mp3 · US",
@@ -5521,7 +5851,8 @@
    "logo": "https://www.smoothjazz.com/sites/default/files/theme/sj-circle-logo.png",
    "label": "SmoothJazz.com 128k mp3",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Jazz"
   },
   {
    "name": "Radio Paradise Main Mix 128 AAC · US",
@@ -5534,7 +5865,8 @@
    "logo": "https://radioparadise.com/apple-touch-icon.png",
    "label": "Radio Paradise Main Mix 128 AAC",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Otros"
   },
   {
    "name": "Music Lake - Relaxation Music, Meditation, Focus, Chill, Nature Sounds · US",
@@ -5547,7 +5879,8 @@
    "logo": "https://musiclake.com/wp-content/uploads/cropped-musiclake-lg-180x180.png",
    "label": "Music Lake - Relaxation Music, Meditation, Focus, Chill, Nature Sounds",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "181.FM - Super 70s · US",
@@ -5560,7 +5893,8 @@
    "logo": "http://www.181.fm/favicon.ico",
    "label": "181.FM - Super 70s",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 70"
   },
   {
    "name": "100hitz - Top 40 · US",
@@ -5573,7 +5907,8 @@
    "logo": "https://100hitz.com/favicon.ico",
    "label": "100hitz - Top 40",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Pop y hits"
   },
   {
    "name": "181.FM - 90's Country · US",
@@ -5586,7 +5921,8 @@
    "logo": "http://www.181.fm/favicon.ico",
    "label": "181.FM - 90's Country",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Años 90"
   },
   {
    "name": "Radio Country Live New York · US",
@@ -5599,7 +5935,8 @@
    "logo": "https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico",
    "label": "Radio Country Live New York",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Country"
   },
   {
    "name": "Megarock Radio 320k · US",
@@ -5612,7 +5949,8 @@
    "logo": "https://megarockradio.net/favicon.ico",
    "label": "Megarock Radio 320k",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Rock"
   },
   {
    "name": "Today's Hot Country · US",
@@ -5625,7 +5963,8 @@
    "logo": "https://www.todayshotcountry.com/wp-content/uploads/2016/10/cropped-siteicon-180x180.png",
    "label": "Today's Hot Country",
    "country": "Estados Unidos",
-   "cc": "us"
+   "cc": "us",
+   "genre": "Country"
   },
   {
    "name": "LBC Radio · GB",
@@ -5638,7 +5977,8 @@
    "logo": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
    "label": "LBC Radio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio Caroline · GB",
@@ -5651,7 +5991,8 @@
    "logo": "http://www.radiocaroline.co.uk/favicon.ico",
    "label": "Radio Caroline",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "Capital FM London · GB",
@@ -5664,7 +6005,8 @@
    "logo": "http://assets6.capitalfm.com/2016/11/capital-3d-network-logo-large-canvas-1458228638-herowidev4-0.jpg",
    "label": "Capital FM London",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "LBC London (National stream) · GB",
@@ -5677,7 +6019,8 @@
    "logo": "http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
    "label": "LBC London (National stream)",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Classic FM · GB",
@@ -5690,7 +6033,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Classic_FM_logo.svg/472px-Classic_FM_logo.svg.png",
    "label": "Classic FM",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
   },
   {
    "name": "Jazz London Radio · GB",
@@ -5703,7 +6047,8 @@
    "logo": "https://www.jazzlondonradio.com/images/favicon.ico",
    "label": "Jazz London Radio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Jazz"
   },
   {
    "name": "TMM 2 · GB",
@@ -5716,7 +6061,8 @@
    "logo": "https://cdn-profiles.tunein.com/s155539/images/logod.png",
    "label": "TMM 2",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "RadioX UK · GB",
@@ -5728,7 +6074,8 @@
    ],
    "label": "RadioX UK",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "LBC London (London stream) AAC · GB",
@@ -5741,7 +6088,8 @@
    "logo": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
    "label": "LBC London (London stream) AAC",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Heart London 106.2 [AAC] · GB",
@@ -5754,7 +6102,8 @@
    "logo": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
    "label": "Heart London 106.2 [AAC]",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "LBC London News · GB",
@@ -5767,7 +6116,8 @@
    "logo": "http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
    "label": "LBC London News",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Heart UK · GB",
@@ -5779,7 +6129,8 @@
    ],
    "label": "Heart UK",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Classic FM UK · GB",
@@ -5791,7 +6142,8 @@
    ],
    "label": "Classic FM UK",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
   },
   {
    "name": "BEST SMOOTH JAZZ - UK · GB",
@@ -5803,7 +6155,8 @@
    ],
    "label": "BEST SMOOTH JAZZ - UK",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Jazz"
   },
   {
    "name": "BBC Afrique Radio · GB",
@@ -5816,7 +6169,8 @@
    "logo": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/afrique/images/icons/icon-128x128.png",
    "label": "BBC Afrique Radio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Techno.FM · GB",
@@ -5829,7 +6183,8 @@
    "logo": "https://techno.fm/favicon.ico",
    "label": "Techno.FM",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "LBC London (London stream) MP3 · GB",
@@ -5842,7 +6197,8 @@
    "logo": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
    "label": "LBC London (London stream) MP3",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Radio X · GB",
@@ -5855,7 +6211,8 @@
    "logo": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
    "label": "Radio X",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "LOVE.radio Only Love Songs 70s80s90s · GB",
@@ -5867,7 +6224,8 @@
    ],
    "label": "LOVE.radio Only Love Songs 70s80s90s",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "Radio X Manchester · GB",
@@ -5880,7 +6238,8 @@
    "logo": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
    "label": "Radio X Manchester",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "BBC Arabic Radio · GB",
@@ -5893,7 +6252,8 @@
    "logo": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png",
    "label": "BBC Arabic Radio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Classic FM at the Movies · GB",
@@ -5905,7 +6265,8 @@
    ],
    "label": "Classic FM at the Movies",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
   },
   {
    "name": "DanceRadioUK - Dance UK · GB",
@@ -5918,7 +6279,8 @@
    "logo": "https://danceradiouk.com/wp-content/uploads/2021/02/druk300-150x150.png",
    "label": "DanceRadioUK - Dance UK",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Linn Jazz · GB",
@@ -5931,7 +6293,8 @@
    "logo": "https://www.linn.co.uk/",
    "label": "Linn Jazz",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Jazz"
   },
   {
    "name": "Linn Classical · GB",
@@ -5944,7 +6307,8 @@
    "logo": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x120.png",
    "label": "Linn Classical",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
   },
   {
    "name": "Exclusively Dire Straits · GB",
@@ -5956,7 +6320,8 @@
    ],
    "label": "Exclusively Dire Straits",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "Gold AM 1548 London · GB",
@@ -5969,7 +6334,8 @@
    "logo": "http://www.mygoldmusic.co.uk/assets_v4r/gold/img/favicon-196x196.png",
    "label": "Gold AM 1548 London",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Oldies y clásicos"
   },
   {
    "name": "Radio X London (MP3) · GB",
@@ -5982,7 +6348,8 @@
    "logo": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
    "label": "Radio X London (MP3)",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "Weymouth Rocks (Medium Bitrate) · GB",
@@ -5995,7 +6362,8 @@
    "logo": "https://android2.blob.core.windows.net/castmyurl/WeymouthRocks400.png",
    "label": "Weymouth Rocks (Medium Bitrate)",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "TruckersFM · GB",
@@ -6008,7 +6376,8 @@
    "logo": "https://truckers.fm/favicon.ico",
    "label": "TruckersFM",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Pop y hits"
   },
   {
    "name": "Heart · GB",
@@ -6021,7 +6390,8 @@
    "logo": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
    "label": "Heart",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Noticias y charla"
   },
   {
    "name": "Dance UK Radio danceradiouk · GB",
@@ -6034,7 +6404,8 @@
    "logo": "https://www.danceradiouk.com/wp-content/uploads/2021/02/druk300-150x150.png",
    "label": "Dance UK Radio danceradiouk",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "NTS Radio 1 · GB",
@@ -6047,7 +6418,8 @@
    "logo": "http://www.nts.live/favicon.ico",
    "label": "NTS Radio 1",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "TMM 2 (HQ) · GB",
@@ -6060,7 +6432,8 @@
    "logo": "https://cdn-profiles.tunein.com/s155539/images/logod.png",
    "label": "TMM 2 (HQ)",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "Chill · GB",
@@ -6073,7 +6446,8 @@
    "logo": "https://thumbnailer.mixcloud.com/unsafe/128x128/profile/7/2/7/6/9c02-6f66-46db-b02b-4664055549dc.png",
    "label": "Chill",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Radio Caroline AAC 96 kbps · GB",
@@ -6086,7 +6460,8 @@
    "logo": "https://www.radiocaroline.co.uk/favicon.ico",
    "label": "Radio Caroline AAC 96 kbps",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Rock"
   },
   {
    "name": "1Mix Radio - Trance (UK) 32kb aac+ · GB",
@@ -6099,7 +6474,8 @@
    "logo": "https://www.1mix.co.uk/forum/styles/acidtech/theme/images/site_logo.gif",
    "label": "1Mix Radio - Trance (UK) 32kb aac+",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Radio Caroline Flashback · GB",
@@ -6111,7 +6487,8 @@
    ],
    "label": "Radio Caroline Flashback",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Otros"
   },
   {
    "name": "NonStopPlay Dance Radio · GB",
@@ -6124,7 +6501,8 @@
    "logo": "https://www.nonstopplay.com/wp-content/uploads/2022/12/favicon.png",
    "label": "NonStopPlay Dance Radio",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Dance y electrónica"
   },
   {
    "name": "Naim Classical · GB",
@@ -6137,10 +6515,1051 @@
    "logo": "https://www.naimaudio.com/build/assets/apple-touch-icon-2a4e35a0.png",
    "label": "Naim Classical",
    "country": "Reino Unido",
-   "cc": "gb"
+   "cc": "gb",
+   "genre": "Clásica"
+  },
+  {
+   "name": "My70sRadio · US",
+   "label": "My70sRadio",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://usa14.fastcast4u.com:5132/stream"
+    }
+   ]
+  },
+  {
+   "name": "FUNKY RADIO - Only Funk Music (60's & 70's) · US",
+   "label": "FUNKY RADIO - Only Funk Music (60's & 70's)",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://funkyradio.streamingmedia.it/audio.aac"
+    }
+   ]
+  },
+  {
+   "name": "Radiostorm - Rock 104 - Classic Rock · US",
+   "label": "Radiostorm - Rock 104 - Classic Rock",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streaming.live365.com/b47785_128mp3"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s48938/images/logod.png?t=637036447340000000"
+  },
+  {
+   "name": "Radio Free Phoenix · US",
+   "label": "Radio Free Phoenix",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://69.162.73.34:8124/;stream.nsv"
+    }
+   ]
+  },
+  {
+   "name": "Radiostorm - At Work 104 · US",
+   "label": "Radiostorm - At Work 104",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streaming.live365.com/b30572_128mp3"
+    }
+   ],
+   "logo": "https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png"
+  },
+  {
+   "name": "Bobs Ska Radio · US",
+   "label": "Bobs Ska Radio",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://51.255.235.165:5528/stream"
+    }
+   ]
+  },
+  {
+   "name": "iHeart Radio Café · US",
+   "label": "iHeart Radio Café",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://stream.revma.ihrhls.com/zc6951/hls.m3u8"
+    }
+   ]
+  },
+  {
+   "name": "__80 HITS · US",
+   "label": "__80 HITS",
+   "country": "Estados Unidos",
+   "cc": "us",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://stream.laut.fm/80sexitos"
+    }
+   ]
+  },
+  {
+   "name": "SOUL RADIO Only Classic Soul · GB",
+   "label": "SOUL RADIO Only Classic Soul",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://listen.soulradio.uk/uk"
+    }
+   ]
+  },
+  {
+   "name": "Teenage Kicks Radio · GB",
+   "label": "Teenage Kicks Radio",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://onlineradiobox.com/json/fr/teenagekicks/play"
+    }
+   ]
+  },
+  {
+   "name": "24-7 The 70s · GB",
+   "label": "24-7 The 70s",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://antares.dribbcast.com:4418/stream"
+    }
+   ],
+   "logo": "https://24-7nicheradio.com/favicon.ico"
+  },
+  {
+   "name": "FunkURadio · GB",
+   "label": "FunkURadio",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://furfmcou.radioca.st/stream"
+    }
+   ]
+  },
+  {
+   "name": "Hot Gold · GB",
+   "label": "Hot Gold",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream1.hippynet.co.uk/stream/hotgold/dorset"
+    }
+   ],
+   "logo": "https://mmo.aiircdn.com/406/61940c9fa5f84.png"
+  },
+  {
+   "name": "Ram FM 80s Hit Radio · GB",
+   "label": "Ram FM 80s Hit Radio",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://usa1-vn.mixstream.net/8084/listen.mp3"
+    }
+   ],
+   "logo": "https://ramfm.org/favicon.ico"
+  },
+  {
+   "name": "Radio Caroline North (Ross Revenge live broadcasts) · GB",
+   "label": "Radio Caroline North (Ross Revenge live broadcasts)",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://sc2.radiocaroline.net:8100/;"
+    }
+   ],
+   "logo": "https://radiocaroline.co.uk/images/logos/caroline_north_logo.svg"
+  },
+  {
+   "name": "HearMe - 70s Rock · GB",
+   "label": "HearMe - 70s Rock",
+   "country": "Reino Unido",
+   "cc": "gb",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radio.hearme.fm:8240/stream"
+    }
+   ]
+  },
+  {
+   "name": "1000 HITS 80s · ES",
+   "label": "1000 HITS 80s",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://c2.auracast.net:8048/stream"
+    }
+   ]
+  },
+  {
+   "name": "_Funky Corner Radio (Spain) · ES",
+   "label": "_Funky Corner Radio (Spain)",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ais-sa2.cdnstream1.com/2447_96.aac"
+    }
+   ]
+  },
+  {
+   "name": "Radio Moscatel 107.1 FM Axarquía - España · ES",
+   "label": "Radio Moscatel 107.1 FM Axarquía - España",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://axarquia.emisiononline.es/radio/8040/radio.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Energía Flamenca · ES",
+   "label": "Energía Flamenca",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://axarquia.emisiononline.es/radio/8020/radio.mp3"
+    }
+   ],
+   "logo": "https://axarquia.emisiononline.es/api/station/1/art/f749a55bc6c0fef98d8bf118-1677268114.jpg"
+  },
+  {
+   "name": "Mi Amigo Radio, de échte · ES",
+   "label": "Mi Amigo Radio, de échte",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stan319bisbis.radioca.st/stream"
+    }
+   ],
+   "logo": "https://miamigoradio.es/favicon.ico"
+  },
+  {
+   "name": "Decada FM 100.1 · ES",
+   "label": "Decada FM 100.1",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streaming5.elitecomunicacion.es:8230/;"
+    }
+   ],
+   "logo": "https://static.mytuner.mobi/media/tvos_radios/B53XD4NWpt.jpg"
+  },
+  {
+   "name": "Radio Oro Marbella · ES",
+   "label": "Radio Oro Marbella",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://185.23.192.118:8004/;stream.mp3"
+    }
+   ],
+   "logo": "https://pbs.twimg.com/profile_images/514804647828017152/ac9cYpha_400x400.jpeg"
+  },
+  {
+   "name": "Radio Star Terrassa · ES",
+   "label": "Radio Star Terrassa",
+   "country": "España",
+   "cc": "es",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streaming2.elitecomunicacion.es:8202/;"
+    }
+   ]
+  },
+  {
+   "name": "Oldies Internet Radio · MX",
+   "label": "Oldies Internet Radio",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://162.244.81.98:8140/listen"
+    }
+   ]
+  },
+  {
+   "name": "Disco by MIX (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México · MX",
+   "label": "Disco by MIX (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR14_s01AAC.aac"
+    }
+   ],
+   "logo": "https://www.iheart.com/static/assets/favicon.ico"
+  },
+  {
+   "name": "Let It Beat (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México · MX",
+   "label": "Let It Beat (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR27_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/new_assets/5bc5edcdc7977ca1c930228f"
+  },
+  {
+   "name": "Radio Felicidad (Ciudad de México) - 1180 AM - XEFR-AM - Grupo ACIR - Ciudad de México · MX",
+   "label": "Radio Felicidad (Ciudad de México) - 1180 AM - XEFR-AM - Grupo ACIR - Ciudad de México",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC_SC.aac"
+    }
+   ]
+  },
+  {
+   "name": "Mega FM (Tenosique) -102.9 FM - XHTQE-FM - CORAT (Comisión de Radio y Televisión de Tabasco) - Tenosique, TB · MX",
+   "label": "Mega FM (Tenosique) -102.9 FM - XHTQE-FM - CORAT (Comisión de Radio y Televisión de Tabasco) - Tenosique, TB",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streamingcwsradio30.com:8262/mega"
+    }
+   ],
+   "logo": "https://static-media.streema.com/media/cache/03/72/03722bba72157438bb61d223df99a1ad.jpg"
+  },
+  {
+   "name": "Mega FM (Villahermosa) - 94.9 FM - XHTVH-FM - CORAT (Comisión de Radio y Televisión de Tabasco) - Villahermosa, TB · MX",
+   "label": "Mega FM (Villahermosa) - 94.9 FM - XHTVH-FM - CORAT (Comisión de Radio y Televisión de Tabasco) - Villahermosa, TB",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streamingcwsradio30.com:8262/stream"
+    }
+   ]
+  },
+  {
+   "name": "LAS IMPRESCINDIBLES de Radio Felicidad: Baladas clásicas de los 70s y 80s · MX",
+   "label": "LAS IMPRESCINDIBLES de Radio Felicidad: Baladas clásicas de los 70s y 80s",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR18_s01AAC.aac"
+    }
+   ],
+   "logo": "https://i.iheart.com/v3/re/assets.streams/665e52bd7db66d6a1b95c737"
+  },
+  {
+   "name": "+Universal Stereo Online (CDMX) - Online - www.universalstereoonline.com - Grupo Radio Centro - Ciudad de México · MX",
+   "label": "+Universal Stereo Online (CDMX) - Online - www.universalstereoonline.com - Grupo Radio Centro - Ciudad de México",
+   "country": "México",
+   "cc": "mx",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERC_FMAAC.aac"
+    }
+   ],
+   "logo": "https://cdn-profiles.tunein.com/s309342/images/logod.jpg"
+  },
+  {
+   "name": "Chante France 70's · FR",
+   "label": "Chante France 70's",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://stream.chantefrance.com/cf-70"
+    }
+   ]
+  },
+  {
+   "name": "CLASSIC HITS RADIO · FR",
+   "label": "CLASSIC HITS RADIO",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://www.play4.fr/play4-club.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Aviva · FR",
+   "label": "Radio Aviva",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radio13.pro-fhi.net/listen-tpgmxyoe-stream.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Nostalgie Disco Fever · FR",
+   "label": "Nostalgie Disco Fever",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streaming.nrjaudio.fm/ou4swshtd2ko"
+    }
+   ],
+   "logo": "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png"
+  },
+  {
+   "name": "Allzic Radio Années 70 · FR",
+   "label": "Allzic Radio Années 70",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://allzic50.ice.infomaniak.ch/allzic50.aac"
+    }
+   ]
+  },
+  {
+   "name": "Retro Souvenirs Radio · FR",
+   "label": "Retro Souvenirs Radio",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://listen.radioking.com/radio/108/stream/890"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/media/82b05f_8193c647efa94b70a93346c2a9e39f19%7emv2.jpg/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/82b05f_8193c647efa94b70a93346c2a9e39f19%7emv2.jpg"
+  },
+  {
+   "name": "DIGITAL2RADIO · FR",
+   "label": "DIGITAL2RADIO",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ecmanager4.pro-fhi.net:2315/stream"
+    }
+   ],
+   "logo": "https://www.digital2radio.com/assets/digital2-logo-carre.png"
+  },
+  {
+   "name": "DECADES La radio · FR",
+   "label": "DECADES La radio",
+   "country": "Francia",
+   "cc": "fr",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://ecmanager2.pro-fhi.net:2375/stream"
+    }
+   ]
+  },
+  {
+   "name": "Virgin Radio Rock '70 · IT",
+   "label": "Virgin Radio Rock '70",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://icy.unitedradio.it/VirginRock70.mp3"
+    }
+   ]
+  },
+  {
+   "name": "ITALIA Italia 70 · IT",
+   "label": "ITALIA Italia 70",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icy.unitedradio.it/um020.mp3"
+    }
+   ]
+  },
+  {
+   "name": "Radio Italia Anni 60 - Trentino Alto Adige · IT",
+   "label": "Radio Italia Anni 60 - Trentino Alto Adige",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://ice10.fluidstream.net/anni60tn.aac"
+    }
+   ],
+   "logo": "http://www.radioitaliaanni60.it/templates/enar/images/favicon/apple-touch-icon-120x120.png"
+  },
+  {
+   "name": "Radio 80 - Forever Young · IT",
+   "label": "Radio 80 - Forever Young",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://nr11.newradio.it:9208/stream"
+    }
+   ]
+  },
+  {
+   "name": "70 80 Disco Funk ModernSoul e Boogie · IT",
+   "label": "70 80 Disco Funk ModernSoul e Boogie",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://discofunk.streamingmedia.it/play"
+    }
+   ]
+  },
+  {
+   "name": "Radio 70 80 90 Marche · IT",
+   "label": "Radio 70 80 90 Marche",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://rblive.it:8020/radio.mp3"
+    }
+   ]
+  },
+  {
+   "name": "70/80 Non Stop · IT",
+   "label": "70/80 Non Stop",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://shoutcast3.streamingmedia.it:3038/;"
+    }
+   ]
+  },
+  {
+   "name": "Radio Play Capital · IT",
+   "label": "Radio Play Capital",
+   "country": "Italia",
+   "cc": "it",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://onair11.xdevel.com:8166/;stream.nsv"
+    }
+   ],
+   "logo": "http://www.playcapital.it/favicon.ico"
+  },
+  {
+   "name": "- 0 N - 70s on Radio · DE",
+   "label": "- 0 N - 70s on Radio",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://0n-70s.radionetz.de/0n-70s.mp3"
+    }
+   ],
+   "logo": "https://www.0nradio.com/logos/0n-70s_600x600.jpg"
+  },
+  {
+   "name": "Laut.FM 1000 Oldies · DE",
+   "label": "Laut.FM 1000 Oldies",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0"
+    }
+   ],
+   "logo": "http://1000oldies.de/apple-icon-120x120.png"
+  },
+  {
+   "name": "1000 Discohits · DE",
+   "label": "1000 Discohits",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://stream.laut.fm/1000discohits"
+    }
+   ]
+  },
+  {
+   "name": "laut.fm Sound · DE",
+   "label": "laut.fm Sound",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://stream.laut.fm/sound"
+    }
+   ]
+  },
+  {
+   "name": "Radio Seefunk · DE",
+   "label": "Radio Seefunk",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://webradio.radio-seefunk.de/"
+    }
+   ]
+  },
+  {
+   "name": "104.6 RTL 60er & 70er · DE",
+   "label": "104.6 RTL 60er & 70er",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://stream.104.6rtl.com/rtl-60er70er/mp3-128/radio-browser.info/"
+    }
+   ],
+   "logo": "http://www.104.6rtl.com/favicon.ico"
+  },
+  {
+   "name": "FluxFM - 70s – Der 70er Channel · DE",
+   "label": "FluxFM - 70s – Der 70er Channel",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streams.fluxfm.de/70er/mp3-320/audio/"
+    }
+   ],
+   "logo": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png"
+  },
+  {
+   "name": "- 1 A - Oldies von 1A Radio · DE",
+   "label": "- 1 A - Oldies von 1A Radio",
+   "country": "Alemania",
+   "cc": "de",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://1a-oldies.radionetz.de/1a-oldies.mp3"
+    }
+   ],
+   "logo": "https://www.1aradio.com/logos/1a-oldies_600x600.jpg"
+  },
+  {
+   "name": "Pool FM · BR",
+   "label": "Pool FM",
+   "country": "Brasil",
+   "cc": "br",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://radios.poolwebwork.com.br/8010/stream"
+    }
+   ],
+   "logo": "https://www.poolfm.com.br/wp-content/uploads/2017/01/pool-fm_600x600.png"
+  },
+  {
+   "name": "Namoro Web Rádio · BR",
+   "label": "Namoro Web Rádio",
+   "country": "Brasil",
+   "cc": "br",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.namorowebradio.com.br/listen/namoro_webradio/namorowebradio.aac"
+    }
+   ]
+  },
+  {
+   "name": "Radio 021 · BR",
+   "label": "Radio 021",
+   "country": "Brasil",
+   "cc": "br",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://sv14.hdradios.net:8868/stream"
+    }
+   ],
+   "logo": "https://static2.mytuner.mobi/media/tvos_radios/133/radio-021-brazil.1898abd3.png"
+  },
+  {
+   "name": "Radio Retroativa · BR",
+   "label": "Radio Retroativa",
+   "country": "Brasil",
+   "cc": "br",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.radioretroativa.com/radio"
+    }
+   ],
+   "logo": "https://player.retroativa.com/logo-radio.png"
+  },
+  {
+   "name": "New Easy Rádio Internacional · BR",
+   "label": "New Easy Rádio Internacional",
+   "country": "Brasil",
+   "cc": "br",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream1.svrdedicado.org/8060/stream"
+    }
+   ],
+   "logo": "https://horizons-cdn.hostinger.com/dc2b4e46-2604-47f8-a0e1-8fed906e76b9/8cc53a7f3e135ac5d0973269540d7d03.jpg"
+  },
+  {
+   "name": "70 80 90 Vibrazioni Rock Radio · CA",
+   "label": "70 80 90 Vibrazioni Rock Radio",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://maggie.torontocast.com:2020/stream/vibrazionirockradio"
+    }
+   ]
+  },
+  {
+   "name": "CHBM \"Boom 97.3\" Toronto, ON · CA",
+   "label": "CHBM \"Boom 97.3\" Toronto, ON",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://newcap.leanstream.co/CHBMFM"
+    }
+   ]
+  },
+  {
+   "name": "RDMIX ITALIAN VINTAGE 70 80 90 · CA",
+   "label": "RDMIX ITALIAN VINTAGE 70 80 90",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://maggie.torontocast.com:2020/stream/rdmixitalianvintage"
+    }
+   ]
+  },
+  {
+   "name": "Choice Classic Rock · CA",
+   "label": "Choice Classic Rock",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://streamer.radio.co/s66f2626b4/listen"
+    }
+   ],
+   "logo": "https://www.choiceclassicrock.com/images/favicon.ico"
+  },
+  {
+   "name": "#1 RdMix Love Songs · CA",
+   "label": "#1 RdMix Love Songs",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://maggie.torontocast.com:2020/stream/rdmixlovesongs"
+    }
+   ]
+  },
+  {
+   "name": "J1 GOLD · CA",
+   "label": "J1 GOLD",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://jenny.torontocast.com:2000/stream/J1GOLD"
+    }
+   ],
+   "logo": "https://mmo.aiircdn.com/387/5e76b6ebedcef.png"
+  },
+  {
+   "name": "RetroSouvenirs · CA",
+   "label": "RetroSouvenirs",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://listen.radioking.com/radio/108/stream/61183"
+    }
+   ],
+   "logo": "https://static.wixstatic.com/media/82b05f_8193c647efa94b70a93346c2a9e39f19%7emv2.jpg/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/82b05f_8193c647efa94b70a93346c2a9e39f19%7emv2.jpg"
+  },
+  {
+   "name": "CJOT \"Boom 99.7\" Ottawa, ON · CA",
+   "label": "CJOT \"Boom 99.7\" Ottawa, ON",
+   "country": "Canadá",
+   "cc": "ca",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://live.leanstream.co/CJOTFM-MP3"
+    }
+   ],
+   "logo": "https://boom997.com/wp-content/uploads/sites/31/2017/10/cropped-fm-logos_512x512_boom997.png?w=180"
+  },
+  {
+   "name": "192 Radio (HQ) · NL",
+   "label": "192 Radio (HQ)",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://server-27.stream-server.nl:8192/stream"
+    }
+   ]
+  },
+  {
+   "name": "JOE mp3 · NL",
+   "label": "JOE mp3",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
+    }
+   ],
+   "logo": "https://static.mytuner.mobi/media/tvos_radios/pkhqkus8dmde.jpg"
+  },
+  {
+   "name": "Joe 70s & 80s · NL",
+   "label": "Joe 70s & 80s",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://stream.joe.nl/joe/aachigh"
+    }
+   ],
+   "logo": "https://joe.nl/favicon.ico"
+  },
+  {
+   "name": "Olympia Classics · NL",
+   "label": "Olympia Classics",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://streams.olympia-classics.nl/classics"
+    }
+   ]
+  },
+  {
+   "name": "Radio Caroline 259 Gold · NL",
+   "label": "Radio Caroline 259 Gold",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://happy.radiocaroline.nl/listen/classic_rock/radio128.mp3"
+    }
+   ],
+   "logo": "https://radiocaroline259.nl/favicon.ico"
+  },
+  {
+   "name": "Extra Gold · NL",
+   "label": "Extra Gold",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "http://extragold.stream-server.nl/stream?type=http&nocache=124795"
+    }
+   ],
+   "logo": "http://www.extragold.nl/favicon.ico"
+  },
+  {
+   "name": "4ever49radio · NL",
+   "label": "4ever49radio",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://playerservices.streamtheworld.com/api/livestream-redirect/4EVER49.mp3"
+    }
+   ],
+   "logo": "https://4ever49radio.nl/wp-content/uploads/2022/11/cropped-4EVER49-V2.1-Full-Colour-1000x10000-1.png"
+  },
+  {
+   "name": "Radio Caroline 259 Gold 64kbps · NL",
+   "label": "Radio Caroline 259 Gold 64kbps",
+   "country": "Países Bajos",
+   "cc": "nl",
+   "genre": "Años 70",
+   "sources": [
+    {
+     "k": "audio",
+     "v": "https://happy.radiocaroline.nl/listen/classic_rock/radio64.mp3"
+    }
+   ],
+   "logo": "https://radiocaroline259.nl/favicon.ico"
   }
  ],
- "version": 5,
+ "version": 7,
  "paises": [
   {
    "name": "España · 24 Horas (Spain)",
@@ -16981,6 +18400,1616 @@
    "label": "Radio y Television Marti",
    "country": "Cuba",
    "cc": "cu"
+  }
+ ],
+ "cine": [
+  {
+   "name": "Deportes · AS3 Sport TV",
+   "label": "AS3 Sport TV",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
+    }
+   ],
+   "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg"
+  },
+  {
+   "name": "Deportes · Bicolor+",
+   "label": "Bicolor+",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
+    }
+   ],
+   "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png"
+  },
+  {
+   "name": "Deportes · Canal Showsport",
+   "label": "Canal Showsport",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/0L9tW3Z.png"
+  },
+  {
+   "name": "Deportes · CDN Deportes",
+   "label": "CDN Deportes",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/yU5LqTL.png"
+  },
+  {
+   "name": "Deportes · Colimdo TV",
+   "label": "Colimdo TV",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZeUgLCa.png"
+  },
+  {
+   "name": "Deportes · CRTV (Chile)",
+   "label": "CRTV (Chile)",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png"
+  },
+  {
+   "name": "Deportes · DT Play",
+   "label": "DT Play",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/2nVIjho.png"
+  },
+  {
+   "name": "Deportes · FIFA+ Hispanic America",
+   "label": "FIFA+ Hispanic America",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png"
+  },
+  {
+   "name": "Deportes · FIFA+ Spain",
+   "label": "FIFA+ Spain",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png"
+  },
+  {
+   "name": "Deportes · ITV Deportes",
+   "label": "ITV Deportes",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://thm-it-roku.otteravision.com/thm/it/it.m3u8"
+    }
+   ],
+   "logo": "https://iili.io/J1kV1Bn.png"
+  },
+  {
+   "name": "Deportes · Monterrico TV",
+   "label": "Monterrico TV",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://h.jcp.live.opencaster.com/play_src/index.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/SuVO9T7.png"
+  },
+  {
+   "name": "Deportes · Ovacion TV",
+   "label": "Ovacion TV",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/7Xndgxk.png"
+  },
+  {
+   "name": "Deportes · Pluto TV Deportes",
+   "label": "Pluto TV Deportes",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png"
+  },
+  {
+   "name": "Deportes · Pluto TV E-Sports",
+   "label": "Pluto TV E-Sports",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png"
+  },
+  {
+   "name": "Deportes · Red Bull TV ES",
+   "label": "Red Bull TV ES",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
+  },
+  {
+   "name": "Deportes · Tour Spot TV",
+   "label": "Tour Spot TV",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://imgur.com/khj869k.png"
+  },
+  {
+   "name": "Deportes · Turf Movil",
+   "label": "Turf Movil",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id="
+    }
+   ],
+   "logo": "https://i.imgur.com/TwIe4lK.png"
+  },
+  {
+   "name": "Deportes · Vinx TV",
+   "label": "Vinx TV",
+   "country": "Deportes",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/6EGV2eo.png"
+  },
+  {
+   "name": "Películas · Adrenalina Pura TV",
+   "label": "Adrenalina Pura TV",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/Pvid2iH.png"
+  },
+  {
+   "name": "Películas · AlternaTV",
+   "label": "AlternaTV",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://tv.alterna.ar/web/live.m3u8"
+    }
+   ],
+   "logo": "https://tv.alterna.ar/alternatv.png"
+  },
+  {
+   "name": "Películas · Aurora Media Films",
+   "label": "Aurora Media Films",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/DVC5w6H.png"
+  },
+  {
+   "name": "Películas · Bom Cine",
+   "label": "Bom Cine",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png"
+  },
+  {
+   "name": "Películas · Boreal",
+   "label": "Boreal",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/KSquHTG.png"
+  },
+  {
+   "name": "Películas · Canal Cine Dios",
+   "label": "Canal Cine Dios",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://canal.mediaserver.com.co/live/cinedios.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/S4xqZgV.png"
+  },
+  {
+   "name": "Películas · CINDIE TV",
+   "label": "CINDIE TV",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8"
+    }
+   ],
+   "logo": "https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png"
+  },
+  {
+   "name": "Películas · Cine Adrenalina",
+   "label": "Cine Adrenalina",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/njCKaMv.png"
+  },
+  {
+   "name": "Películas · Cine Amor",
+   "label": "Cine Amor",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/eAS86qH.png"
+  },
+  {
+   "name": "Películas · Cine Friki",
+   "label": "Cine Friki",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/b3Ospym.png"
+  },
+  {
+   "name": "Películas · Cine Premiere",
+   "label": "Cine Premiere",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/PdhWTO6.png"
+  },
+  {
+   "name": "Películas · Cine Terror",
+   "label": "Cine Terror",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Cine Terror LatAm",
+   "label": "Cine Terror LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Cine Western (Spain)",
+   "label": "Cine Western (Spain)",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/2UROzSc.png"
+  },
+  {
+   "name": "Películas · Cosmos Tv",
+   "label": "Cosmos Tv",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+    }
+   ],
+   "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png"
+  },
+  {
+   "name": "Películas · Cosmos Tv SD",
+   "label": "Cosmos Tv SD",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+    }
+   ],
+   "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png"
+  },
+  {
+   "name": "Películas · MacGyver LatAm",
+   "label": "MacGyver LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Maxcine",
+   "label": "Maxcine",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8"
+    }
+   ],
+   "logo": "https://gia.tv/streams/pptv/208138.png"
+  },
+  {
+   "name": "Películas · Maxcine 2",
+   "label": "Maxcine 2",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8"
+    }
+   ],
+   "logo": "https://gia.tv/streams/pptv/209163.png"
+  },
+  {
+   "name": "Películas · Maxcine Comedy",
+   "label": "Maxcine Comedy",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8"
+    }
+   ],
+   "logo": "https://gia.tv/streams/pptv/208730.png"
+  },
+  {
+   "name": "Películas · Maxcine Family",
+   "label": "Maxcine Family",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8"
+    }
+   ],
+   "logo": "https://gia.tv/streams/pptv/208817.png"
+  },
+  {
+   "name": "Películas · Maxcine Kids",
+   "label": "Maxcine Kids",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8"
+    }
+   ],
+   "logo": "https://gia.tv/streams/pptv/209909.png"
+  },
+  {
+   "name": "Películas · Medium (Germany)",
+   "label": "Medium (Germany)",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Mega Cine TV",
+   "label": "Mega Cine TV",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg"
+  },
+  {
+   "name": "Películas · MyTime Movie Network (Mexico)",
+   "label": "MyTime Movie Network (Mexico)",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/pw4NZK1.png"
+  },
+  {
+   "name": "Películas · MyTime Movie Network (Spain)",
+   "label": "MyTime Movie Network (Spain)",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/pw4NZK1.png"
+  },
+  {
+   "name": "Películas · Next HD",
+   "label": "Next HD",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/c2rF3SS.png"
+  },
+  {
+   "name": "Películas · Pluto TV A La Mexicana",
+   "label": "Pluto TV A La Mexicana",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Catastrofes",
+   "label": "Pluto TV Catastrofes",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Accion",
+   "label": "Pluto TV Cine Accion",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Clasico",
+   "label": "Pluto TV Cine Clasico",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Comedia (Germany)",
+   "label": "Pluto TV Cine Comedia (Germany)",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoPNG_1769092378955.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Comedia (United States)",
+   "label": "Pluto TV Cine Comedia (United States)",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Comedia (United States) LatAm",
+   "label": "Pluto TV Cine Comedia (United States) LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Crimen",
+   "label": "Pluto TV Cine Crimen",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/624af40c004f8000079b784d/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine de autor",
+   "label": "Pluto TV Cine de autor",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Drama LatAm",
+   "label": "Pluto TV Cine Drama LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Estelar",
+   "label": "Pluto TV Cine Estelar",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Familia LatAm",
+   "label": "Pluto TV Cine Familia LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Inspirador",
+   "label": "Pluto TV Cine Inspirador",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6806d519fea7414f33f57016.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6806d519fea7414f33f57016/colorLogoPNG_1746817663597.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Romance LatAm",
+   "label": "Pluto TV Cine Romance LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dd7ea2aeab5230009986735.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Romantico",
+   "label": "Pluto TV Cine Romantico",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoPNG_1747044085204.png"
+  },
+  {
+   "name": "Películas · Pluto TV Cine Suspenso",
+   "label": "Pluto TV Cine Suspenso",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5ddc4e8bcbb9010009b4e84f/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Estrellas de Accion",
+   "label": "Pluto TV Estrellas de Accion",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/GVOYX4L.png"
+  },
+  {
+   "name": "Películas · Pluto TV Invasion Alien",
+   "label": "Pluto TV Invasion Alien",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Nuestro Cine",
+   "label": "Pluto TV Nuestro Cine",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5defde6d6c07b50009cf0757.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5defde6d6c07b50009cf0757/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Psycho",
+   "label": "Pluto TV Psycho",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Sci-Fi",
+   "label": "Pluto TV Sci-Fi",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/66166cb1307fa30008f275e7/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Sci-Fi LatAm",
+   "label": "Pluto TV Sci-Fi LatAm",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f2817d3d7573a00080f9175.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/66166cb1307fa30008f275e7/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Series Retro",
+   "label": "Pluto TV Series Retro",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5de802659167b10009e7deba/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Pluto TV Western ES",
+   "label": "Pluto TV Western ES",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png"
+  },
+  {
+   "name": "Películas · Pluto TV Zombies",
+   "label": "Pluto TV Zombies",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png"
+  },
+  {
+   "name": "Películas · Popcorn Central",
+   "label": "Popcorn Central",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/ULGVjyC.png"
+  },
+  {
+   "name": "Películas · Primired",
+   "label": "Primired",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+    }
+   ],
+   "logo": "https://primired.vercel.app/imgs/primired-logo.png"
+  },
+  {
+   "name": "Películas · Runtime Espanol",
+   "label": "Runtime Espanol",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/OMQq19N.png"
+  },
+  {
+   "name": "Películas · SensaCine TV x Pluto",
+   "label": "SensaCine TV x Pluto",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png"
+  },
+  {
+   "name": "Películas · Squirrel",
+   "label": "Squirrel",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/9y8VcBr.png"
+  },
+  {
+   "name": "Películas · TVS Retro",
+   "label": "TVS Retro",
+   "country": "Películas",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/jdnHci0.png"
+  },
+  {
+   "name": "Series y comedia · 13 Humor",
+   "label": "13 Humor",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/KvMuTzN.png"
+  },
+  {
+   "name": "Series y comedia · 13T",
+   "label": "13T",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/csBNi2L.png"
+  },
+  {
+   "name": "Series y comedia · Acapulco Shore",
+   "label": "Acapulco Shore",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png"
+  },
+  {
+   "name": "Series y comedia · Ana y los 7",
+   "label": "Ana y los 7",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/X5g6gXS.png"
+  },
+  {
+   "name": "Series y comedia · BBC Drama",
+   "label": "BBC Drama",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/HctHhLL.png"
+  },
+  {
+   "name": "Series y comedia · Comedia a lo bestia de Pluto TV",
+   "label": "Comedia a lo bestia de Pluto TV",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoPNG_1759402494389.png"
+  },
+  {
+   "name": "Series y comedia · Comedy Central en Espanol",
+   "label": "Comedy Central en Espanol",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/6xTD3G8.png"
+  },
+  {
+   "name": "Series y comedia · Comedy Central Pluto TV LatAm",
+   "label": "Comedy Central Pluto TV LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Comedy Central South Park LatAm",
+   "label": "Comedy Central South Park LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png"
+  },
+  {
+   "name": "Series y comedia · CSI: Miami LatAm",
+   "label": "CSI: Miami LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Curro Jimenez",
+   "label": "Curro Jimenez",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/e3biTY5.png"
+  },
+  {
+   "name": "Series y comedia · Daria",
+   "label": "Daria",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/62d0895ebe7a970008785244/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · El Comisario",
+   "label": "El Comisario",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/XYt8utn.png"
+  },
+  {
+   "name": "Series y comedia · El encantador de perros",
+   "label": "El encantador de perros",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/hYqjQ1n.png"
+  },
+  {
+   "name": "Series y comedia · Empenos a lo bestia",
+   "label": "Empenos a lo bestia",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-60218baa464ef900073168c1.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/EOttSdW.png"
+  },
+  {
+   "name": "Series y comedia · iCarly LatAm",
+   "label": "iCarly LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Investiga",
+   "label": "Investiga",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5cf96b8f4f1ca3f0629f4bf1/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Kenan & Kel",
+   "label": "Kenan & Kel",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Los archivos del FBI",
+   "label": "Los archivos del FBI",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/eDCdJO2.png"
+  },
+  {
+   "name": "Series y comedia · Los Asesinatos de Midsomer",
+   "label": "Los Asesinatos de Midsomer",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/JIbupT1.png"
+  },
+  {
+   "name": "Series y comedia · Misterios sin resolver",
+   "label": "Misterios sin resolver",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f610042272f68000867685b.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/8mnvubb.png"
+  },
+  {
+   "name": "Series y comedia · NCIS LatAm",
+   "label": "NCIS LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Numeros",
+   "label": "Numeros",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/67f960680072d6b187a0682e/colorLogoPNG_1747415112008.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Aventura",
+   "label": "Pluto TV Aventura",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5ddc266f80e3550009136843/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Comedia made in Spain",
+   "label": "Pluto TV Comedia made in Spain",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Dog el cazarrecompensas",
+   "label": "Pluto TV Dog el cazarrecompensas",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f9992c685a2a80007fa414a.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/h3kSZLc.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Dramas Coreanos",
+   "label": "Pluto TV Dramas Coreanos",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6185a9a88b2ce30007de5128.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6185a9a88b2ce30007de5128/colorLogoPNG_1765467371603.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Dramas Coreanos Teen",
+   "label": "Pluto TV Dramas Coreanos Teen",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6661d5424b10960008599fa3.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6661d5424b10960008599fa3/colorLogoPNG_1765467438253.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV K-Drama",
+   "label": "Pluto TV K-Drama",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Minuto Para Ganar",
+   "label": "Pluto TV Minuto Para Ganar",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/go5o1gB.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Misterios Medicos",
+   "label": "Pluto TV Misterios Medicos",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/1WDFKF0.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Novelas",
+   "label": "Pluto TV Novelas",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5cf96c0222df39f1a338d163.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Novelas de Mexico",
+   "label": "Pluto TV Novelas de Mexico",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6474a7958e3c0a0008b97cae.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Novelas de Otros Continentes",
+   "label": "Pluto TV Novelas de Otros Continentes",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-686eed4c677f2f98b4a1ccd4.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/686eed4c677f2f98b4a1ccd4/colorLogoPNG_1765466599084.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Novelas de Venezuela",
+   "label": "Pluto TV Novelas de Venezuela",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6474a86917f5e100089a0c1c.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6474a86917f5e100089a0c1c/colorLogoPNG_1765471713312.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Novelas LatAm",
+   "label": "Pluto TV Novelas LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcde0cc2efd2700090b7ff4.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series",
+   "label": "Pluto TV Series",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5dcde1317578340009b751d0/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series criminales",
+   "label": "Pluto TV Series criminales",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series de Accion",
+   "label": "Pluto TV Series de Accion",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6479ff1c17f5e10008ad2797/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series de Comedia",
+   "label": "Pluto TV Series de Comedia",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/655f626d57fe4a00085c7c3e/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series de Crimen",
+   "label": "Pluto TV Series de Crimen",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/655f62ff954b020008c91ec6/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series de Drama",
+   "label": "Pluto TV Series de Drama",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-655f636d954b020008c93299.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/655f636d954b020008c93299/colorLogoPNG_1765466171343.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series de Otros Continentes",
+   "label": "Pluto TV Series de Otros Continentes",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-6806d570c178637410ae4962.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/6806d570c178637410ae4962/colorLogoPNG_1765466496602.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series de Sci-Fi",
+   "label": "Pluto TV Series de Sci-Fi",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65662f8a2c46f300088a84cc.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65662f8a2c46f300088a84cc/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Series Latinas",
+   "label": "Pluto TV Series Latinas",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/5dd837642c6e9300098ad484/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Pluto TV Telenovelas Clasicas",
+   "label": "Pluto TV Telenovelas Clasicas",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Quantum",
+   "label": "Quantum",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn.kift.live/live/quantumtvla/index.m3u8"
+    }
+   ],
+   "logo": "https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png"
+  },
+  {
+   "name": "Series y comedia · South Park Version Original",
+   "label": "South Park Version Original",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · South Park: Coleccion Cartman",
+   "label": "South Park: Coleccion Cartman",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65df731cec9fda0008b7aa8d.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65df731cec9fda0008b7aa8d/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · South Park: Coleccion Kenny",
+   "label": "South Park: Coleccion Kenny",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65df7272ec9fda0008b7a970.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65df7272ec9fda0008b7a970/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · South Park: Coleccion Kyle",
+   "label": "South Park: Coleccion Kyle",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65df73520d4561000817c29b.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65df73520d4561000817c29b/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · South Park: Coleccion Stan",
+   "label": "South Park: Coleccion Stan",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-65df72db18036500081a8292.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/65df72db18036500081a8292/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · Squirrel 2",
+   "label": "Squirrel 2",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/BDv4ubA.png"
+  },
+  {
+   "name": "Series y comedia · The New Detectives LatAm",
+   "label": "The New Detectives LatAm",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5ea71d48af1d0b0007d837f4.m3u8"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/62bdabbc5611f2000761ca30/colorLogoPNG.png"
+  },
+  {
+   "name": "Series y comedia · TL+",
+   "label": "TL+",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
+    }
+   ],
+   "logo": "https://tlmas.elektamedia.com/assets/imgs/logo.png"
+  },
+  {
+   "name": "Series y comedia · TL+ Santa Ana",
+   "label": "TL+ Santa Ana",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8"
+    }
+   ],
+   "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png"
+  },
+  {
+   "name": "Series y comedia · Todo Novelas",
+   "label": "Todo Novelas",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/NuYwGok.png"
+  },
+  {
+   "name": "Series y comedia · Vaya semanita",
+   "label": "Vaya semanita",
+   "country": "Series y comedia",
+   "sources": [
+    {
+     "k": "hls",
+     "v": "https://jmp2.uk/plu-5f28009b150b2500077766b8.m3u8"
+    }
+   ],
+   "logo": "https://i.imgur.com/0bCLNUG.png"
   }
  ]
 }
